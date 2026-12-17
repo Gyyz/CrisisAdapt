@@ -1,0 +1,1 @@
+{"model": "Qwen/Qwen3.8-27B", "seed": 1, "dtype": "bfloat16", "tensor_parallel": 2, "max_model_len": 16384, "vllm": "0.31.0+cu129", "extra_args": "--default-chat-template-kwargs {\"enable_thinking\": false} --language-model-only"}

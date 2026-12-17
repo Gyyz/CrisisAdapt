@@ -1,0 +1,1108 @@
+{"country_name": "Bangladesh", "crisis_id": 1, "id": 1, "iso3": "BGD", "role": "primary"}
+{"country_name": "Pakistan", "crisis_id": 1, "id": 2, "iso3": "PAK", "role": "affected"}
+{"country_name": "Australia", "crisis_id": 2, "id": 3, "iso3": "AUS", "role": "primary"}
+{"country_name": "Bangladesh", "crisis_id": 3, "id": 4, "iso3": "BGD", "role": "primary"}
+{"country_name": "Bangladesh", "crisis_id": 4, "id": 5, "iso3": "BGD", "role": "primary"}
+{"country_name": "India", "crisis_id": 4, "id": 6, "iso3": "IND", "role": "affected"}
+{"country_name": "India", "crisis_id": 5, "id": 7, "iso3": "IND", "role": "primary"}
+{"country_name": "Mozambique", "crisis_id": 6, "id": 8, "iso3": "MOZ", "role": "primary"}
+{"country_name": "Zimbabwe", "crisis_id": 6, "id": 9, "iso3": "ZWE", "role": "affected"}
+{"country_name": "South Africa", "crisis_id": 6, "id": 10, "iso3": "ZAF", "role": "affected"}
+{"country_name": "Malawi", "crisis_id": 6, "id": 11, "iso3": "MWI", "role": "affected"}
+{"country_name": "Botswana", "crisis_id": 6, "id": 12, "iso3": "BWA", "role": "affected"}
+{"country_name": "Solomon Islands", "crisis_id": 7, "id": 13, "iso3": "SLB", "role": "primary"}
+{"country_name": "Vanuatu", "crisis_id": 7, "id": 14, "iso3": "VUT", "role": "affected"}
+{"country_name": "Tuvalu", "crisis_id": 7, "id": 15, "iso3": "TUV", "role": "affected"}
+{"country_name": "India", "crisis_id": 8, "id": 16, "iso3": "IND", "role": "primary"}
+{"country_name": "Bangladesh", "crisis_id": 8, "id": 17, "iso3": "BGD", "role": "affected"}
+{"country_name": "Thailand", "crisis_id": 8, "id": 18, "iso3": "THA", "role": "affected"}
+{"country_name": "Myanmar", "crisis_id": 8, "id": 19, "iso3": "MMR", "role": "affected"}
+{"country_name": "Malaysia", "crisis_id": 8, "id": 20, "iso3": "MYS", "role": "affected"}
+{"country_name": "Bangladesh", "crisis_id": 9, "id": 21, "iso3": "BGD", "role": "primary"}
+{"country_name": "India", "crisis_id": 9, "id": 22, "iso3": "IND", "role": "affected"}
+{"country_name": "Bangladesh", "crisis_id": 10, "id": 23, "iso3": "BGD", "role": "primary"}
+{"country_name": "India", "crisis_id": 10, "id": 24, "iso3": "IND", "role": "affected"}
+{"country_name": "Samoa", "crisis_id": 11, "id": 25, "iso3": null, "role": "primary"}
+{"country_name": "American Samoa", "crisis_id": 11, "id": 26, "iso3": null, "role": "affected"}
+{"country_name": "Tonga", "crisis_id": 12, "id": 27, "iso3": "TON", "role": "primary"}
+{"country_name": "India", "crisis_id": 13, "id": 28, "iso3": "IND", "role": "primary"}
+{"country_name": "Australia", "crisis_id": 14, "id": 29, "iso3": "AUS", "role": "primary"}
+{"country_name": "Vanuatu", "crisis_id": 15, "id": 30, "iso3": "VUT", "role": "primary"}
+{"country_name": "Fiji", "crisis_id": 15, "id": 31, "iso3": "FJI", "role": "affected"}
+{"country_name": "Kiribati", "crisis_id": 15, "id": 32, "iso3": null, "role": "affected"}
+{"country_name": "Tuvalu", "crisis_id": 15, "id": 33, "iso3": "TUV", "role": "affected"}
+{"country_name": "Vanuatu", "crisis_id": 16, "id": 34, "iso3": "VUT", "role": "primary"}
+{"country_name": "Solomon Islands", "crisis_id": 16, "id": 35, "iso3": "SLB", "role": "affected"}
+{"country_name": "Fiji", "crisis_id": 16, "id": 36, "iso3": "FJI", "role": "affected"}
+{"country_name": "Fiji", "crisis_id": 17, "id": 37, "iso3": "FJI", "role": "primary"}
+{"country_name": "Tonga", "crisis_id": 17, "id": 38, "iso3": "TON", "role": "affected"}
+{"country_name": "Samoa", "crisis_id": 17, "id": 39, "iso3": null, "role": "affected"}
+{"country_name": "Fiji", "crisis_id": 18, "id": 40, "iso3": "FJI", "role": "primary"}
+{"country_name": "Tonga", "crisis_id": 18, "id": 41, "iso3": "TON", "role": "affected"}
+{"country_name": "Australia", "crisis_id": 19, "id": 42, "iso3": "AUS", "role": "primary"}
+{"country_name": "Australia", "crisis_id": 20, "id": 43, "iso3": "AUS", "role": "primary"}
+{"country_name": "Mozambique", "crisis_id": 21, "id": 44, "iso3": "MOZ", "role": "primary"}
+{"country_name": "Zimbabwe", "crisis_id": 21, "id": 45, "iso3": "ZWE", "role": "affected"}
+{"country_name": "Malawi", "crisis_id": 21, "id": 46, "iso3": "MWI", "role": "affected"}
+{"country_name": "Madagascar", "crisis_id": 21, "id": 47, "iso3": "MDG", "role": "affected"}
+{"country_name": "India", "crisis_id": 22, "id": 48, "iso3": "IND", "role": "primary"}
+{"country_name": "Bangladesh", "crisis_id": 22, "id": 49, "iso3": "BGD", "role": "affected"}
+{"country_name": "United States", "crisis_id": 23, "id": 50, "iso3": "USA", "role": "primary"}
+{"country_name": "Italy", "crisis_id": 24, "id": 51, "iso3": "ITA", "role": "primary"}
+{"country_name": "United States", "crisis_id": 25, "id": 52, "iso3": "USA", "role": "primary"}
+{"country_name": "United States", "crisis_id": 26, "id": 53, "iso3": "USA", "role": "primary"}
+{"country_name": "China", "crisis_id": 27, "id": 54, "iso3": "CHN", "role": "primary"}
+{"country_name": "United States", "crisis_id": 28, "id": 55, "iso3": "USA", "role": "primary"}
+{"country_name": "India", "crisis_id": 29, "id": 56, "iso3": "IND", "role": "primary"}
+{"country_name": "Laos", "crisis_id": 30, "id": 57, "iso3": "LAO", "role": "primary"}
+{"country_name": "USA", "crisis_id": 31, "id": 58, "iso3": "USA", "role": "primary"}
+{"country_name": "Somalia", "crisis_id": 32, "id": 59, "iso3": "SOM", "role": "primary"}
+{"country_name": "Ethiopia", "crisis_id": 32, "id": 60, "iso3": "ETH", "role": "affected"}
+{"country_name": "Kenya", "crisis_id": 32, "id": 61, "iso3": "KEN", "role": "affected"}
+{"country_name": "Uganda", "crisis_id": 32, "id": 62, "iso3": "UGA", "role": "affected"}
+{"country_name": "Niger", "crisis_id": 33, "id": 63, "iso3": "NER", "role": "primary"}
+{"country_name": "Mali", "crisis_id": 33, "id": 64, "iso3": "MLI", "role": "affected"}
+{"country_name": "Mauritania", "crisis_id": 33, "id": 65, "iso3": null, "role": "affected"}
+{"country_name": "Senegal", "crisis_id": 33, "id": 66, "iso3": "SEN", "role": "affected"}
+{"country_name": "Somalia", "crisis_id": 34, "id": 67, "iso3": "SOM", "role": "primary"}
+{"country_name": "Kenya", "crisis_id": 34, "id": 68, "iso3": "KEN", "role": "affected"}
+{"country_name": "Ethiopia", "crisis_id": 34, "id": 69, "iso3": "ETH", "role": "affected"}
+{"country_name": "Uganda", "crisis_id": 34, "id": 70, "iso3": "UGA", "role": "affected"}
+{"country_name": "Mauritania", "crisis_id": 35, "id": 71, "iso3": null, "role": "primary"}
+{"country_name": "Mali", "crisis_id": 35, "id": 72, "iso3": "MLI", "role": "affected"}
+{"country_name": "Niger", "crisis_id": 35, "id": 73, "iso3": "NER", "role": "affected"}
+{"country_name": "Senegal", "crisis_id": 35, "id": 74, "iso3": "SEN", "role": "affected"}
+{"country_name": "Chad", "crisis_id": 35, "id": 75, "iso3": null, "role": "affected"}
+{"country_name": "India", "crisis_id": 36, "id": 76, "iso3": "IND", "role": "primary"}
+{"country_name": "Ethiopia", "crisis_id": 37, "id": 77, "iso3": "ETH", "role": "primary"}
+{"country_name": "Ethiopia", "crisis_id": 38, "id": 78, "iso3": "ETH", "role": "primary"}
+{"country_name": "Kenya", "crisis_id": 38, "id": 79, "iso3": "KEN", "role": "affected"}
+{"country_name": "Somalia", "crisis_id": 38, "id": 80, "iso3": "SOM", "role": "affected"}
+{"country_name": "Australia", "crisis_id": 39, "id": 81, "iso3": "AUS", "role": "primary"}
+{"country_name": "Malawi", "crisis_id": 40, "id": 82, "iso3": "MWI", "role": "primary"}
+{"country_name": "Zambia", "crisis_id": 40, "id": 83, "iso3": "ZMB", "role": "affected"}
+{"country_name": "Zimbabwe", "crisis_id": 40, "id": 84, "iso3": "ZWE", "role": "affected"}
+{"country_name": "Zimbabwe", "crisis_id": 41, "id": 85, "iso3": "ZWE", "role": "primary"}
+{"country_name": "Botswana", "crisis_id": 41, "id": 86, "iso3": "BWA", "role": "affected"}
+{"country_name": "Namibia", "crisis_id": 41, "id": 87, "iso3": null, "role": "affected"}
+{"country_name": "South Africa", "crisis_id": 41, "id": 88, "iso3": "ZAF", "role": "affected"}
+{"country_name": "Lesotho", "crisis_id": 41, "id": 89, "iso3": null, "role": "affected"}
+{"country_name": "Zimbabwe", "crisis_id": 42, "id": 90, "iso3": "ZWE", "role": "primary"}
+{"country_name": "South Africa", "crisis_id": 42, "id": 91, "iso3": "ZAF", "role": "affected"}
+{"country_name": "Botswana", "crisis_id": 42, "id": 92, "iso3": "BWA", "role": "affected"}
+{"country_name": "Namibia", "crisis_id": 42, "id": 93, "iso3": null, "role": "affected"}
+{"country_name": "Madagascar", "crisis_id": 43, "id": 94, "iso3": "MDG", "role": "primary"}
+{"country_name": "Afghanistan", "crisis_id": 44, "id": 95, "iso3": "AFG", "role": "primary"}
+{"country_name": "Pakistan", "crisis_id": 45, "id": 96, "iso3": "PAK", "role": "primary"}
+{"country_name": "Ecuador", "crisis_id": 46, "id": 97, "iso3": "ECU", "role": "primary"}
+{"country_name": "Colombia", "crisis_id": 46, "id": 98, "iso3": "COL", "role": "affected"}
+{"country_name": "USA", "crisis_id": 47, "id": 99, "iso3": "USA", "role": "primary"}
+{"country_name": "Chile", "crisis_id": 48, "id": 100, "iso3": "CHL", "role": "primary"}
+{"country_name": "Japan", "crisis_id": 49, "id": 101, "iso3": "JPN", "role": "primary"}
+{"country_name": "New Zealand", "crisis_id": 50, "id": 102, "iso3": "NZL", "role": "primary"}
+{"country_name": "Argentina", "crisis_id": 51, "id": 103, "iso3": "ARG", "role": "primary"}
+{"country_name": "Chile", "crisis_id": 52, "id": 104, "iso3": "CHL", "role": "primary"}
+{"country_name": "Peru", "crisis_id": 52, "id": 105, "iso3": "PER", "role": "affected"}
+{"country_name": "Turkey", "crisis_id": 53, "id": 106, "iso3": "TUR", "role": "primary"}
+{"country_name": "Peru", "crisis_id": 54, "id": 107, "iso3": "PER", "role": "primary"}
+{"country_name": "China", "crisis_id": 55, "id": 108, "iso3": "CHN", "role": "primary"}
+{"country_name": "China", "crisis_id": 56, "id": 109, "iso3": "CHN", "role": "primary"}
+{"country_name": "Iran", "crisis_id": 57, "id": 110, "iso3": "IRN", "role": "primary"}
+{"country_name": "Mexico", "crisis_id": 58, "id": 111, "iso3": "MEX", "role": "primary"}
+{"country_name": "Armenia", "crisis_id": 59, "id": 112, "iso3": "ARM", "role": "primary"}
+{"country_name": "Iran", "crisis_id": 60, "id": 113, "iso3": "IRN", "role": "primary"}
+{"country_name": "Egypt", "crisis_id": 61, "id": 114, "iso3": "EGY", "role": "primary"}
+{"country_name": "India", "crisis_id": 62, "id": 115, "iso3": "IND", "role": "primary"}
+{"country_name": "Japan", "crisis_id": 63, "id": 116, "iso3": "JPN", "role": "primary"}
+{"country_name": "Japan", "crisis_id": 64, "id": 117, "iso3": "JPN", "role": "primary"}
+{"country_name": "Russia", "crisis_id": 65, "id": 118, "iso3": "RUS", "role": "primary"}
+{"country_name": "Iran", "crisis_id": 66, "id": 119, "iso3": "IRN", "role": "primary"}
+{"country_name": "Italy", "crisis_id": 67, "id": 120, "iso3": "ITA", "role": "primary"}
+{"country_name": "Afghanistan", "crisis_id": 68, "id": 121, "iso3": "AFG", "role": "primary"}
+{"country_name": "Turkey", "crisis_id": 69, "id": 122, "iso3": "TUR", "role": "primary"}
+{"country_name": "Greece", "crisis_id": 70, "id": 123, "iso3": "GRC", "role": "primary"}
+{"country_name": "El Salvador", "crisis_id": 71, "id": 124, "iso3": "SLV", "role": "primary"}
+{"country_name": "India", "crisis_id": 72, "id": 125, "iso3": "IND", "role": "primary"}
+{"country_name": "Afghanistan", "crisis_id": 73, "id": 126, "iso3": "AFG", "role": "primary"}
+{"country_name": "Algeria", "crisis_id": 74, "id": 127, "iso3": "DZA", "role": "primary"}
+{"country_name": "Iran", "crisis_id": 75, "id": 128, "iso3": "IRN", "role": "primary"}
+{"country_name": "Morocco", "crisis_id": 76, "id": 129, "iso3": "MAR", "role": "primary"}
+{"country_name": "India", "crisis_id": 77, "id": 130, "iso3": "IND", "role": "primary"}
+{"country_name": "Indonesia", "crisis_id": 78, "id": 131, "iso3": "IDN", "role": "primary"}
+{"country_name": "Indonesia", "crisis_id": 79, "id": 132, "iso3": "IDN", "role": "primary"}
+{"country_name": "Pakistan", "crisis_id": 80, "id": 133, "iso3": "PAK", "role": "primary"}
+{"country_name": "India", "crisis_id": 80, "id": 134, "iso3": "IND", "role": "affected"}
+{"country_name": "Indonesia", "crisis_id": 81, "id": 135, "iso3": "IDN", "role": "primary"}
+{"country_name": "Indonesia", "crisis_id": 82, "id": 136, "iso3": "IDN", "role": "primary"}
+{"country_name": "Japan", "crisis_id": 83, "id": 137, "iso3": "JPN", "role": "primary"}
+{"country_name": "Japan", "crisis_id": 84, "id": 138, "iso3": "JPN", "role": "primary"}
+{"country_name": "Japan", "crisis_id": 85, "id": 139, "iso3": "JPN", "role": "primary"}
+{"country_name": "Peru", "crisis_id": 86, "id": 140, "iso3": "PER", "role": "primary"}
+{"country_name": "Indonesia", "crisis_id": 87, "id": 141, "iso3": "IDN", "role": "primary"}
+{"country_name": "China", "crisis_id": 88, "id": 142, "iso3": "CHN", "role": "primary"}
+{"country_name": "China", "crisis_id": 89, "id": 143, "iso3": "CHN", "role": "primary"}
+{"country_name": "Indonesia", "crisis_id": 90, "id": 144, "iso3": "IDN", "role": "primary"}
+{"country_name": "Italy", "crisis_id": 91, "id": 145, "iso3": "ITA", "role": "primary"}
+{"country_name": "Italy", "crisis_id": 92, "id": 146, "iso3": "ITA", "role": "primary"}
+{"country_name": "Haiti", "crisis_id": 93, "id": 147, "iso3": "HTI", "role": "primary"}
+{"country_name": "Chile", "crisis_id": 94, "id": 148, "iso3": "CHL", "role": "primary"}
+{"country_name": "Mexico", "crisis_id": 95, "id": 149, "iso3": "MEX", "role": "primary"}
+{"country_name": "United States", "crisis_id": 95, "id": 150, "iso3": "USA", "role": "affected"}
+{"country_name": "New Zealand", "crisis_id": 96, "id": 151, "iso3": "NZL", "role": "primary"}
+{"country_name": "New Zealand", "crisis_id": 97, "id": 152, "iso3": "NZL", "role": "primary"}
+{"country_name": "New Zealand", "crisis_id": 98, "id": 153, "iso3": "NZL", "role": "primary"}
+{"country_name": "New Zealand", "crisis_id": 99, "id": 154, "iso3": "NZL", "role": "primary"}
+{"country_name": "Japan", "crisis_id": 100, "id": 155, "iso3": "JPN", "role": "primary"}
+{"country_name": "Indonesia", "crisis_id": 101, "id": 156, "iso3": "IDN", "role": "primary"}
+{"country_name": "Indonesia", "crisis_id": 102, "id": 157, "iso3": "IDN", "role": "primary"}
+{"country_name": "Thailand", "crisis_id": 102, "id": 158, "iso3": "THA", "role": "affected"}
+{"country_name": "India", "crisis_id": 102, "id": 159, "iso3": "IND", "role": "affected"}
+{"country_name": "Bangladesh", "crisis_id": 102, "id": 160, "iso3": "BGD", "role": "affected"}
+{"country_name": "Philippines", "crisis_id": 103, "id": 161, "iso3": "PHL", "role": "primary"}
+{"country_name": "Pakistan", "crisis_id": 104, "id": 162, "iso3": "PAK", "role": "primary"}
+{"country_name": "Philippines", "crisis_id": 105, "id": 163, "iso3": "PHL", "role": "primary"}
+{"country_name": "Chile", "crisis_id": 106, "id": 164, "iso3": "CHL", "role": "primary"}
+{"country_name": "Peru", "crisis_id": 106, "id": 165, "iso3": "PER", "role": "affected"}
+{"country_name": "Nepal", "crisis_id": 107, "id": 166, "iso3": "NPL", "role": "primary"}
+{"country_name": "China", "crisis_id": 108, "id": 167, "iso3": "CHN", "role": "primary"}
+{"country_name": "USA", "crisis_id": 109, "id": 168, "iso3": "USA", "role": "primary"}
+{"country_name": "Nepal", "crisis_id": 110, "id": 169, "iso3": "NPL", "role": "primary"}
+{"country_name": "Nepal", "crisis_id": 111, "id": 170, "iso3": "NPL", "role": "primary"}
+{"country_name": "Chile", "crisis_id": 112, "id": 171, "iso3": "CHL", "role": "primary"}
+{"country_name": "Japan", "crisis_id": 113, "id": 172, "iso3": "JPN", "role": "primary"}
+{"country_name": "Japan", "crisis_id": 114, "id": 173, "iso3": "JPN", "role": "primary"}
+{"country_name": "Ecuador", "crisis_id": 115, "id": 174, "iso3": "ECU", "role": "primary"}
+{"country_name": "Italy", "crisis_id": 116, "id": 175, "iso3": "ITA", "role": "primary"}
+{"country_name": "Italy", "crisis_id": 117, "id": 176, "iso3": "ITA", "role": "primary"}
+{"country_name": "Mexico", "crisis_id": 118, "id": 177, "iso3": "MEX", "role": "primary"}
+{"country_name": "Mexico", "crisis_id": 119, "id": 178, "iso3": "MEX", "role": "primary"}
+{"country_name": "Hawaii", "crisis_id": 120, "id": 179, "iso3": null, "role": "primary"}
+{"country_name": "Indonesia", "crisis_id": 121, "id": 180, "iso3": "IDN", "role": "primary"}
+{"country_name": "Indonesia", "crisis_id": 122, "id": 181, "iso3": "IDN", "role": "primary"}
+{"country_name": "Indonesia", "crisis_id": 123, "id": 182, "iso3": "IDN", "role": "primary"}
+{"country_name": "Indonesia", "crisis_id": 124, "id": 183, "iso3": "IDN", "role": "primary"}
+{"country_name": "Indonesia", "crisis_id": 125, "id": 184, "iso3": "IDN", "role": "primary"}
+{"country_name": "USA", "crisis_id": 126, "id": 185, "iso3": "USA", "role": "primary"}
+{"country_name": "USA", "crisis_id": 127, "id": 186, "iso3": "USA", "role": "primary"}
+{"country_name": "Philippines", "crisis_id": 128, "id": 187, "iso3": "PHL", "role": "primary"}
+{"country_name": "Albania", "crisis_id": 129, "id": 188, "iso3": "ALB", "role": "primary"}
+{"country_name": "Turkey", "crisis_id": 130, "id": 189, "iso3": "TUR", "role": "primary"}
+{"country_name": "Croatia", "crisis_id": 131, "id": 190, "iso3": "HRV", "role": "primary"}
+{"country_name": "Japan", "crisis_id": 132, "id": 191, "iso3": "JPN", "role": "primary"}
+{"country_name": "Greece", "crisis_id": 133, "id": 192, "iso3": "GRC", "role": "primary"}
+{"country_name": "Japan", "crisis_id": 134, "id": 193, "iso3": "JPN", "role": "primary"}
+{"country_name": "Afghanistan", "crisis_id": 135, "id": 194, "iso3": "AFG", "role": "primary"}
+{"country_name": "Turkey", "crisis_id": 136, "id": 195, "iso3": "TUR", "role": "primary"}
+{"country_name": "Syria", "crisis_id": 136, "id": 196, "iso3": "SYR", "role": "affected"}
+{"country_name": "Morocco", "crisis_id": 137, "id": 197, "iso3": "MAR", "role": "primary"}
+{"country_name": "Afghanistan", "crisis_id": 138, "id": 198, "iso3": "AFG", "role": "primary"}
+{"country_name": "India", "crisis_id": 139, "id": 199, "iso3": "IND", "role": "primary"}
+{"country_name": "Indonesia", "crisis_id": 139, "id": 200, "iso3": "IDN", "role": "affected"}
+{"country_name": "Mauritius", "crisis_id": 139, "id": 201, "iso3": null, "role": "affected"}
+{"country_name": "Global", "crisis_id": 140, "id": 202, "iso3": null, "role": "primary"}
+{"country_name": "Haiti", "crisis_id": 141, "id": 203, "iso3": "HTI", "role": "primary"}
+{"country_name": "Turkey", "crisis_id": 142, "id": 204, "iso3": "TUR", "role": "primary"}
+{"country_name": "South Africa", "crisis_id": 142, "id": 205, "iso3": "ZAF", "role": "affected"}
+{"country_name": "United Arab Emirates", "crisis_id": 142, "id": 206, "iso3": null, "role": "affected"}
+{"country_name": "Saudi Arabia", "crisis_id": 143, "id": 207, "iso3": "SAU", "role": "primary"}
+{"country_name": "United Arab Emirates", "crisis_id": 143, "id": 208, "iso3": null, "role": "affected"}
+{"country_name": "Qatar", "crisis_id": 143, "id": 209, "iso3": null, "role": "affected"}
+{"country_name": "Jordan", "crisis_id": 143, "id": 210, "iso3": "JOR", "role": "affected"}
+{"country_name": "Guinea", "crisis_id": 144, "id": 211, "iso3": "GIN", "role": "primary"}
+{"country_name": "Sierra Leone", "crisis_id": 144, "id": 212, "iso3": "SLE", "role": "affected"}
+{"country_name": "Liberia", "crisis_id": 144, "id": 213, "iso3": "LBR", "role": "affected"}
+{"country_name": "Mali", "crisis_id": 144, "id": 214, "iso3": "MLI", "role": "affected"}
+{"country_name": "Nigeria", "crisis_id": 144, "id": 215, "iso3": "NGA", "role": "affected"}
+{"country_name": "Brazil", "crisis_id": 145, "id": 216, "iso3": "BRA", "role": "primary"}
+{"country_name": "Colombia", "crisis_id": 145, "id": 217, "iso3": "COL", "role": "affected"}
+{"country_name": "Honduras", "crisis_id": 145, "id": 218, "iso3": "HND", "role": "affected"}
+{"country_name": "El Salvador", "crisis_id": 145, "id": 219, "iso3": "SLV", "role": "affected"}
+{"country_name": "Brazil", "crisis_id": 146, "id": 220, "iso3": "BRA", "role": "primary"}
+{"country_name": "Madagascar", "crisis_id": 147, "id": 221, "iso3": "MDG", "role": "primary"}
+{"country_name": "India", "crisis_id": 148, "id": 222, "iso3": "IND", "role": "primary"}
+{"country_name": "Democratic Republic of Congo", "crisis_id": 149, "id": 223, "iso3": null, "role": "primary"}
+{"country_name": "Uganda", "crisis_id": 149, "id": 224, "iso3": "UGA", "role": "affected"}
+{"country_name": "India", "crisis_id": 150, "id": 225, "iso3": "IND", "role": "primary"}
+{"country_name": "Samoa", "crisis_id": 151, "id": 226, "iso3": null, "role": "primary"}
+{"country_name": "Tonga", "crisis_id": 151, "id": 227, "iso3": "TON", "role": "affected"}
+{"country_name": "Democratic Republic of Congo", "crisis_id": 152, "id": 228, "iso3": null, "role": "primary"}
+{"country_name": "Sudan", "crisis_id": 152, "id": 229, "iso3": "SDN", "role": "affected"}
+{"country_name": "Global", "crisis_id": 153, "id": 230, "iso3": null, "role": "primary"}
+{"country_name": "China", "crisis_id": 154, "id": 231, "iso3": "CHN", "role": "primary"}
+{"country_name": "Multiple countries", "crisis_id": 155, "id": 232, "iso3": null, "role": "primary"}
+{"country_name": "China", "crisis_id": 156, "id": 233, "iso3": "CHN", "role": "primary"}
+{"country_name": "Hong Kong", "crisis_id": 156, "id": 234, "iso3": "HKG", "role": "affected"}
+{"country_name": "Vietnam", "crisis_id": 156, "id": 235, "iso3": "VNM", "role": "affected"}
+{"country_name": "Singapore", "crisis_id": 156, "id": 236, "iso3": null, "role": "affected"}
+{"country_name": "Canada", "crisis_id": 156, "id": 237, "iso3": "CAN", "role": "affected"}
+{"country_name": "Thailand", "crisis_id": 156, "id": 238, "iso3": "THA", "role": "affected"}
+{"country_name": "USA", "crisis_id": 156, "id": 239, "iso3": "USA", "role": "affected"}
+{"country_name": "USA", "crisis_id": 157, "id": 240, "iso3": "USA", "role": "primary"}
+{"country_name": "Multiple countries", "crisis_id": 158, "id": 241, "iso3": null, "role": "primary"}
+{"country_name": "Multiple countries", "crisis_id": 159, "id": 242, "iso3": null, "role": "primary"}
+{"country_name": "Haiti", "crisis_id": 160, "id": 243, "iso3": "HTI", "role": "primary"}
+{"country_name": "Yemen", "crisis_id": 161, "id": 244, "iso3": "YEM", "role": "primary"}
+{"country_name": "Germany", "crisis_id": 162, "id": 245, "iso3": "DEU", "role": "primary"}
+{"country_name": "Germany", "crisis_id": 163, "id": 246, "iso3": "DEU", "role": "primary"}
+{"country_name": "Saudi Arabia", "crisis_id": 164, "id": 247, "iso3": "SAU", "role": "primary"}
+{"country_name": "Saudi Arabia", "crisis_id": 165, "id": 248, "iso3": "SAU", "role": "primary"}
+{"country_name": "Iran", "crisis_id": 165, "id": 249, "iso3": "IRN", "role": "affected"}
+{"country_name": "United Arab Emirates", "crisis_id": 165, "id": 250, "iso3": null, "role": "affected"}
+{"country_name": "China", "crisis_id": 166, "id": 251, "iso3": "CHN", "role": "primary"}
+{"country_name": "Multiple countries", "crisis_id": 167, "id": 252, "iso3": null, "role": "primary"}
+{"country_name": "Multiple countries", "crisis_id": 168, "id": 253, "iso3": null, "role": "primary"}
+{"country_name": "South Sudan", "crisis_id": 169, "id": 254, "iso3": "SSD", "role": "primary"}
+{"country_name": "Mali", "crisis_id": 169, "id": 255, "iso3": "MLI", "role": "affected"}
+{"country_name": "Ethiopia", "crisis_id": 169, "id": 256, "iso3": "ETH", "role": "affected"}
+{"country_name": "Guinea", "crisis_id": 170, "id": 257, "iso3": "GIN", "role": "primary"}
+{"country_name": "Liberia", "crisis_id": 170, "id": 258, "iso3": "LBR", "role": "affected"}
+{"country_name": "Sierra Leone", "crisis_id": 170, "id": 259, "iso3": "SLE", "role": "affected"}
+{"country_name": "Guinea", "crisis_id": 171, "id": 260, "iso3": "GIN", "role": "primary"}
+{"country_name": "Liberia", "crisis_id": 171, "id": 261, "iso3": "LBR", "role": "affected"}
+{"country_name": "Sierra Leone", "crisis_id": 171, "id": 262, "iso3": "SLE", "role": "affected"}
+{"country_name": "India", "crisis_id": 172, "id": 263, "iso3": "IND", "role": "primary"}
+{"country_name": "Thailand", "crisis_id": 173, "id": 264, "iso3": "THA", "role": "primary"}
+{"country_name": "Indonesia", "crisis_id": 173, "id": 265, "iso3": "IDN", "role": "affected"}
+{"country_name": "Malaysia", "crisis_id": 173, "id": 266, "iso3": "MYS", "role": "affected"}
+{"country_name": "Philippines", "crisis_id": 173, "id": 267, "iso3": "PHL", "role": "affected"}
+{"country_name": "Vietnam", "crisis_id": 173, "id": 268, "iso3": "VNM", "role": "affected"}
+{"country_name": "Brazil", "crisis_id": 174, "id": 269, "iso3": "BRA", "role": "primary"}
+{"country_name": "Colombia", "crisis_id": 174, "id": 270, "iso3": "COL", "role": "affected"}
+{"country_name": "El Salvador", "crisis_id": 174, "id": 271, "iso3": "SLV", "role": "affected"}
+{"country_name": "Puerto Rico", "crisis_id": 174, "id": 272, "iso3": "PRI", "role": "affected"}
+{"country_name": "USA", "crisis_id": 174, "id": 273, "iso3": "USA", "role": "affected"}
+{"country_name": "United States", "crisis_id": 175, "id": 274, "iso3": "USA", "role": "primary"}
+{"country_name": "Canada", "crisis_id": 175, "id": 275, "iso3": "CAN", "role": "affected"}
+{"country_name": "Brazil", "crisis_id": 175, "id": 276, "iso3": "BRA", "role": "affected"}
+{"country_name": "Mexico", "crisis_id": 175, "id": 277, "iso3": "MEX", "role": "affected"}
+{"country_name": "Multiple countries", "crisis_id": 176, "id": 278, "iso3": null, "role": "primary"}
+{"country_name": "South Korea", "crisis_id": 177, "id": 279, "iso3": "KOR", "role": "primary"}
+{"country_name": "South Korea", "crisis_id": 178, "id": 280, "iso3": "KOR", "role": "primary"}
+{"country_name": "Brazil", "crisis_id": 179, "id": 281, "iso3": "BRA", "role": "primary"}
+{"country_name": "Yemen", "crisis_id": 180, "id": 282, "iso3": "YEM", "role": "primary"}
+{"country_name": "India", "crisis_id": 181, "id": 283, "iso3": "IND", "role": "primary"}
+{"country_name": "China", "crisis_id": 182, "id": 284, "iso3": "CHN", "role": "primary"}
+{"country_name": "China", "crisis_id": 183, "id": 285, "iso3": "CHN", "role": "primary"}
+{"country_name": "Afghanistan", "crisis_id": 184, "id": 286, "iso3": "AFG", "role": "primary"}
+{"country_name": "Pakistan", "crisis_id": 184, "id": 287, "iso3": "PAK", "role": "affected"}
+{"country_name": "Yemen", "crisis_id": 185, "id": 288, "iso3": "YEM", "role": "primary"}
+{"country_name": "Madagascar", "crisis_id": 186, "id": 289, "iso3": "MDG", "role": "primary"}
+{"country_name": "Brazil", "crisis_id": 187, "id": 290, "iso3": "BRA", "role": "primary"}
+{"country_name": "Niger", "crisis_id": 188, "id": 291, "iso3": "NER", "role": "primary"}
+{"country_name": "Nigeria", "crisis_id": 188, "id": 292, "iso3": "NGA", "role": "affected"}
+{"country_name": "Nigeria", "crisis_id": 189, "id": 293, "iso3": "NGA", "role": "primary"}
+{"country_name": "Congo", "crisis_id": 190, "id": 294, "iso3": "COD", "role": "primary"}
+{"country_name": "Congo", "crisis_id": 191, "id": 295, "iso3": "COD", "role": "primary"}
+{"country_name": "Congo", "crisis_id": 192, "id": 296, "iso3": "COD", "role": "primary"}
+{"country_name": "Congo", "crisis_id": 193, "id": 297, "iso3": "COD", "role": "primary"}
+{"country_name": "Multiple countries", "crisis_id": 194, "id": 298, "iso3": null, "role": "primary"}
+{"country_name": "India", "crisis_id": 195, "id": 299, "iso3": "IND", "role": "primary"}
+{"country_name": "Uganda", "crisis_id": 196, "id": 300, "iso3": "UGA", "role": "primary"}
+{"country_name": "Congo", "crisis_id": 197, "id": 301, "iso3": "COD", "role": "primary"}
+{"country_name": "Rwanda", "crisis_id": 198, "id": 302, "iso3": "RWA", "role": "primary"}
+{"country_name": "Democratic Republic of Congo", "crisis_id": 198, "id": 303, "iso3": null, "role": "affected"}
+{"country_name": "United States", "crisis_id": 199, "id": 304, "iso3": "USA", "role": "primary"}
+{"country_name": "United States", "crisis_id": 200, "id": 305, "iso3": "USA", "role": "primary"}
+{"country_name": "Global", "crisis_id": 201, "id": 306, "iso3": null, "role": "primary"}
+{"country_name": "Multiple countries", "crisis_id": 202, "id": 307, "iso3": null, "role": "primary"}
+{"country_name": "Multiple countries", "crisis_id": 203, "id": 308, "iso3": null, "role": "primary"}
+{"country_name": "China", "crisis_id": 204, "id": 309, "iso3": "CHN", "role": "primary"}
+{"country_name": "India", "crisis_id": 205, "id": 310, "iso3": "IND", "role": "primary"}
+{"country_name": "Pakistan", "crisis_id": 205, "id": 311, "iso3": "PAK", "role": "affected"}
+{"country_name": "Bangladesh", "crisis_id": 205, "id": 312, "iso3": "BGD", "role": "affected"}
+{"country_name": "Nigeria", "crisis_id": 206, "id": 313, "iso3": "NGA", "role": "primary"}
+{"country_name": "Ethiopia", "crisis_id": 206, "id": 314, "iso3": "ETH", "role": "affected"}
+{"country_name": "South Africa", "crisis_id": 206, "id": 315, "iso3": "ZAF", "role": "affected"}
+{"country_name": "Kenya", "crisis_id": 206, "id": 316, "iso3": "KEN", "role": "affected"}
+{"country_name": "Multiple countries", "crisis_id": 207, "id": 317, "iso3": null, "role": "primary"}
+{"country_name": "Multiple countries", "crisis_id": 208, "id": 318, "iso3": null, "role": "primary"}
+{"country_name": "United States", "crisis_id": 209, "id": 319, "iso3": "USA", "role": "primary"}
+{"country_name": "Brazil", "crisis_id": 210, "id": 320, "iso3": "BRA", "role": "primary"}
+{"country_name": "Colombia", "crisis_id": 210, "id": 321, "iso3": "COL", "role": "affected"}
+{"country_name": "Mexico", "crisis_id": 210, "id": 322, "iso3": "MEX", "role": "affected"}
+{"country_name": "Argentina", "crisis_id": 210, "id": 323, "iso3": "ARG", "role": "affected"}
+{"country_name": "Somalia", "crisis_id": 211, "id": 324, "iso3": "SOM", "role": "primary"}
+{"country_name": "China", "crisis_id": 212, "id": 325, "iso3": "CHN", "role": "primary"}
+{"country_name": "China", "crisis_id": 213, "id": 326, "iso3": "CHN", "role": "primary"}
+{"country_name": "France", "crisis_id": 214, "id": 327, "iso3": "FRA", "role": "primary"}
+{"country_name": "Belgium", "crisis_id": 214, "id": 328, "iso3": "BEL", "role": "affected"}
+{"country_name": "United States", "crisis_id": 215, "id": 329, "iso3": "USA", "role": "primary"}
+{"country_name": "China", "crisis_id": 216, "id": 330, "iso3": "CHN", "role": "primary"}
+{"country_name": "China", "crisis_id": 217, "id": 331, "iso3": "CHN", "role": "primary"}
+{"country_name": "United States", "crisis_id": 218, "id": 332, "iso3": "USA", "role": "primary"}
+{"country_name": "United States", "crisis_id": 219, "id": 333, "iso3": "USA", "role": "primary"}
+{"country_name": "United Kingdom", "crisis_id": 220, "id": 334, "iso3": "GBR", "role": "primary"}
+{"country_name": "China", "crisis_id": 221, "id": 335, "iso3": "CHN", "role": "primary"}
+{"country_name": "Chile", "crisis_id": 222, "id": 336, "iso3": "CHL", "role": "primary"}
+{"country_name": "Japan", "crisis_id": 222, "id": 337, "iso3": "JPN", "role": "affected"}
+{"country_name": "Hawaii", "crisis_id": 222, "id": 338, "iso3": null, "role": "affected"}
+{"country_name": "Vietnam", "crisis_id": 223, "id": 339, "iso3": "VNM", "role": "primary"}
+{"country_name": "Italy", "crisis_id": 224, "id": 340, "iso3": "ITA", "role": "primary"}
+{"country_name": "Bangladesh", "crisis_id": 225, "id": 341, "iso3": "BGD", "role": "primary"}
+{"country_name": "United States", "crisis_id": 226, "id": 342, "iso3": "USA", "role": "primary"}
+{"country_name": "Bangladesh", "crisis_id": 227, "id": 343, "iso3": "BGD", "role": "primary"}
+{"country_name": "Italy", "crisis_id": 228, "id": 344, "iso3": "ITA", "role": "primary"}
+{"country_name": "Italy", "crisis_id": 229, "id": 345, "iso3": "ITA", "role": "primary"}
+{"country_name": "Ethiopia", "crisis_id": 230, "id": 346, "iso3": "ETH", "role": "primary"}
+{"country_name": "Sudan", "crisis_id": 230, "id": 347, "iso3": "SDN", "role": "affected"}
+{"country_name": "Somalia", "crisis_id": 230, "id": 348, "iso3": "SOM", "role": "affected"}
+{"country_name": "South Korea", "crisis_id": 231, "id": 349, "iso3": "KOR", "role": "primary"}
+{"country_name": "Ukraine", "crisis_id": 232, "id": 350, "iso3": "UKR", "role": "primary"}
+{"country_name": "Belarus", "crisis_id": 232, "id": 351, "iso3": null, "role": "affected"}
+{"country_name": "Russia", "crisis_id": 232, "id": 352, "iso3": "RUS", "role": "affected"}
+{"country_name": "Hong Kong", "crisis_id": 233, "id": 353, "iso3": "HKG", "role": "primary"}
+{"country_name": "Philippines", "crisis_id": 234, "id": 354, "iso3": "PHL", "role": "primary"}
+{"country_name": "United States", "crisis_id": 235, "id": 355, "iso3": "USA", "role": "primary"}
+{"country_name": "India", "crisis_id": 236, "id": 356, "iso3": "IND", "role": "primary"}
+{"country_name": "United States", "crisis_id": 237, "id": 357, "iso3": "USA", "role": "primary"}
+{"country_name": "Norway", "crisis_id": 238, "id": 358, "iso3": "NOR", "role": "primary"}
+{"country_name": "China", "crisis_id": 239, "id": 359, "iso3": "CHN", "role": "primary"}
+{"country_name": "Bangladesh", "crisis_id": 240, "id": 360, "iso3": "BGD", "role": "primary"}
+{"country_name": "Germany", "crisis_id": 241, "id": 361, "iso3": "DEU", "role": "primary"}
+{"country_name": "Czech Republic", "crisis_id": 241, "id": 362, "iso3": "CZE", "role": "affected"}
+{"country_name": "Austria", "crisis_id": 241, "id": 363, "iso3": "AUT", "role": "affected"}
+{"country_name": "Poland", "crisis_id": 241, "id": 364, "iso3": "POL", "role": "affected"}
+{"country_name": "India", "crisis_id": 242, "id": 365, "iso3": "IND", "role": "primary"}
+{"country_name": "Germany", "crisis_id": 243, "id": 366, "iso3": "DEU", "role": "primary"}
+{"country_name": "Czech Republic", "crisis_id": 243, "id": 367, "iso3": "CZE", "role": "affected"}
+{"country_name": "Austria", "crisis_id": 243, "id": 368, "iso3": "AUT", "role": "affected"}
+{"country_name": "Hungary", "crisis_id": 243, "id": 369, "iso3": "HUN", "role": "affected"}
+{"country_name": "Bangladesh", "crisis_id": 244, "id": 370, "iso3": "BGD", "role": "primary"}
+{"country_name": "India", "crisis_id": 245, "id": 371, "iso3": "IND", "role": "primary"}
+{"country_name": "Bangladesh", "crisis_id": 246, "id": 372, "iso3": "BGD", "role": "primary"}
+{"country_name": "Sierra Leone", "crisis_id": 247, "id": 373, "iso3": "SLE", "role": "primary"}
+{"country_name": "China", "crisis_id": 248, "id": 374, "iso3": "CHN", "role": "primary"}
+{"country_name": "United States", "crisis_id": 249, "id": 375, "iso3": "USA", "role": "primary"}
+{"country_name": "Samoa", "crisis_id": 250, "id": 376, "iso3": null, "role": "primary"}
+{"country_name": "Tonga", "crisis_id": 250, "id": 377, "iso3": "TON", "role": "affected"}
+{"country_name": "Pakistan", "crisis_id": 251, "id": 378, "iso3": "PAK", "role": "primary"}
+{"country_name": "Russia", "crisis_id": 252, "id": 379, "iso3": "RUS", "role": "primary"}
+{"country_name": "Russia", "crisis_id": 253, "id": 380, "iso3": "RUS", "role": "primary"}
+{"country_name": "China", "crisis_id": 254, "id": 381, "iso3": "CHN", "role": "primary"}
+{"country_name": "Thailand", "crisis_id": 255, "id": 382, "iso3": "THA", "role": "primary"}
+{"country_name": "India", "crisis_id": 256, "id": 383, "iso3": "IND", "role": "primary"}
+{"country_name": "Bangladesh", "crisis_id": 256, "id": 384, "iso3": "BGD", "role": "affected"}
+{"country_name": "Nepal", "crisis_id": 257, "id": 385, "iso3": "NPL", "role": "primary"}
+{"country_name": "Germany", "crisis_id": 258, "id": 386, "iso3": "DEU", "role": "primary"}
+{"country_name": "Austria", "crisis_id": 258, "id": 387, "iso3": "AUT", "role": "affected"}
+{"country_name": "Hungary", "crisis_id": 258, "id": 388, "iso3": "HUN", "role": "affected"}
+{"country_name": "Czech Republic", "crisis_id": 258, "id": 389, "iso3": "CZE", "role": "affected"}
+{"country_name": "Germany", "crisis_id": 259, "id": 390, "iso3": "DEU", "role": "primary"}
+{"country_name": "Czech Republic", "crisis_id": 259, "id": 391, "iso3": "CZE", "role": "affected"}
+{"country_name": "Austria", "crisis_id": 259, "id": 392, "iso3": "AUT", "role": "affected"}
+{"country_name": "Poland", "crisis_id": 259, "id": 393, "iso3": "POL", "role": "affected"}
+{"country_name": "India", "crisis_id": 260, "id": 394, "iso3": "IND", "role": "primary"}
+{"country_name": "China", "crisis_id": 261, "id": 395, "iso3": "CHN", "role": "primary"}
+{"country_name": "Myanmar", "crisis_id": 262, "id": 396, "iso3": "MMR", "role": "primary"}
+{"country_name": "Thailand", "crisis_id": 262, "id": 397, "iso3": "THA", "role": "affected"}
+{"country_name": "India", "crisis_id": 263, "id": 398, "iso3": "IND", "role": "primary"}
+{"country_name": "India", "crisis_id": 264, "id": 399, "iso3": "IND", "role": "primary"}
+{"country_name": "China", "crisis_id": 265, "id": 400, "iso3": "CHN", "role": "primary"}
+{"country_name": "Bangladesh", "crisis_id": 266, "id": 401, "iso3": "BGD", "role": "primary"}
+{"country_name": "Bangladesh", "crisis_id": 267, "id": 402, "iso3": "BGD", "role": "primary"}
+{"country_name": "India", "crisis_id": 267, "id": 403, "iso3": "IND", "role": "affected"}
+{"country_name": "Japan", "crisis_id": 268, "id": 404, "iso3": "JPN", "role": "primary"}
+{"country_name": "Niger", "crisis_id": 269, "id": 405, "iso3": "NER", "role": "primary"}
+{"country_name": "Mali", "crisis_id": 269, "id": 406, "iso3": "MLI", "role": "affected"}
+{"country_name": "Burkina Faso", "crisis_id": 269, "id": 407, "iso3": null, "role": "affected"}
+{"country_name": "Senegal", "crisis_id": 269, "id": 408, "iso3": "SEN", "role": "affected"}
+{"country_name": "India", "crisis_id": 270, "id": 409, "iso3": "IND", "role": "primary"}
+{"country_name": "United States", "crisis_id": 271, "id": 410, "iso3": "USA", "role": "primary"}
+{"country_name": "Kenya", "crisis_id": 272, "id": 411, "iso3": "KEN", "role": "primary"}
+{"country_name": "Somalia", "crisis_id": 272, "id": 412, "iso3": "SOM", "role": "affected"}
+{"country_name": "Uganda", "crisis_id": 272, "id": 413, "iso3": "UGA", "role": "affected"}
+{"country_name": "South Sudan", "crisis_id": 272, "id": 414, "iso3": "SSD", "role": "affected"}
+{"country_name": "Iran", "crisis_id": 273, "id": 415, "iso3": "IRN", "role": "primary"}
+{"country_name": "Sudan", "crisis_id": 274, "id": 416, "iso3": "SDN", "role": "primary"}
+{"country_name": "South Sudan", "crisis_id": 274, "id": 417, "iso3": "SSD", "role": "affected"}
+{"country_name": "Egypt", "crisis_id": 274, "id": 418, "iso3": "EGY", "role": "affected"}
+{"country_name": "Thailand", "crisis_id": 275, "id": 419, "iso3": "THA", "role": "primary"}
+{"country_name": "Laos", "crisis_id": 275, "id": 420, "iso3": "LAO", "role": "affected"}
+{"country_name": "Myanmar", "crisis_id": 275, "id": 421, "iso3": "MMR", "role": "affected"}
+{"country_name": "Bangladesh", "crisis_id": 276, "id": 422, "iso3": "BGD", "role": "primary"}
+{"country_name": "India", "crisis_id": 277, "id": 423, "iso3": "IND", "role": "primary"}
+{"country_name": "Bangladesh", "crisis_id": 277, "id": 424, "iso3": "BGD", "role": "affected"}
+{"country_name": "Pakistan", "crisis_id": 277, "id": 425, "iso3": "PAK", "role": "affected"}
+{"country_name": "Japan", "crisis_id": 278, "id": 426, "iso3": "JPN", "role": "primary"}
+{"country_name": "Bangladesh", "crisis_id": 279, "id": 427, "iso3": "BGD", "role": "primary"}
+{"country_name": "Germany", "crisis_id": 280, "id": 428, "iso3": "DEU", "role": "primary"}
+{"country_name": "Belgium", "crisis_id": 280, "id": 429, "iso3": "BEL", "role": "affected"}
+{"country_name": "Australia", "crisis_id": 281, "id": 430, "iso3": "AUS", "role": "primary"}
+{"country_name": "Pakistan", "crisis_id": 282, "id": 431, "iso3": "PAK", "role": "primary"}
+{"country_name": "Brazil", "crisis_id": 283, "id": 432, "iso3": "BRA", "role": "primary"}
+{"country_name": "Libya", "crisis_id": 284, "id": 433, "iso3": "LBY", "role": "primary"}
+{"country_name": "Greece", "crisis_id": 285, "id": 434, "iso3": "GRC", "role": "primary"}
+{"country_name": "Brazil", "crisis_id": 286, "id": 435, "iso3": "BRA", "role": "primary"}
+{"country_name": "United States", "crisis_id": 287, "id": 436, "iso3": "USA", "role": "primary"}
+{"country_name": "Canada", "crisis_id": 287, "id": 437, "iso3": "CAN", "role": "affected"}
+{"country_name": "France", "crisis_id": 288, "id": 438, "iso3": "FRA", "role": "primary"}
+{"country_name": "Italy", "crisis_id": 288, "id": 439, "iso3": "ITA", "role": "affected"}
+{"country_name": "Spain", "crisis_id": 288, "id": 440, "iso3": "ESP", "role": "affected"}
+{"country_name": "Germany", "crisis_id": 288, "id": 441, "iso3": "DEU", "role": "affected"}
+{"country_name": "UK", "crisis_id": 288, "id": 442, "iso3": null, "role": "affected"}
+{"country_name": "Europe", "crisis_id": 288, "id": 443, "iso3": null, "role": "affected"}
+{"country_name": "France", "crisis_id": 289, "id": 444, "iso3": "FRA", "role": "primary"}
+{"country_name": "Germany", "crisis_id": 289, "id": 445, "iso3": "DEU", "role": "affected"}
+{"country_name": "Italy", "crisis_id": 289, "id": 446, "iso3": "ITA", "role": "affected"}
+{"country_name": "Spain", "crisis_id": 289, "id": 447, "iso3": "ESP", "role": "affected"}
+{"country_name": "Russia", "crisis_id": 290, "id": 448, "iso3": "RUS", "role": "primary"}
+{"country_name": "Russia", "crisis_id": 291, "id": 449, "iso3": "RUS", "role": "primary"}
+{"country_name": "India", "crisis_id": 292, "id": 450, "iso3": "IND", "role": "primary"}
+{"country_name": "United States", "crisis_id": 293, "id": 451, "iso3": "USA", "role": "primary"}
+{"country_name": "Canada", "crisis_id": 293, "id": 452, "iso3": "CAN", "role": "affected"}
+{"country_name": "USA", "crisis_id": 294, "id": 453, "iso3": "USA", "role": "primary"}
+{"country_name": "Canada", "crisis_id": 294, "id": 454, "iso3": "CAN", "role": "affected"}
+{"country_name": "India", "crisis_id": 295, "id": 455, "iso3": "IND", "role": "primary"}
+{"country_name": "USA", "crisis_id": 296, "id": 456, "iso3": "USA", "role": "primary"}
+{"country_name": "USA", "crisis_id": 297, "id": 457, "iso3": "USA", "role": "primary"}
+{"country_name": "USA", "crisis_id": 298, "id": 458, "iso3": "USA", "role": "primary"}
+{"country_name": "USA", "crisis_id": 299, "id": 459, "iso3": "USA", "role": "primary"}
+{"country_name": "USA", "crisis_id": 300, "id": 460, "iso3": "USA", "role": "primary"}
+{"country_name": "USA", "crisis_id": 301, "id": 461, "iso3": "USA", "role": "primary"}
+{"country_name": "Jamaica", "crisis_id": 302, "id": 462, "iso3": null, "role": "primary"}
+{"country_name": "Caribbean Islands", "crisis_id": 302, "id": 463, "iso3": null, "role": "affected"}
+{"country_name": "Mexico", "crisis_id": 302, "id": 464, "iso3": "MEX", "role": "affected"}
+{"country_name": "USA", "crisis_id": 302, "id": 465, "iso3": "USA", "role": "affected"}
+{"country_name": "USA", "crisis_id": 303, "id": 466, "iso3": "USA", "role": "primary"}
+{"country_name": "Puerto Rico", "crisis_id": 303, "id": 467, "iso3": "PRI", "role": "affected"}
+{"country_name": "US Virgin Islands", "crisis_id": 303, "id": 468, "iso3": null, "role": "affected"}
+{"country_name": "Dominica", "crisis_id": 303, "id": 469, "iso3": null, "role": "affected"}
+{"country_name": "Guadalupe", "crisis_id": 303, "id": 470, "iso3": null, "role": "affected"}
+{"country_name": "Montserrat", "crisis_id": 303, "id": 471, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 304, "id": 472, "iso3": "USA", "role": "primary"}
+{"country_name": "Bahamas", "crisis_id": 304, "id": 473, "iso3": null, "role": "affected"}
+{"country_name": "Turks and Caicos", "crisis_id": 304, "id": 474, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 305, "id": 475, "iso3": "USA", "role": "primary"}
+{"country_name": "Colombia", "crisis_id": 305, "id": 476, "iso3": "COL", "role": "affected"}
+{"country_name": "Jamaica", "crisis_id": 305, "id": 477, "iso3": null, "role": "affected"}
+{"country_name": "Panama", "crisis_id": 305, "id": 478, "iso3": "PAN", "role": "affected"}
+{"country_name": "USA", "crisis_id": 306, "id": 479, "iso3": "USA", "role": "primary"}
+{"country_name": "Honduras", "crisis_id": 307, "id": 480, "iso3": "HND", "role": "primary"}
+{"country_name": "Guatemala", "crisis_id": 307, "id": 481, "iso3": "GTM", "role": "affected"}
+{"country_name": "Nicaragua", "crisis_id": 307, "id": 482, "iso3": "NIC", "role": "affected"}
+{"country_name": "El Salvador", "crisis_id": 307, "id": 483, "iso3": "SLV", "role": "affected"}
+{"country_name": "Belize", "crisis_id": 307, "id": 484, "iso3": null, "role": "affected"}
+{"country_name": "Costa Rica", "crisis_id": 307, "id": 485, "iso3": "CRI", "role": "affected"}
+{"country_name": "Panama", "crisis_id": 307, "id": 486, "iso3": "PAN", "role": "affected"}
+{"country_name": "USA", "crisis_id": 308, "id": 487, "iso3": "USA", "role": "primary"}
+{"country_name": "USA", "crisis_id": 309, "id": 488, "iso3": "USA", "role": "primary"}
+{"country_name": "USA", "crisis_id": 310, "id": 489, "iso3": "USA", "role": "primary"}
+{"country_name": "USA", "crisis_id": 311, "id": 490, "iso3": "USA", "role": "primary"}
+{"country_name": "Caribbean islands", "crisis_id": 312, "id": 491, "iso3": null, "role": "primary"}
+{"country_name": "USA", "crisis_id": 312, "id": 492, "iso3": "USA", "role": "affected"}
+{"country_name": "Colombia", "crisis_id": 312, "id": 493, "iso3": "COL", "role": "affected"}
+{"country_name": "Venezuela", "crisis_id": 312, "id": 494, "iso3": "VEN", "role": "affected"}
+{"country_name": "United States", "crisis_id": 313, "id": 495, "iso3": "USA", "role": "primary"}
+{"country_name": "United States", "crisis_id": 314, "id": 496, "iso3": "USA", "role": "primary"}
+{"country_name": "Mexico", "crisis_id": 314, "id": 497, "iso3": "MEX", "role": "affected"}
+{"country_name": "USA", "crisis_id": 315, "id": 498, "iso3": "USA", "role": "primary"}
+{"country_name": "Mexico", "crisis_id": 315, "id": 499, "iso3": "MEX", "role": "affected"}
+{"country_name": "Jamaica", "crisis_id": 315, "id": 500, "iso3": null, "role": "affected"}
+{"country_name": "Bahamas", "crisis_id": 315, "id": 501, "iso3": null, "role": "affected"}
+{"country_name": "Cayman Islands", "crisis_id": 315, "id": 502, "iso3": null, "role": "affected"}
+{"country_name": "Caribbean islands", "crisis_id": 316, "id": 503, "iso3": null, "role": "primary"}
+{"country_name": "USA", "crisis_id": 316, "id": 504, "iso3": "USA", "role": "affected"}
+{"country_name": "Haiti", "crisis_id": 316, "id": 505, "iso3": "HTI", "role": "affected"}
+{"country_name": "Jamaica", "crisis_id": 316, "id": 506, "iso3": null, "role": "affected"}
+{"country_name": "Mexico", "crisis_id": 317, "id": 507, "iso3": "MEX", "role": "primary"}
+{"country_name": "Guatemala", "crisis_id": 317, "id": 508, "iso3": "GTM", "role": "affected"}
+{"country_name": "USA", "crisis_id": 318, "id": 509, "iso3": "USA", "role": "primary"}
+{"country_name": "Belize", "crisis_id": 318, "id": 510, "iso3": null, "role": "affected"}
+{"country_name": "Mexico", "crisis_id": 318, "id": 511, "iso3": "MEX", "role": "affected"}
+{"country_name": "USA", "crisis_id": 319, "id": 512, "iso3": "USA", "role": "primary"}
+{"country_name": "Haiti", "crisis_id": 320, "id": 513, "iso3": "HTI", "role": "primary"}
+{"country_name": "Jamaica", "crisis_id": 320, "id": 514, "iso3": null, "role": "affected"}
+{"country_name": "Dominican Republic", "crisis_id": 320, "id": 515, "iso3": null, "role": "affected"}
+{"country_name": "Cuba", "crisis_id": 320, "id": 516, "iso3": "CUB", "role": "affected"}
+{"country_name": "USA", "crisis_id": 320, "id": 517, "iso3": "USA", "role": "affected"}
+{"country_name": "United States", "crisis_id": 321, "id": 518, "iso3": "USA", "role": "primary"}
+{"country_name": "Haiti", "crisis_id": 322, "id": 519, "iso3": "HTI", "role": "primary"}
+{"country_name": "Jamaica", "crisis_id": 322, "id": 520, "iso3": null, "role": "affected"}
+{"country_name": "Cuba", "crisis_id": 322, "id": 521, "iso3": "CUB", "role": "affected"}
+{"country_name": "Bahamas", "crisis_id": 322, "id": 522, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 322, "id": 523, "iso3": "USA", "role": "affected"}
+{"country_name": "Turks and Caicos", "crisis_id": 322, "id": 524, "iso3": null, "role": "affected"}
+{"country_name": "Haiti", "crisis_id": 323, "id": 525, "iso3": "HTI", "role": "primary"}
+{"country_name": "Jamaica", "crisis_id": 323, "id": 526, "iso3": null, "role": "affected"}
+{"country_name": "Dominican Republic", "crisis_id": 323, "id": 527, "iso3": null, "role": "affected"}
+{"country_name": "United States", "crisis_id": 324, "id": 528, "iso3": "USA", "role": "primary"}
+{"country_name": "United States", "crisis_id": 325, "id": 529, "iso3": "USA", "role": "primary"}
+{"country_name": "US Virgin Islands", "crisis_id": 326, "id": 530, "iso3": null, "role": "primary"}
+{"country_name": "Puerto Rico", "crisis_id": 326, "id": 531, "iso3": "PRI", "role": "affected"}
+{"country_name": "British Virgin Islands", "crisis_id": 326, "id": 532, "iso3": null, "role": "affected"}
+{"country_name": "Antigua", "crisis_id": 326, "id": 533, "iso3": null, "role": "affected"}
+{"country_name": "Barbuda", "crisis_id": 326, "id": 534, "iso3": null, "role": "affected"}
+{"country_name": "United States", "crisis_id": 327, "id": 535, "iso3": "USA", "role": "primary"}
+{"country_name": "Puerto Rico", "crisis_id": 328, "id": 536, "iso3": "PRI", "role": "primary"}
+{"country_name": "Dominican Republic", "crisis_id": 328, "id": 537, "iso3": null, "role": "affected"}
+{"country_name": "Haiti", "crisis_id": 328, "id": 538, "iso3": "HTI", "role": "affected"}
+{"country_name": "Bahamas", "crisis_id": 329, "id": 539, "iso3": null, "role": "primary"}
+{"country_name": "United States", "crisis_id": 329, "id": 540, "iso3": "USA", "role": "affected"}
+{"country_name": "United States", "crisis_id": 330, "id": 541, "iso3": "USA", "role": "primary"}
+{"country_name": "United States", "crisis_id": 331, "id": 542, "iso3": "USA", "role": "primary"}
+{"country_name": "United States", "crisis_id": 332, "id": 543, "iso3": "USA", "role": "primary"}
+{"country_name": "United Kingdom", "crisis_id": 333, "id": 544, "iso3": "GBR", "role": "primary"}
+{"country_name": "India", "crisis_id": 334, "id": 545, "iso3": "IND", "role": "primary"}
+{"country_name": "India", "crisis_id": 335, "id": 546, "iso3": "IND", "role": "primary"}
+{"country_name": "Ukraine", "crisis_id": 336, "id": 547, "iso3": "UKR", "role": "primary"}
+{"country_name": "Russia", "crisis_id": 336, "id": 548, "iso3": "RUS", "role": "affected"}
+{"country_name": "Belarus", "crisis_id": 336, "id": 549, "iso3": null, "role": "affected"}
+{"country_name": "Europe", "crisis_id": 336, "id": 550, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 337, "id": 551, "iso3": "USA", "role": "primary"}
+{"country_name": "United States", "crisis_id": 338, "id": 552, "iso3": "USA", "role": "primary"}
+{"country_name": "France", "crisis_id": 339, "id": 553, "iso3": "FRA", "role": "primary"}
+{"country_name": "Ivory Coast", "crisis_id": 340, "id": 554, "iso3": null, "role": "primary"}
+{"country_name": "Senegal", "crisis_id": 340, "id": 555, "iso3": "SEN", "role": "affected"}
+{"country_name": "USA", "crisis_id": 341, "id": 556, "iso3": "USA", "role": "primary"}
+{"country_name": "Japan", "crisis_id": 342, "id": 557, "iso3": "JPN", "role": "primary"}
+{"country_name": "USA", "crisis_id": 343, "id": 558, "iso3": "USA", "role": "primary"}
+{"country_name": "Japan", "crisis_id": 344, "id": 559, "iso3": "JPN", "role": "primary"}
+{"country_name": "Bangladesh", "crisis_id": 345, "id": 560, "iso3": "BGD", "role": "primary"}
+{"country_name": "Bangladesh", "crisis_id": 346, "id": 561, "iso3": "BGD", "role": "primary"}
+{"country_name": "Canada", "crisis_id": 347, "id": 562, "iso3": "CAN", "role": "primary"}
+{"country_name": "China", "crisis_id": 348, "id": 563, "iso3": "CHN", "role": "primary"}
+{"country_name": "Venezuela", "crisis_id": 349, "id": 564, "iso3": "VEN", "role": "primary"}
+{"country_name": "Indonesia", "crisis_id": 350, "id": 565, "iso3": "IDN", "role": "primary"}
+{"country_name": "China", "crisis_id": 351, "id": 566, "iso3": "CHN", "role": "primary"}
+{"country_name": "China", "crisis_id": 352, "id": 567, "iso3": "CHN", "role": "primary"}
+{"country_name": "Japan", "crisis_id": 353, "id": 568, "iso3": "JPN", "role": "primary"}
+{"country_name": "Multiple countries", "crisis_id": 354, "id": 569, "iso3": null, "role": "primary"}
+{"country_name": "South Korea", "crisis_id": 355, "id": 570, "iso3": "KOR", "role": "primary"}
+{"country_name": "Multiple countries", "crisis_id": 356, "id": 571, "iso3": null, "role": "primary"}
+{"country_name": "United States", "crisis_id": 357, "id": 572, "iso3": "USA", "role": "primary"}
+{"country_name": "Singapore", "crisis_id": 358, "id": 573, "iso3": null, "role": "primary"}
+{"country_name": "France", "crisis_id": 359, "id": 574, "iso3": "FRA", "role": "primary"}
+{"country_name": "Australia", "crisis_id": 360, "id": 575, "iso3": "AUS", "role": "primary"}
+{"country_name": "India", "crisis_id": 361, "id": 576, "iso3": "IND", "role": "primary"}
+{"country_name": "United Kingdom", "crisis_id": 362, "id": 577, "iso3": "GBR", "role": "primary"}
+{"country_name": "Russia", "crisis_id": 363, "id": 578, "iso3": "RUS", "role": "primary"}
+{"country_name": "Spain", "crisis_id": 364, "id": 579, "iso3": "ESP", "role": "primary"}
+{"country_name": "Iran", "crisis_id": 365, "id": 580, "iso3": "IRN", "role": "primary"}
+{"country_name": "Italy", "crisis_id": 366, "id": 581, "iso3": "ITA", "role": "primary"}
+{"country_name": "Brazil", "crisis_id": 367, "id": 582, "iso3": "BRA", "role": "primary"}
+{"country_name": "Mexico", "crisis_id": 368, "id": 583, "iso3": "MEX", "role": "primary"}
+{"country_name": "New Zealand", "crisis_id": 369, "id": 584, "iso3": "NZL", "role": "primary"}
+{"country_name": "South Africa", "crisis_id": 370, "id": 585, "iso3": "ZAF", "role": "primary"}
+{"country_name": "India", "crisis_id": 371, "id": 586, "iso3": "IND", "role": "primary"}
+{"country_name": "India", "crisis_id": 372, "id": 587, "iso3": "IND", "role": "primary"}
+{"country_name": "Multiple countries", "crisis_id": 373, "id": 588, "iso3": null, "role": "primary"}
+{"country_name": "Thailand", "crisis_id": 374, "id": 589, "iso3": "THA", "role": "primary"}
+{"country_name": "Multiple countries", "crisis_id": 375, "id": 590, "iso3": null, "role": "primary"}
+{"country_name": "Vietnam", "crisis_id": 376, "id": 591, "iso3": "VNM", "role": "primary"}
+{"country_name": "Myanmar", "crisis_id": 377, "id": 592, "iso3": "MMR", "role": "primary"}
+{"country_name": "Multiple countries", "crisis_id": 378, "id": 593, "iso3": null, "role": "primary"}
+{"country_name": "Multiple countries", "crisis_id": 379, "id": 594, "iso3": null, "role": "primary"}
+{"country_name": "China", "crisis_id": 380, "id": 595, "iso3": "CHN", "role": "primary"}
+{"country_name": "China", "crisis_id": 381, "id": 596, "iso3": "CHN", "role": "primary"}
+{"country_name": "Taiwan", "crisis_id": 382, "id": 597, "iso3": "TWN", "role": "primary"}
+{"country_name": "Europe", "crisis_id": 383, "id": 598, "iso3": null, "role": "primary"}
+{"country_name": "Asia", "crisis_id": 383, "id": 599, "iso3": null, "role": "affected"}
+{"country_name": "Africa", "crisis_id": 383, "id": 600, "iso3": null, "role": "affected"}
+{"country_name": "Global", "crisis_id": 384, "id": 601, "iso3": null, "role": "primary"}
+{"country_name": "Europe", "crisis_id": 385, "id": 602, "iso3": null, "role": "primary"}
+{"country_name": "Asia", "crisis_id": 385, "id": 603, "iso3": null, "role": "affected"}
+{"country_name": "Americas", "crisis_id": 385, "id": 604, "iso3": null, "role": "affected"}
+{"country_name": "Global", "crisis_id": 386, "id": 605, "iso3": null, "role": "primary"}
+{"country_name": "Global", "crisis_id": 387, "id": 606, "iso3": null, "role": "primary"}
+{"country_name": "China", "crisis_id": 388, "id": 607, "iso3": "CHN", "role": "primary"}
+{"country_name": "USA", "crisis_id": 389, "id": 608, "iso3": "USA", "role": "primary"}
+{"country_name": "Indonesia", "crisis_id": 390, "id": 609, "iso3": "IDN", "role": "primary"}
+{"country_name": "Thailand", "crisis_id": 390, "id": 610, "iso3": "THA", "role": "affected"}
+{"country_name": "Sri Lanka", "crisis_id": 390, "id": 611, "iso3": "LKA", "role": "affected"}
+{"country_name": "India", "crisis_id": 390, "id": 612, "iso3": "IND", "role": "affected"}
+{"country_name": "Maldives", "crisis_id": 390, "id": 613, "iso3": null, "role": "affected"}
+{"country_name": "Indonesia", "crisis_id": 391, "id": 614, "iso3": "IDN", "role": "primary"}
+{"country_name": "Japan", "crisis_id": 392, "id": 615, "iso3": "JPN", "role": "primary"}
+{"country_name": "Japan", "crisis_id": 393, "id": 616, "iso3": "JPN", "role": "primary"}
+{"country_name": "China", "crisis_id": 394, "id": 617, "iso3": "CHN", "role": "primary"}
+{"country_name": "Taiwan", "crisis_id": 394, "id": 618, "iso3": "TWN", "role": "affected"}
+{"country_name": "Philippines", "crisis_id": 395, "id": 619, "iso3": "PHL", "role": "primary"}
+{"country_name": "Taiwan", "crisis_id": 395, "id": 620, "iso3": "TWN", "role": "affected"}
+{"country_name": "China", "crisis_id": 395, "id": 621, "iso3": "CHN", "role": "affected"}
+{"country_name": "Myanmar", "crisis_id": 396, "id": 622, "iso3": "MMR", "role": "primary"}
+{"country_name": "China", "crisis_id": 397, "id": 623, "iso3": "CHN", "role": "primary"}
+{"country_name": "Philippines", "crisis_id": 397, "id": 624, "iso3": "PHL", "role": "affected"}
+{"country_name": "Philippines", "crisis_id": 398, "id": 625, "iso3": "PHL", "role": "primary"}
+{"country_name": "Vietnam", "crisis_id": 398, "id": 626, "iso3": "VNM", "role": "affected"}
+{"country_name": "Cambodia", "crisis_id": 398, "id": 627, "iso3": "KHM", "role": "affected"}
+{"country_name": "Laos", "crisis_id": 398, "id": 628, "iso3": "LAO", "role": "affected"}
+{"country_name": "Thailand", "crisis_id": 398, "id": 629, "iso3": "THA", "role": "affected"}
+{"country_name": "China", "crisis_id": 399, "id": 630, "iso3": "CHN", "role": "primary"}
+{"country_name": "Philippines", "crisis_id": 400, "id": 631, "iso3": "PHL", "role": "primary"}
+{"country_name": "Vietnam", "crisis_id": 400, "id": 632, "iso3": "VNM", "role": "affected"}
+{"country_name": "Philippines", "crisis_id": 401, "id": 633, "iso3": "PHL", "role": "primary"}
+{"country_name": "Malaysia", "crisis_id": 401, "id": 634, "iso3": "MYS", "role": "affected"}
+{"country_name": "Indonesia", "crisis_id": 401, "id": 635, "iso3": "IDN", "role": "affected"}
+{"country_name": "Taiwan", "crisis_id": 402, "id": 636, "iso3": "TWN", "role": "primary"}
+{"country_name": "China", "crisis_id": 402, "id": 637, "iso3": "CHN", "role": "affected"}
+{"country_name": "Philippines", "crisis_id": 403, "id": 638, "iso3": "PHL", "role": "primary"}
+{"country_name": "Philippines", "crisis_id": 404, "id": 639, "iso3": "PHL", "role": "primary"}
+{"country_name": "Philippines", "crisis_id": 405, "id": 640, "iso3": "PHL", "role": "primary"}
+{"country_name": "Vietnam", "crisis_id": 405, "id": 641, "iso3": "VNM", "role": "affected"}
+{"country_name": "Thailand", "crisis_id": 405, "id": 642, "iso3": "THA", "role": "affected"}
+{"country_name": "China", "crisis_id": 406, "id": 643, "iso3": "CHN", "role": "primary"}
+{"country_name": "Vietnam", "crisis_id": 406, "id": 644, "iso3": "VNM", "role": "affected"}
+{"country_name": "China", "crisis_id": 407, "id": 645, "iso3": "CHN", "role": "primary"}
+{"country_name": "China", "crisis_id": 408, "id": 646, "iso3": "CHN", "role": "primary"}
+{"country_name": "Philippines", "crisis_id": 409, "id": 647, "iso3": "PHL", "role": "primary"}
+{"country_name": "Taiwan", "crisis_id": 410, "id": 648, "iso3": "TWN", "role": "primary"}
+{"country_name": "Philippines", "crisis_id": 410, "id": 649, "iso3": "PHL", "role": "affected"}
+{"country_name": "China", "crisis_id": 411, "id": 650, "iso3": "CHN", "role": "primary"}
+{"country_name": "Philippines", "crisis_id": 411, "id": 651, "iso3": "PHL", "role": "affected"}
+{"country_name": "Philippines", "crisis_id": 412, "id": 652, "iso3": "PHL", "role": "primary"}
+{"country_name": "Hong Kong", "crisis_id": 412, "id": 653, "iso3": "HKG", "role": "affected"}
+{"country_name": "China", "crisis_id": 412, "id": 654, "iso3": "CHN", "role": "affected"}
+{"country_name": "China", "crisis_id": 413, "id": 655, "iso3": "CHN", "role": "primary"}
+{"country_name": "Philippines", "crisis_id": 413, "id": 656, "iso3": "PHL", "role": "affected"}
+{"country_name": "China", "crisis_id": 414, "id": 657, "iso3": "CHN", "role": "primary"}
+{"country_name": "North Korea", "crisis_id": 415, "id": 658, "iso3": "PRK", "role": "primary"}
+{"country_name": "Philippines", "crisis_id": 416, "id": 659, "iso3": "PHL", "role": "primary"}
+{"country_name": "China", "crisis_id": 417, "id": 660, "iso3": "CHN", "role": "primary"}
+{"country_name": "Japan", "crisis_id": 417, "id": 661, "iso3": "JPN", "role": "affected"}
+{"country_name": "Philippines", "crisis_id": 418, "id": 662, "iso3": "PHL", "role": "primary"}
+{"country_name": "China", "crisis_id": 419, "id": 663, "iso3": "CHN", "role": "primary"}
+{"country_name": "Philippines", "crisis_id": 419, "id": 664, "iso3": "PHL", "role": "affected"}
+{"country_name": "Philippines", "crisis_id": 420, "id": 665, "iso3": "PHL", "role": "primary"}
+{"country_name": "Indonesia", "crisis_id": 421, "id": 666, "iso3": "IDN", "role": "primary"}
+{"country_name": "Global", "crisis_id": 421, "id": 667, "iso3": null, "role": "affected"}
+{"country_name": "Indonesia", "crisis_id": 422, "id": 668, "iso3": "IDN", "role": "primary"}
+{"country_name": "Colombia", "crisis_id": 423, "id": 669, "iso3": "COL", "role": "primary"}
+{"country_name": "Philippines", "crisis_id": 424, "id": 670, "iso3": "PHL", "role": "primary"}
+{"country_name": "Philippines", "crisis_id": 425, "id": 671, "iso3": "PHL", "role": "primary"}
+{"country_name": "Montserrat", "crisis_id": 426, "id": 672, "iso3": null, "role": "primary"}
+{"country_name": "Iceland", "crisis_id": 427, "id": 673, "iso3": "ISL", "role": "primary"}
+{"country_name": "UK", "crisis_id": 427, "id": 674, "iso3": null, "role": "affected"}
+{"country_name": "Europe", "crisis_id": 427, "id": 675, "iso3": null, "role": "affected"}
+{"country_name": "Iceland", "crisis_id": 428, "id": 676, "iso3": "ISL", "role": "primary"}
+{"country_name": "Multiple European countries", "crisis_id": 428, "id": 677, "iso3": null, "role": "affected"}
+{"country_name": "Indonesia", "crisis_id": 429, "id": 678, "iso3": "IDN", "role": "primary"}
+{"country_name": "Indonesia", "crisis_id": 430, "id": 679, "iso3": "IDN", "role": "primary"}
+{"country_name": "Timor-Leste", "crisis_id": 430, "id": 680, "iso3": null, "role": "affected"}
+{"country_name": "Indonesia", "crisis_id": 431, "id": 681, "iso3": "IDN", "role": "primary"}
+{"country_name": "USA", "crisis_id": 432, "id": 682, "iso3": "USA", "role": "primary"}
+{"country_name": "New Zealand", "crisis_id": 433, "id": 683, "iso3": "NZL", "role": "primary"}
+{"country_name": "Australia", "crisis_id": 433, "id": 684, "iso3": "AUS", "role": "affected"}
+{"country_name": "New Zealand", "crisis_id": 434, "id": 685, "iso3": "NZL", "role": "primary"}
+{"country_name": "Spain", "crisis_id": 435, "id": 686, "iso3": "ESP", "role": "primary"}
+{"country_name": "Tonga", "crisis_id": 436, "id": 687, "iso3": "TON", "role": "primary"}
+{"country_name": "Fiji", "crisis_id": 436, "id": 688, "iso3": "FJI", "role": "affected"}
+{"country_name": "New Zealand", "crisis_id": 436, "id": 689, "iso3": "NZL", "role": "affected"}
+{"country_name": "Indonesia", "crisis_id": 437, "id": 690, "iso3": "IDN", "role": "primary"}
+{"country_name": "Malaysia", "crisis_id": 437, "id": 691, "iso3": "MYS", "role": "affected"}
+{"country_name": "Singapore", "crisis_id": 437, "id": 692, "iso3": null, "role": "affected"}
+{"country_name": "France", "crisis_id": 438, "id": 693, "iso3": "FRA", "role": "primary"}
+{"country_name": "Spain", "crisis_id": 438, "id": 694, "iso3": "ESP", "role": "affected"}
+{"country_name": "Italy", "crisis_id": 438, "id": 695, "iso3": "ITA", "role": "affected"}
+{"country_name": "Greece", "crisis_id": 438, "id": 696, "iso3": "GRC", "role": "affected"}
+{"country_name": "Portugal", "crisis_id": 439, "id": 697, "iso3": "PRT", "role": "primary"}
+{"country_name": "Portugal", "crisis_id": 440, "id": 698, "iso3": "PRT", "role": "primary"}
+{"country_name": "Spain", "crisis_id": 440, "id": 699, "iso3": "ESP", "role": "affected"}
+{"country_name": "Russia", "crisis_id": 441, "id": 700, "iso3": "RUS", "role": "primary"}
+{"country_name": "Greece", "crisis_id": 442, "id": 701, "iso3": "GRC", "role": "primary"}
+{"country_name": "Greece", "crisis_id": 443, "id": 702, "iso3": "GRC", "role": "primary"}
+{"country_name": "USA", "crisis_id": 444, "id": 703, "iso3": "USA", "role": "primary"}
+{"country_name": "USA", "crisis_id": 445, "id": 704, "iso3": "USA", "role": "primary"}
+{"country_name": "Algeria", "crisis_id": 446, "id": 705, "iso3": "DZA", "role": "primary"}
+{"country_name": "Brazil", "crisis_id": 447, "id": 706, "iso3": "BRA", "role": "primary"}
+{"country_name": "Bolivia", "crisis_id": 447, "id": 707, "iso3": "BOL", "role": "affected"}
+{"country_name": "Peru", "crisis_id": 447, "id": 708, "iso3": "PER", "role": "affected"}
+{"country_name": "Australia", "crisis_id": 448, "id": 709, "iso3": "AUS", "role": "primary"}
+{"country_name": "Australia", "crisis_id": 449, "id": 710, "iso3": "AUS", "role": "primary"}
+{"country_name": "USA", "crisis_id": 450, "id": 711, "iso3": "USA", "role": "primary"}
+{"country_name": "United States", "crisis_id": 451, "id": 712, "iso3": "USA", "role": "primary"}
+{"country_name": "Russia", "crisis_id": 452, "id": 713, "iso3": "RUS", "role": "primary"}
+{"country_name": "Turkey", "crisis_id": 453, "id": 714, "iso3": "TUR", "role": "primary"}
+{"country_name": "Indonesia", "crisis_id": 454, "id": 715, "iso3": "IDN", "role": "primary"}
+{"country_name": "Malaysia", "crisis_id": 454, "id": 716, "iso3": "MYS", "role": "affected"}
+{"country_name": "Singapore", "crisis_id": 454, "id": 717, "iso3": null, "role": "affected"}
+{"country_name": "Canada", "crisis_id": 455, "id": 718, "iso3": "CAN", "role": "primary"}
+{"country_name": "United States", "crisis_id": 455, "id": 719, "iso3": "USA", "role": "affected"}
+{"country_name": "Morocco", "crisis_id": 456, "id": 720, "iso3": "MAR", "role": "primary"}
+{"country_name": "Sunda Strait", "crisis_id": 457, "id": 721, "iso3": null, "role": "primary"}
+{"country_name": "Indonesia", "crisis_id": 457, "id": 722, "iso3": "IDN", "role": "affected"}
+{"country_name": "Palu", "crisis_id": 458, "id": 723, "iso3": null, "role": "primary"}
+{"country_name": "Central Sulawesi", "crisis_id": 458, "id": 724, "iso3": null, "role": "affected"}
+{"country_name": "Indonesia", "crisis_id": 458, "id": 725, "iso3": "IDN", "role": "affected"}
+{"country_name": "Tonga", "crisis_id": 459, "id": 726, "iso3": "TON", "role": "primary"}
+{"country_name": "transpacific", "crisis_id": 459, "id": 727, "iso3": null, "role": "affected"}
+{"country_name": "Western Europe", "crisis_id": 460, "id": 728, "iso3": null, "role": "primary"}
+{"country_name": "Western Russia", "crisis_id": 461, "id": 729, "iso3": null, "role": "primary"}
+{"country_name": "Japan", "crisis_id": 462, "id": 730, "iso3": "JPN", "role": "primary"}
+{"country_name": "South Korea", "crisis_id": 462, "id": 731, "iso3": "KOR", "role": "affected"}
+{"country_name": "Western Europe", "crisis_id": 463, "id": 732, "iso3": null, "role": "primary"}
+{"country_name": "Western Europe", "crisis_id": 464, "id": 733, "iso3": null, "role": "primary"}
+{"country_name": "India", "crisis_id": 465, "id": 734, "iso3": "IND", "role": "primary"}
+{"country_name": "Pakistan", "crisis_id": 465, "id": 735, "iso3": "PAK", "role": "affected"}
+{"country_name": "Mexico", "crisis_id": 466, "id": 736, "iso3": "MEX", "role": "primary"}
+{"country_name": "Italy", "crisis_id": 467, "id": 737, "iso3": "ITA", "role": "primary"}
+{"country_name": "Spain", "crisis_id": 467, "id": 738, "iso3": "ESP", "role": "affected"}
+{"country_name": "Greece", "crisis_id": 467, "id": 739, "iso3": "GRC", "role": "affected"}
+{"country_name": "Phoenix/Arizona", "crisis_id": 468, "id": 740, "iso3": null, "role": "primary"}
+{"country_name": "USA", "crisis_id": 468, "id": 741, "iso3": "USA", "role": "affected"}
+{"country_name": "Mexico", "crisis_id": 469, "id": 742, "iso3": "MEX", "role": "primary"}
+{"country_name": "Siberia", "crisis_id": 470, "id": 743, "iso3": null, "role": "primary"}
+{"country_name": "Russia", "crisis_id": 470, "id": 744, "iso3": "RUS", "role": "affected"}
+{"country_name": "Italy", "crisis_id": 471, "id": 745, "iso3": "ITA", "role": "primary"}
+{"country_name": "Balkans", "crisis_id": 471, "id": 746, "iso3": null, "role": "affected"}
+{"country_name": "Spain", "crisis_id": 471, "id": 747, "iso3": "ESP", "role": "affected"}
+{"country_name": "India", "crisis_id": 472, "id": 748, "iso3": "IND", "role": "primary"}
+{"country_name": "Pakistan", "crisis_id": 472, "id": 749, "iso3": "PAK", "role": "affected"}
+{"country_name": "Victoria", "crisis_id": 473, "id": 750, "iso3": null, "role": "primary"}
+{"country_name": "Australia", "crisis_id": 473, "id": 751, "iso3": "AUS", "role": "affected"}
+{"country_name": "Peloponnese", "crisis_id": 474, "id": 752, "iso3": null, "role": "primary"}
+{"country_name": "Greece", "crisis_id": 474, "id": 753, "iso3": "GRC", "role": "affected"}
+{"country_name": "Ventura/Santa Barbara", "crisis_id": 475, "id": 754, "iso3": null, "role": "primary"}
+{"country_name": "CA", "crisis_id": 475, "id": 755, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 475, "id": 756, "iso3": "USA", "role": "affected"}
+{"country_name": "Napa/Sonoma", "crisis_id": 476, "id": 757, "iso3": null, "role": "primary"}
+{"country_name": "CA", "crisis_id": 476, "id": 758, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 476, "id": 759, "iso3": "USA", "role": "affected"}
+{"country_name": "Mendocino/Lake", "crisis_id": 477, "id": 760, "iso3": null, "role": "primary"}
+{"country_name": "CA", "crisis_id": 477, "id": 761, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 477, "id": 762, "iso3": "USA", "role": "affected"}
+{"country_name": "Mendocino NF", "crisis_id": 478, "id": 763, "iso3": null, "role": "primary"}
+{"country_name": "CA", "crisis_id": 478, "id": 764, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 478, "id": 765, "iso3": "USA", "role": "affected"}
+{"country_name": "Oregon", "crisis_id": 479, "id": 766, "iso3": null, "role": "primary"}
+{"country_name": "USA", "crisis_id": 479, "id": 767, "iso3": "USA", "role": "affected"}
+{"country_name": "Butte/Plumas", "crisis_id": 480, "id": 768, "iso3": null, "role": "primary"}
+{"country_name": "CA", "crisis_id": 480, "id": 769, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 480, "id": 770, "iso3": "USA", "role": "affected"}
+{"country_name": "Quebec and widespread Canada", "crisis_id": 481, "id": 771, "iso3": null, "role": "primary"}
+{"country_name": "Central Chile", "crisis_id": 482, "id": 772, "iso3": null, "role": "primary"}
+{"country_name": "Central/N Portugal", "crisis_id": 483, "id": 773, "iso3": null, "role": "primary"}
+{"country_name": "Galicia", "crisis_id": 483, "id": 774, "iso3": null, "role": "affected"}
+{"country_name": "Sonoma", "crisis_id": 484, "id": 775, "iso3": null, "role": "primary"}
+{"country_name": "CA", "crisis_id": 484, "id": 776, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 484, "id": 777, "iso3": "USA", "role": "affected"}
+{"country_name": "France", "crisis_id": 485, "id": 778, "iso3": "FRA", "role": "primary"}
+{"country_name": "Spain", "crisis_id": 485, "id": 779, "iso3": "ESP", "role": "affected"}
+{"country_name": "Portugal", "crisis_id": 485, "id": 780, "iso3": "PRT", "role": "affected"}
+{"country_name": "Italy", "crisis_id": 485, "id": 781, "iso3": "ITA", "role": "affected"}
+{"country_name": "Texas Panhandle", "crisis_id": 486, "id": 782, "iso3": null, "role": "primary"}
+{"country_name": "USA", "crisis_id": 486, "id": 783, "iso3": "USA", "role": "affected"}
+{"country_name": "British Columbia", "crisis_id": 487, "id": 784, "iso3": null, "role": "primary"}
+{"country_name": "Canada", "crisis_id": 487, "id": 785, "iso3": "CAN", "role": "affected"}
+{"country_name": "Guatemala", "crisis_id": 488, "id": 786, "iso3": "GTM", "role": "primary"}
+{"country_name": "Goma", "crisis_id": 489, "id": 787, "iso3": null, "role": "primary"}
+{"country_name": "DRC", "crisis_id": 489, "id": 788, "iso3": null, "role": "affected"}
+{"country_name": "La Palma", "crisis_id": 490, "id": 789, "iso3": null, "role": "primary"}
+{"country_name": "Canary Islands", "crisis_id": 490, "id": 790, "iso3": null, "role": "affected"}
+{"country_name": "Spain", "crisis_id": 490, "id": 791, "iso3": "ESP", "role": "affected"}
+{"country_name": "West Sumatra", "crisis_id": 491, "id": 792, "iso3": null, "role": "primary"}
+{"country_name": "Indonesia", "crisis_id": 491, "id": 793, "iso3": "IDN", "role": "affected"}
+{"country_name": "Ontake", "crisis_id": 492, "id": 794, "iso3": null, "role": "primary"}
+{"country_name": "Japan", "crisis_id": 492, "id": 795, "iso3": "JPN", "role": "affected"}
+{"country_name": "Chaitén", "crisis_id": 493, "id": 796, "iso3": null, "role": "primary"}
+{"country_name": "Patagonia", "crisis_id": 493, "id": 797, "iso3": null, "role": "affected"}
+{"country_name": "Chile", "crisis_id": 493, "id": 798, "iso3": "CHL", "role": "affected"}
+{"country_name": "Puna", "crisis_id": 494, "id": 799, "iso3": null, "role": "primary"}
+{"country_name": "Hawaii", "crisis_id": 494, "id": 800, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 494, "id": 801, "iso3": "USA", "role": "affected"}
+{"country_name": "Mariana", "crisis_id": 495, "id": 802, "iso3": null, "role": "primary"}
+{"country_name": "Minas Gerais", "crisis_id": 495, "id": 803, "iso3": null, "role": "affected"}
+{"country_name": "Brazil", "crisis_id": 495, "id": 804, "iso3": "BRA", "role": "affected"}
+{"country_name": "Brumadinho", "crisis_id": 496, "id": 805, "iso3": null, "role": "primary"}
+{"country_name": "Minas Gerais", "crisis_id": 496, "id": 806, "iso3": null, "role": "affected"}
+{"country_name": "Brazil", "crisis_id": 496, "id": 807, "iso3": "BRA", "role": "affected"}
+{"country_name": "South Tangerang", "crisis_id": 497, "id": 808, "iso3": null, "role": "primary"}
+{"country_name": "Indonesia", "crisis_id": 497, "id": 809, "iso3": "IDN", "role": "affected"}
+{"country_name": "Midland County", "crisis_id": 498, "id": 810, "iso3": null, "role": "primary"}
+{"country_name": "Michigan", "crisis_id": 498, "id": 811, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 498, "id": 812, "iso3": "USA", "role": "affected"}
+{"country_name": "Kingston", "crisis_id": 499, "id": 813, "iso3": null, "role": "primary"}
+{"country_name": "Tennessee", "crisis_id": 499, "id": 814, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 499, "id": 815, "iso3": "USA", "role": "affected"}
+{"country_name": "Derna", "crisis_id": 500, "id": 816, "iso3": null, "role": "primary"}
+{"country_name": "Libya", "crisis_id": 500, "id": 817, "iso3": "LBY", "role": "affected"}
+{"country_name": "Oso", "crisis_id": 501, "id": 818, "iso3": null, "role": "primary"}
+{"country_name": "WA", "crisis_id": 501, "id": 819, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 501, "id": 820, "iso3": "USA", "role": "affected"}
+{"country_name": "Freetown", "crisis_id": 502, "id": 821, "iso3": null, "role": "primary"}
+{"country_name": "Sierra Leone", "crisis_id": 502, "id": 822, "iso3": "SLE", "role": "affected"}
+{"country_name": "Idukki", "crisis_id": 503, "id": 823, "iso3": null, "role": "primary"}
+{"country_name": "Kerala", "crisis_id": 503, "id": 824, "iso3": null, "role": "affected"}
+{"country_name": "India", "crisis_id": 503, "id": 825, "iso3": "IND", "role": "affected"}
+{"country_name": "Wayanad", "crisis_id": 504, "id": 826, "iso3": null, "role": "primary"}
+{"country_name": "Kerala", "crisis_id": 504, "id": 827, "iso3": null, "role": "affected"}
+{"country_name": "India", "crisis_id": 504, "id": 828, "iso3": "IND", "role": "affected"}
+{"country_name": "Enga Province", "crisis_id": 505, "id": 829, "iso3": null, "role": "primary"}
+{"country_name": "PNG", "crisis_id": 505, "id": 830, "iso3": null, "role": "affected"}
+{"country_name": "Atami", "crisis_id": 506, "id": 831, "iso3": null, "role": "primary"}
+{"country_name": "Shizuoka", "crisis_id": 506, "id": 832, "iso3": null, "role": "affected"}
+{"country_name": "Japan", "crisis_id": 506, "id": 833, "iso3": "JPN", "role": "affected"}
+{"country_name": "Brumadinho", "crisis_id": 507, "id": 834, "iso3": null, "role": "primary"}
+{"country_name": "MG", "crisis_id": 507, "id": 835, "iso3": null, "role": "affected"}
+{"country_name": "Brazil", "crisis_id": 507, "id": 836, "iso3": "BRA", "role": "affected"}
+{"country_name": "Southern Somalia", "crisis_id": 508, "id": 837, "iso3": null, "role": "primary"}
+{"country_name": "Yemen", "crisis_id": 509, "id": 838, "iso3": "YEM", "role": "primary"}
+{"country_name": "Tigray", "crisis_id": 510, "id": 839, "iso3": null, "role": "primary"}
+{"country_name": "Ethiopia", "crisis_id": 510, "id": 840, "iso3": "ETH", "role": "affected"}
+{"country_name": "California", "crisis_id": 511, "id": 841, "iso3": null, "role": "primary"}
+{"country_name": "USA", "crisis_id": 511, "id": 842, "iso3": "USA", "role": "affected"}
+{"country_name": "Somalia", "crisis_id": 512, "id": 843, "iso3": "SOM", "role": "primary"}
+{"country_name": "Ethiopia", "crisis_id": 512, "id": 844, "iso3": "ETH", "role": "affected"}
+{"country_name": "Kenya", "crisis_id": 512, "id": 845, "iso3": "KEN", "role": "affected"}
+{"country_name": "Syria", "crisis_id": 513, "id": 846, "iso3": "SYR", "role": "primary"}
+{"country_name": "Joplin", "crisis_id": 514, "id": 847, "iso3": null, "role": "primary"}
+{"country_name": "Missouri", "crisis_id": 514, "id": 848, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 514, "id": 849, "iso3": "USA", "role": "affected"}
+{"country_name": "Southern USA", "crisis_id": 515, "id": 850, "iso3": null, "role": "primary"}
+{"country_name": "Moore", "crisis_id": 516, "id": 851, "iso3": null, "role": "primary"}
+{"country_name": "Oklahoma", "crisis_id": 516, "id": 852, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 516, "id": 853, "iso3": "USA", "role": "affected"}
+{"country_name": "Kentucky", "crisis_id": 517, "id": 854, "iso3": null, "role": "primary"}
+{"country_name": "TN", "crisis_id": 517, "id": 855, "iso3": null, "role": "affected"}
+{"country_name": "AR", "crisis_id": 517, "id": 856, "iso3": null, "role": "affected"}
+{"country_name": "MO", "crisis_id": 517, "id": 857, "iso3": null, "role": "affected"}
+{"country_name": "IL", "crisis_id": 517, "id": 858, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 517, "id": 859, "iso3": "USA", "role": "affected"}
+{"country_name": "Mississippi", "crisis_id": 518, "id": 860, "iso3": null, "role": "primary"}
+{"country_name": "Alabama", "crisis_id": 518, "id": 861, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 518, "id": 862, "iso3": "USA", "role": "affected"}
+{"country_name": "UK", "crisis_id": 519, "id": 863, "iso3": null, "role": "primary"}
+{"country_name": "Ireland", "crisis_id": 519, "id": 864, "iso3": "IRL", "role": "affected"}
+{"country_name": "Netherlands", "crisis_id": 519, "id": 865, "iso3": "NLD", "role": "affected"}
+{"country_name": "Germany", "crisis_id": 519, "id": 866, "iso3": "DEU", "role": "affected"}
+{"country_name": "Iowa", "crisis_id": 520, "id": 867, "iso3": null, "role": "primary"}
+{"country_name": "USA", "crisis_id": 520, "id": 868, "iso3": "USA", "role": "affected"}
+{"country_name": "Houston", "crisis_id": 521, "id": 869, "iso3": null, "role": "primary"}
+{"country_name": "Texas", "crisis_id": 521, "id": 870, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 521, "id": 871, "iso3": "USA", "role": "affected"}
+{"country_name": "Haiti", "crisis_id": 522, "id": 872, "iso3": "HTI", "role": "primary"}
+{"country_name": "Cuba", "crisis_id": 522, "id": 873, "iso3": "CUB", "role": "affected"}
+{"country_name": "USA", "crisis_id": 522, "id": 874, "iso3": "USA", "role": "affected"}
+{"country_name": "Louisiana", "crisis_id": 523, "id": 875, "iso3": null, "role": "primary"}
+{"country_name": "Mississippi", "crisis_id": 523, "id": 876, "iso3": null, "role": "affected"}
+{"country_name": "Northeast USA", "crisis_id": 523, "id": 877, "iso3": null, "role": "affected"}
+{"country_name": "Caribbean", "crisis_id": 524, "id": 878, "iso3": null, "role": "primary"}
+{"country_name": "Puerto Rico", "crisis_id": 524, "id": 879, "iso3": "PRI", "role": "affected"}
+{"country_name": "Canada Atlantic", "crisis_id": 524, "id": 880, "iso3": null, "role": "affected"}
+{"country_name": "Florida", "crisis_id": 525, "id": 881, "iso3": null, "role": "primary"}
+{"country_name": "Georgia", "crisis_id": 525, "id": 882, "iso3": null, "role": "affected"}
+{"country_name": "Carolinas", "crisis_id": 525, "id": 883, "iso3": null, "role": "affected"}
+{"country_name": "Tennessee", "crisis_id": 525, "id": 884, "iso3": null, "role": "affected"}
+{"country_name": "Florida", "crisis_id": 526, "id": 885, "iso3": null, "role": "primary"}
+{"country_name": "USA", "crisis_id": 526, "id": 886, "iso3": "USA", "role": "affected"}
+{"country_name": "Caribbean", "crisis_id": 527, "id": 887, "iso3": null, "role": "primary"}
+{"country_name": "Texas", "crisis_id": 527, "id": 888, "iso3": null, "role": "affected"}
+{"country_name": "Philippines", "crisis_id": 528, "id": 889, "iso3": "PHL", "role": "primary"}
+{"country_name": "Philippines", "crisis_id": 529, "id": 890, "iso3": "PHL", "role": "primary"}
+{"country_name": "Vietnam", "crisis_id": 529, "id": 891, "iso3": "VNM", "role": "affected"}
+{"country_name": "Guam", "crisis_id": 530, "id": 892, "iso3": null, "role": "primary"}
+{"country_name": "Philippines", "crisis_id": 530, "id": 893, "iso3": "PHL", "role": "affected"}
+{"country_name": "Philippines", "crisis_id": 531, "id": 894, "iso3": "PHL", "role": "primary"}
+{"country_name": "Vietnam", "crisis_id": 531, "id": 895, "iso3": "VNM", "role": "affected"}
+{"country_name": "China", "crisis_id": 531, "id": 896, "iso3": "CHN", "role": "affected"}
+{"country_name": "Laos", "crisis_id": 531, "id": 897, "iso3": "LAO", "role": "affected"}
+{"country_name": "Myanmar", "crisis_id": 531, "id": 898, "iso3": "MMR", "role": "affected"}
+{"country_name": "Taiwan", "crisis_id": 532, "id": 899, "iso3": "TWN", "role": "primary"}
+{"country_name": "Philippines", "crisis_id": 532, "id": 900, "iso3": "PHL", "role": "affected"}
+{"country_name": "Kyushu", "crisis_id": 533, "id": 901, "iso3": null, "role": "primary"}
+{"country_name": "Japan", "crisis_id": 533, "id": 902, "iso3": "JPN", "role": "affected"}
+{"country_name": "Mozambique", "crisis_id": 534, "id": 903, "iso3": "MOZ", "role": "primary"}
+{"country_name": "Malawi", "crisis_id": 534, "id": 904, "iso3": "MWI", "role": "affected"}
+{"country_name": "Madagascar", "crisis_id": 534, "id": 905, "iso3": "MDG", "role": "affected"}
+{"country_name": "Maharashtra", "crisis_id": 535, "id": 906, "iso3": null, "role": "primary"}
+{"country_name": "India", "crisis_id": 535, "id": 907, "iso3": "IND", "role": "affected"}
+{"country_name": "India W coast", "crisis_id": 536, "id": 908, "iso3": null, "role": "primary"}
+{"country_name": "W Bengal", "crisis_id": 537, "id": 909, "iso3": null, "role": "primary"}
+{"country_name": "Odisha", "crisis_id": 537, "id": 910, "iso3": null, "role": "affected"}
+{"country_name": "Bangladesh", "crisis_id": 537, "id": 911, "iso3": "BGD", "role": "affected"}
+{"country_name": "Mayotte (France)", "crisis_id": 538, "id": 912, "iso3": null, "role": "primary"}
+{"country_name": "Mozambique", "crisis_id": 538, "id": 913, "iso3": "MOZ", "role": "affected"}
+{"country_name": "Malawi", "crisis_id": 538, "id": 914, "iso3": "MWI", "role": "affected"}
+{"country_name": "Bangladesh", "crisis_id": 539, "id": 915, "iso3": "BGD", "role": "primary"}
+{"country_name": "India W Bengal", "crisis_id": 539, "id": 916, "iso3": null, "role": "affected"}
+{"country_name": "Nigeria", "crisis_id": 540, "id": 917, "iso3": "NGA", "role": "primary"}
+{"country_name": "KwaZulu-Natal", "crisis_id": 541, "id": 918, "iso3": null, "role": "primary"}
+{"country_name": "South Africa", "crisis_id": 541, "id": 919, "iso3": "ZAF", "role": "affected"}
+{"country_name": "Valencia", "crisis_id": 542, "id": 920, "iso3": null, "role": "primary"}
+{"country_name": "Spain", "crisis_id": 542, "id": 921, "iso3": "ESP", "role": "affected"}
+{"country_name": "Kenya", "crisis_id": 543, "id": 922, "iso3": "KEN", "role": "primary"}
+{"country_name": "Tanzania", "crisis_id": 543, "id": 923, "iso3": "TZA", "role": "affected"}
+{"country_name": "Burundi", "crisis_id": 543, "id": 924, "iso3": null, "role": "affected"}
+{"country_name": "UAE", "crisis_id": 544, "id": 925, "iso3": null, "role": "primary"}
+{"country_name": "Oman", "crisis_id": 544, "id": 926, "iso3": null, "role": "affected"}
+{"country_name": "Afghanistan", "crisis_id": 545, "id": 927, "iso3": "AFG", "role": "primary"}
+{"country_name": "Pakistan", "crisis_id": 545, "id": 928, "iso3": "PAK", "role": "affected"}
+{"country_name": "Beijing", "crisis_id": 546, "id": 929, "iso3": null, "role": "primary"}
+{"country_name": "Hebei", "crisis_id": 546, "id": 930, "iso3": null, "role": "affected"}
+{"country_name": "China", "crisis_id": 546, "id": 931, "iso3": "CHN", "role": "affected"}
+{"country_name": "Baton Rouge", "crisis_id": 547, "id": 932, "iso3": null, "role": "primary"}
+{"country_name": "Louisiana", "crisis_id": 547, "id": 933, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 547, "id": 934, "iso3": "USA", "role": "affected"}
+{"country_name": "Henan", "crisis_id": 548, "id": 935, "iso3": null, "role": "primary"}
+{"country_name": "China", "crisis_id": 548, "id": 936, "iso3": "CHN", "role": "affected"}
+{"country_name": "Noto Peninsula", "crisis_id": 549, "id": 937, "iso3": null, "role": "primary"}
+{"country_name": "Ishikawa", "crisis_id": 549, "id": 938, "iso3": null, "role": "affected"}
+{"country_name": "Japan", "crisis_id": 549, "id": 939, "iso3": "JPN", "role": "affected"}
+{"country_name": "Hualien", "crisis_id": 550, "id": 940, "iso3": null, "role": "primary"}
+{"country_name": "Taiwan", "crisis_id": 550, "id": 941, "iso3": "TWN", "role": "affected"}
+{"country_name": "Luding", "crisis_id": 551, "id": 942, "iso3": null, "role": "primary"}
+{"country_name": "Sichuan", "crisis_id": 551, "id": 943, "iso3": null, "role": "affected"}
+{"country_name": "China", "crisis_id": 551, "id": 944, "iso3": "CHN", "role": "affected"}
+{"country_name": "Nippes", "crisis_id": 552, "id": 945, "iso3": null, "role": "primary"}
+{"country_name": "Haiti", "crisis_id": 552, "id": 946, "iso3": "HTI", "role": "affected"}
+{"country_name": "Uganda", "crisis_id": 553, "id": 947, "iso3": "UGA", "role": "primary"}
+{"country_name": "Kie-Ntem", "crisis_id": 554, "id": 948, "iso3": null, "role": "primary"}
+{"country_name": "Equatorial Guinea", "crisis_id": 554, "id": 949, "iso3": null, "role": "affected"}
+{"country_name": "Kagera", "crisis_id": 555, "id": 950, "iso3": null, "role": "primary"}
+{"country_name": "Tanzania", "crisis_id": 555, "id": 951, "iso3": "TZA", "role": "affected"}
+{"country_name": "Rwanda", "crisis_id": 556, "id": 952, "iso3": "RWA", "role": "primary"}
+{"country_name": "United States", "crisis_id": 557, "id": 953, "iso3": "USA", "role": "primary"}
+{"country_name": "Caribbean", "crisis_id": 558, "id": 954, "iso3": null, "role": "primary"}
+{"country_name": "Central and South America", "crisis_id": 558, "id": 955, "iso3": null, "role": "affected"}
+{"country_name": "Soma", "crisis_id": 559, "id": 956, "iso3": null, "role": "primary"}
+{"country_name": "Manisa", "crisis_id": 559, "id": 957, "iso3": null, "role": "affected"}
+{"country_name": "Turkey", "crisis_id": 559, "id": 958, "iso3": "TUR", "role": "affected"}
+{"country_name": "Genoa", "crisis_id": 560, "id": 959, "iso3": null, "role": "primary"}
+{"country_name": "Italy", "crisis_id": 560, "id": 960, "iso3": "ITA", "role": "affected"}
+{"country_name": "Beirut", "crisis_id": 561, "id": 961, "iso3": null, "role": "primary"}
+{"country_name": "Lebanon", "crisis_id": 561, "id": 962, "iso3": "LBN", "role": "affected"}
+{"country_name": "Visakhapatnam", "crisis_id": 562, "id": 963, "iso3": null, "role": "primary"}
+{"country_name": "India", "crisis_id": 562, "id": 964, "iso3": "IND", "role": "affected"}
+{"country_name": "West", "crisis_id": 563, "id": 965, "iso3": null, "role": "primary"}
+{"country_name": "Texas", "crisis_id": 563, "id": 966, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 563, "id": 967, "iso3": "USA", "role": "affected"}
+{"country_name": "Raleigh County", "crisis_id": 564, "id": 968, "iso3": null, "role": "primary"}
+{"country_name": "West Virginia", "crisis_id": 564, "id": 969, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 564, "id": 970, "iso3": "USA", "role": "affected"}
+{"country_name": "East Palestine", "crisis_id": 565, "id": 971, "iso3": null, "role": "primary"}
+{"country_name": "Ohio", "crisis_id": 565, "id": 972, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 565, "id": 973, "iso3": "USA", "role": "affected"}
+{"country_name": "Baltimore", "crisis_id": 566, "id": 974, "iso3": null, "role": "primary"}
+{"country_name": "Maryland", "crisis_id": 566, "id": 975, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 566, "id": 976, "iso3": "USA", "role": "affected"}
+{"country_name": "Savar", "crisis_id": 567, "id": 977, "iso3": null, "role": "primary"}
+{"country_name": "Bangladesh", "crisis_id": 567, "id": 978, "iso3": "BGD", "role": "affected"}
+{"country_name": "Los Angeles County", "crisis_id": 568, "id": 979, "iso3": null, "role": "primary"}
+{"country_name": "CA", "crisis_id": 568, "id": 980, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 568, "id": 981, "iso3": "USA", "role": "affected"}
+{"country_name": "Sagaing Fault", "crisis_id": 569, "id": 982, "iso3": null, "role": "primary"}
+{"country_name": "Myanmar", "crisis_id": 569, "id": 983, "iso3": "MMR", "role": "affected"}
+{"country_name": "Thailand", "crisis_id": 569, "id": 984, "iso3": "THA", "role": "affected"}
+{"country_name": "Dingri County", "crisis_id": 570, "id": 985, "iso3": null, "role": "primary"}
+{"country_name": "Tibet", "crisis_id": 570, "id": 986, "iso3": null, "role": "affected"}
+{"country_name": "China", "crisis_id": 570, "id": 987, "iso3": "CHN", "role": "affected"}
+{"country_name": "Santorini", "crisis_id": 571, "id": 988, "iso3": null, "role": "primary"}
+{"country_name": "Cyclades", "crisis_id": 571, "id": 989, "iso3": null, "role": "affected"}
+{"country_name": "Greece", "crisis_id": 571, "id": 990, "iso3": "GRC", "role": "affected"}
+{"country_name": "Padang", "crisis_id": 572, "id": 991, "iso3": null, "role": "primary"}
+{"country_name": "West Sumatra", "crisis_id": 572, "id": 992, "iso3": null, "role": "affected"}
+{"country_name": "Indonesia", "crisis_id": 572, "id": 993, "iso3": "IDN", "role": "affected"}
+{"country_name": "Van Province", "crisis_id": 573, "id": 994, "iso3": null, "role": "primary"}
+{"country_name": "Turkey", "crisis_id": 573, "id": 995, "iso3": "TUR", "role": "affected"}
+{"country_name": "Ridgecrest", "crisis_id": 574, "id": 996, "iso3": null, "role": "primary"}
+{"country_name": "CA", "crisis_id": 574, "id": 997, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 574, "id": 998, "iso3": "USA", "role": "affected"}
+{"country_name": "Yushu", "crisis_id": 575, "id": 999, "iso3": null, "role": "primary"}
+{"country_name": "Qinghai", "crisis_id": 575, "id": 1000, "iso3": null, "role": "affected"}
+{"country_name": "China", "crisis_id": 575, "id": 1001, "iso3": "CHN", "role": "affected"}
+{"country_name": "Meinong", "crisis_id": 576, "id": 1002, "iso3": null, "role": "primary"}
+{"country_name": "Tainan", "crisis_id": 576, "id": 1003, "iso3": null, "role": "affected"}
+{"country_name": "Taiwan", "crisis_id": 576, "id": 1004, "iso3": "TWN", "role": "affected"}
+{"country_name": "South Sandwich Islands", "crisis_id": 577, "id": 1005, "iso3": null, "role": "primary"}
+{"country_name": "Antarctica", "crisis_id": 577, "id": 1006, "iso3": null, "role": "affected"}
+{"country_name": "Philippines", "crisis_id": 578, "id": 1007, "iso3": "PHL", "role": "primary"}
+{"country_name": "China", "crisis_id": 578, "id": 1008, "iso3": "CHN", "role": "affected"}
+{"country_name": "Taiwan", "crisis_id": 579, "id": 1009, "iso3": "TWN", "role": "primary"}
+{"country_name": "China", "crisis_id": 579, "id": 1010, "iso3": "CHN", "role": "affected"}
+{"country_name": "Mariana Islands", "crisis_id": 579, "id": 1011, "iso3": null, "role": "affected"}
+{"country_name": "Japan", "crisis_id": 580, "id": 1012, "iso3": "JPN", "role": "primary"}
+{"country_name": "Japan", "crisis_id": 581, "id": 1013, "iso3": "JPN", "role": "primary"}
+{"country_name": "Caribbean", "crisis_id": 582, "id": 1014, "iso3": null, "role": "primary"}
+{"country_name": "Gulf Coast USA", "crisis_id": 582, "id": 1015, "iso3": null, "role": "affected"}
+{"country_name": "Central America", "crisis_id": 583, "id": 1016, "iso3": null, "role": "primary"}
+{"country_name": "Gulf Coast USA", "crisis_id": 583, "id": 1017, "iso3": null, "role": "affected"}
+{"country_name": "Honduras", "crisis_id": 584, "id": 1018, "iso3": "HND", "role": "primary"}
+{"country_name": "Nicaragua", "crisis_id": 584, "id": 1019, "iso3": "NIC", "role": "affected"}
+{"country_name": "Guatemala", "crisis_id": 584, "id": 1020, "iso3": "GTM", "role": "affected"}
+{"country_name": "USA", "crisis_id": 584, "id": 1021, "iso3": "USA", "role": "affected"}
+{"country_name": "Nicaragua", "crisis_id": 585, "id": 1022, "iso3": "NIC", "role": "primary"}
+{"country_name": "Colombia", "crisis_id": 585, "id": 1023, "iso3": "COL", "role": "affected"}
+{"country_name": "Central America", "crisis_id": 585, "id": 1024, "iso3": null, "role": "affected"}
+{"country_name": "Queensland", "crisis_id": 586, "id": 1025, "iso3": null, "role": "primary"}
+{"country_name": "Australia", "crisis_id": 586, "id": 1026, "iso3": "AUS", "role": "affected"}
+{"country_name": "Tamil Nadu", "crisis_id": 587, "id": 1027, "iso3": null, "role": "primary"}
+{"country_name": "India", "crisis_id": 587, "id": 1028, "iso3": "IND", "role": "affected"}
+{"country_name": "Mocoa", "crisis_id": 588, "id": 1029, "iso3": null, "role": "primary"}
+{"country_name": "Putumayo", "crisis_id": 588, "id": 1030, "iso3": null, "role": "affected"}
+{"country_name": "Colombia", "crisis_id": 588, "id": 1031, "iso3": "COL", "role": "affected"}
+{"country_name": "Mozambique", "crisis_id": 589, "id": 1032, "iso3": "MOZ", "role": "primary"}
+{"country_name": "Zimbabwe", "crisis_id": 589, "id": 1033, "iso3": "ZWE", "role": "affected"}
+{"country_name": "Malawi", "crisis_id": 589, "id": 1034, "iso3": "MWI", "role": "affected"}
+{"country_name": "Nebraska", "crisis_id": 590, "id": 1035, "iso3": null, "role": "primary"}
+{"country_name": "Iowa", "crisis_id": 590, "id": 1036, "iso3": null, "role": "affected"}
+{"country_name": "Missouri", "crisis_id": 590, "id": 1037, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 590, "id": 1038, "iso3": "USA", "role": "affected"}
+{"country_name": "Brazil Amazon Basin", "crisis_id": 591, "id": 1039, "iso3": null, "role": "primary"}
+{"country_name": "Rhodes", "crisis_id": 592, "id": 1040, "iso3": null, "role": "primary"}
+{"country_name": "Corfu", "crisis_id": 592, "id": 1041, "iso3": null, "role": "affected"}
+{"country_name": "Greece", "crisis_id": 592, "id": 1042, "iso3": "GRC", "role": "affected"}
+{"country_name": "Colorado", "crisis_id": 593, "id": 1043, "iso3": null, "role": "primary"}
+{"country_name": "USA", "crisis_id": 593, "id": 1044, "iso3": "USA", "role": "affected"}
+{"country_name": "Philippines", "crisis_id": 594, "id": 1045, "iso3": "PHL", "role": "primary"}
+{"country_name": "Bangladesh", "crisis_id": 594, "id": 1046, "iso3": "BGD", "role": "affected"}
+{"country_name": "Sri Lanka", "crisis_id": 594, "id": 1047, "iso3": "LKA", "role": "affected"}
+{"country_name": "Brazil", "crisis_id": 595, "id": 1048, "iso3": "BRA", "role": "primary"}
+{"country_name": "Malawi", "crisis_id": 596, "id": 1049, "iso3": "MWI", "role": "primary"}
+{"country_name": "Democratic Republic of Congo", "crisis_id": 597, "id": 1050, "iso3": null, "role": "primary"}
+{"country_name": "Minneapolis", "crisis_id": 598, "id": 1051, "iso3": null, "role": "primary"}
+{"country_name": "Minnesota", "crisis_id": 598, "id": 1052, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 598, "id": 1053, "iso3": "USA", "role": "affected"}
+{"country_name": "San Bruno", "crisis_id": 599, "id": 1054, "iso3": null, "role": "primary"}
+{"country_name": "California", "crisis_id": 599, "id": 1055, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 599, "id": 1056, "iso3": "USA", "role": "affected"}
+{"country_name": "Tianjin", "crisis_id": 600, "id": 1057, "iso3": null, "role": "primary"}
+{"country_name": "China", "crisis_id": 600, "id": 1058, "iso3": "CHN", "role": "affected"}
+{"country_name": "Plumpang", "crisis_id": 601, "id": 1059, "iso3": null, "role": "primary"}
+{"country_name": "Jakarta", "crisis_id": 601, "id": 1060, "iso3": null, "role": "affected"}
+{"country_name": "Indonesia", "crisis_id": 601, "id": 1061, "iso3": "IDN", "role": "affected"}
+{"country_name": "Morowali", "crisis_id": 602, "id": 1062, "iso3": null, "role": "primary"}
+{"country_name": "Central Sulawesi", "crisis_id": 602, "id": 1063, "iso3": null, "role": "affected"}
+{"country_name": "Indonesia", "crisis_id": 602, "id": 1064, "iso3": "IDN", "role": "affected"}
+{"country_name": "Greece", "crisis_id": 603, "id": 1065, "iso3": "GRC", "role": "primary"}
+{"country_name": "Italy", "crisis_id": 603, "id": 1066, "iso3": "ITA", "role": "affected"}
+{"country_name": "Spain", "crisis_id": 603, "id": 1067, "iso3": "ESP", "role": "affected"}
+{"country_name": "Mecca", "crisis_id": 604, "id": 1068, "iso3": null, "role": "primary"}
+{"country_name": "Saudi Arabia", "crisis_id": 604, "id": 1069, "iso3": "SAU", "role": "affected"}
+{"country_name": "Batangas", "crisis_id": 605, "id": 1070, "iso3": null, "role": "primary"}
+{"country_name": "Philippines", "crisis_id": 605, "id": 1071, "iso3": "PHL", "role": "affected"}
+{"country_name": "West Bengal", "crisis_id": 606, "id": 1072, "iso3": null, "role": "primary"}
+{"country_name": "Odisha", "crisis_id": 606, "id": 1073, "iso3": null, "role": "affected"}
+{"country_name": "Bangladesh", "crisis_id": 606, "id": 1074, "iso3": "BGD", "role": "affected"}
+{"country_name": "Kentucky", "crisis_id": 607, "id": 1075, "iso3": null, "role": "primary"}
+{"country_name": "Tennessee", "crisis_id": 607, "id": 1076, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 607, "id": 1077, "iso3": "USA", "role": "affected"}
+{"country_name": "Ishikawa", "crisis_id": 608, "id": 1078, "iso3": null, "role": "primary"}
+{"country_name": "Japan", "crisis_id": 608, "id": 1079, "iso3": "JPN", "role": "affected"}
+{"country_name": "Shigatse", "crisis_id": 609, "id": 1080, "iso3": null, "role": "primary"}
+{"country_name": "Tibet", "crisis_id": 609, "id": 1081, "iso3": null, "role": "affected"}
+{"country_name": "China", "crisis_id": 609, "id": 1082, "iso3": "CHN", "role": "affected"}
+{"country_name": "Rio Grande do Sul", "crisis_id": 610, "id": 1083, "iso3": null, "role": "primary"}
+{"country_name": "Brazil", "crisis_id": 610, "id": 1084, "iso3": "BRA", "role": "affected"}
+{"country_name": "Chungcheong", "crisis_id": 611, "id": 1085, "iso3": null, "role": "primary"}
+{"country_name": "Gyeongsang", "crisis_id": 611, "id": 1086, "iso3": null, "role": "affected"}
+{"country_name": "South Korea", "crisis_id": 611, "id": 1087, "iso3": "KOR", "role": "affected"}
+{"country_name": "Los Angeles County", "crisis_id": 612, "id": 1088, "iso3": null, "role": "primary"}
+{"country_name": "CA", "crisis_id": 612, "id": 1089, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 612, "id": 1090, "iso3": "USA", "role": "affected"}
+{"country_name": "Santorini", "crisis_id": 613, "id": 1091, "iso3": null, "role": "primary"}
+{"country_name": "Greece", "crisis_id": 613, "id": 1092, "iso3": "GRC", "role": "affected"}
+{"country_name": "Sagaing Fault", "crisis_id": 614, "id": 1093, "iso3": null, "role": "primary"}
+{"country_name": "Myanmar", "crisis_id": 614, "id": 1094, "iso3": "MMR", "role": "affected"}
+{"country_name": "Emilia-Romagna", "crisis_id": 615, "id": 1095, "iso3": null, "role": "primary"}
+{"country_name": "Marche", "crisis_id": 615, "id": 1096, "iso3": null, "role": "affected"}
+{"country_name": "Italy", "crisis_id": 615, "id": 1097, "iso3": "ITA", "role": "affected"}
+{"country_name": "Austria", "crisis_id": 616, "id": 1098, "iso3": "AUT", "role": "primary"}
+{"country_name": "Czech Republic", "crisis_id": 616, "id": 1099, "iso3": "CZE", "role": "affected"}
+{"country_name": "Poland", "crisis_id": 616, "id": 1100, "iso3": "POL", "role": "affected"}
+{"country_name": "Romania", "crisis_id": 616, "id": 1101, "iso3": null, "role": "affected"}
+{"country_name": "Slovakia", "crisis_id": 616, "id": 1102, "iso3": null, "role": "affected"}
+{"country_name": "Vietnam Northern provinces", "crisis_id": 617, "id": 1103, "iso3": null, "role": "primary"}
+{"country_name": "Mayotte", "crisis_id": 618, "id": 1104, "iso3": null, "role": "primary"}
+{"country_name": "France", "crisis_id": 618, "id": 1105, "iso3": "FRA", "role": "affected"}
+{"country_name": "Kentucky", "crisis_id": 619, "id": 1106, "iso3": null, "role": "primary"}
+{"country_name": "Tennessee", "crisis_id": 619, "id": 1107, "iso3": null, "role": "affected"}
+{"country_name": "USA", "crisis_id": 619, "id": 1108, "iso3": "USA", "role": "affected"}

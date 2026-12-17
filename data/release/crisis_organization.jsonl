@@ -1,0 +1,1684 @@
+{"crisis_id": 1, "id": 1, "name": "UN", "role": null}
+{"crisis_id": 1, "id": 2, "name": "international organizations", "role": null}
+{"crisis_id": 1, "id": 3, "name": "national government of Pakistan", "role": null}
+{"crisis_id": 2, "id": 4, "name": "Australian government", "role": null}
+{"crisis_id": 2, "id": 5, "name": "state of Northern Territory", "role": null}
+{"crisis_id": 2, "id": 6, "name": "Red Cross", "role": null}
+{"crisis_id": 2, "id": 7, "name": "military assistance", "role": null}
+{"crisis_id": 3, "id": 8, "name": "Bangladesh government", "role": null}
+{"crisis_id": 3, "id": 9, "name": "disaster management agencies", "role": null}
+{"crisis_id": 4, "id": 10, "name": "UN OCHA", "role": null}
+{"crisis_id": 4, "id": 11, "name": "WFP", "role": null}
+{"crisis_id": 4, "id": 12, "name": "Red Crescent", "role": null}
+{"crisis_id": 4, "id": 13, "name": "international NGOs", "role": null}
+{"crisis_id": 4, "id": 14, "name": "national government", "role": null}
+{"crisis_id": 5, "id": 15, "name": "Government of India", "role": null}
+{"crisis_id": 5, "id": 16, "name": "Indian military", "role": null}
+{"crisis_id": 5, "id": 17, "name": "state authorities", "role": null}
+{"crisis_id": 5, "id": 18, "name": "Red Cross", "role": null}
+{"crisis_id": 5, "id": 19, "name": "international organizations", "role": null}
+{"crisis_id": 6, "id": 20, "name": "Regional governments", "role": null}
+{"crisis_id": 6, "id": 21, "name": "SADC", "role": null}
+{"crisis_id": 6, "id": 22, "name": "Red Cross societies", "role": null}
+{"crisis_id": 7, "id": 23, "name": "Regional governments", "role": null}
+{"crisis_id": 7, "id": 24, "name": "international aid organizations", "role": null}
+{"crisis_id": 8, "id": 25, "name": "Regional meteorological agencies", "role": null}
+{"crisis_id": 8, "id": 26, "name": "national governments", "role": null}
+{"crisis_id": 8, "id": 27, "name": "international coordination bodies", "role": null}
+{"crisis_id": 9, "id": 28, "name": "Regional meteorological agencies", "role": null}
+{"crisis_id": 9, "id": 29, "name": "disaster management authorities", "role": null}
+{"crisis_id": 10, "id": 30, "name": "Bangladesh government", "role": null}
+{"crisis_id": 10, "id": 31, "name": "UN OCHA", "role": null}
+{"crisis_id": 10, "id": 32, "name": "Red Crescent", "role": null}
+{"crisis_id": 10, "id": 33, "name": "international NGOs", "role": null}
+{"crisis_id": 10, "id": 34, "name": "WFP", "role": null}
+{"crisis_id": 11, "id": 35, "name": "Island governments", "role": null}
+{"crisis_id": 11, "id": 36, "name": "international aid organizations", "role": null}
+{"crisis_id": 12, "id": 37, "name": "Island government", "role": null}
+{"crisis_id": 12, "id": 38, "name": "international coordination", "role": null}
+{"crisis_id": 13, "id": 39, "name": "Indian state authorities", "role": null}
+{"crisis_id": 13, "id": 40, "name": "national disaster management", "role": null}
+{"crisis_id": 14, "id": 41, "name": "Australian state emergency management", "role": null}
+{"crisis_id": 15, "id": 42, "name": "Vanuatu government", "role": null}
+{"crisis_id": 15, "id": 43, "name": "UN OCHA", "role": null}
+{"crisis_id": 15, "id": 44, "name": "World Bank", "role": null}
+{"crisis_id": 15, "id": 45, "name": "international donors", "role": null}
+{"crisis_id": 16, "id": 46, "name": "NDMO Vanuatu", "role": null}
+{"crisis_id": 16, "id": 47, "name": "IFRC", "role": null}
+{"crisis_id": 16, "id": 48, "name": "UNICEF", "role": null}
+{"crisis_id": 16, "id": 49, "name": "regional partners", "role": null}
+{"crisis_id": 17, "id": 50, "name": "Government of Fiji", "role": null}
+{"crisis_id": 17, "id": 51, "name": "UN OCHA", "role": null}
+{"crisis_id": 17, "id": 52, "name": "World Food Programme", "role": null}
+{"crisis_id": 17, "id": 53, "name": "international NGOs", "role": null}
+{"crisis_id": 17, "id": 54, "name": "donor nations", "role": null}
+{"crisis_id": 18, "id": 55, "name": "NDCC Fiji", "role": null}
+{"crisis_id": 18, "id": 56, "name": "IFRC", "role": null}
+{"crisis_id": 18, "id": 57, "name": "UNICEF", "role": null}
+{"crisis_id": 18, "id": 58, "name": "Australian/NZ aid", "role": null}
+{"crisis_id": 19, "id": 59, "name": "Australian government", "role": null}
+{"crisis_id": 19, "id": 60, "name": "state emergency management", "role": null}
+{"crisis_id": 19, "id": 61, "name": "local authorities", "role": null}
+{"crisis_id": 20, "id": 62, "name": "Australian state emergency management", "role": null}
+{"crisis_id": 21, "id": 63, "name": "SADC", "role": null}
+{"crisis_id": 21, "id": 64, "name": "IFRC", "role": null}
+{"crisis_id": 21, "id": 65, "name": "WFP", "role": null}
+{"crisis_id": 21, "id": 66, "name": "UN agencies", "role": null}
+{"crisis_id": 22, "id": 67, "name": "NDMA India", "role": null}
+{"crisis_id": 22, "id": 68, "name": "SAARC", "role": null}
+{"crisis_id": 22, "id": 69, "name": "WFP", "role": null}
+{"crisis_id": 22, "id": 70, "name": "disaster agencies", "role": null}
+{"crisis_id": 23, "id": 71, "name": "American Red Cross", "role": null}
+{"crisis_id": 23, "id": 72, "name": "Pennsylvania authorities", "role": null}
+{"crisis_id": 24, "id": 73, "name": "Local authorities", "role": null}
+{"crisis_id": 24, "id": 74, "name": "National government", "role": null}
+{"crisis_id": 24, "id": 75, "name": "International humanitarian organizations", "role": null}
+{"crisis_id": 25, "id": 76, "name": "Local authorities", "role": null}
+{"crisis_id": 25, "id": 77, "name": "National government", "role": null}
+{"crisis_id": 25, "id": 78, "name": "International humanitarian organizations", "role": null}
+{"crisis_id": 26, "id": 79, "name": "West Virginia authorities", "role": null}
+{"crisis_id": 26, "id": 80, "name": "Red Cross", "role": null}
+{"crisis_id": 26, "id": 81, "name": "FEMA predecessor", "role": null}
+{"crisis_id": 26, "id": 82, "name": "National Guard", "role": null}
+{"crisis_id": 27, "id": 83, "name": "Chinese military", "role": null}
+{"crisis_id": 27, "id": 84, "name": "provincial authorities", "role": null}
+{"crisis_id": 28, "id": 85, "name": "Local authorities", "role": null}
+{"crisis_id": 28, "id": 86, "name": "National government", "role": null}
+{"crisis_id": 28, "id": 87, "name": "International humanitarian organizations", "role": null}
+{"crisis_id": 29, "id": 88, "name": "Indian authorities", "role": null}
+{"crisis_id": 29, "id": 89, "name": "Gujarat state government", "role": null}
+{"crisis_id": 29, "id": 90, "name": "Red Cross", "role": null}
+{"crisis_id": 30, "id": 91, "name": "Laos government", "role": null}
+{"crisis_id": 30, "id": 92, "name": "Thailand", "role": null}
+{"crisis_id": 30, "id": 93, "name": "Vietnam", "role": null}
+{"crisis_id": 30, "id": 94, "name": "international NGOs", "role": null}
+{"crisis_id": 31, "id": 95, "name": "WPA", "role": null}
+{"crisis_id": 31, "id": 96, "name": "Soil Conservation Service", "role": null}
+{"crisis_id": 31, "id": 97, "name": "USDA", "role": null}
+{"crisis_id": 31, "id": 98, "name": "Federal government programs", "role": null}
+{"crisis_id": 32, "id": 99, "name": "WFP", "role": null}
+{"crisis_id": 32, "id": 100, "name": "UNICEF", "role": null}
+{"crisis_id": 32, "id": 101, "name": "World Bank", "role": null}
+{"crisis_id": 32, "id": 102, "name": "national governments", "role": null}
+{"crisis_id": 32, "id": 103, "name": "NGOs", "role": null}
+{"crisis_id": 33, "id": 104, "name": "WFP", "role": null}
+{"crisis_id": 33, "id": 105, "name": "UNICEF", "role": null}
+{"crisis_id": 33, "id": 106, "name": "OCHA", "role": null}
+{"crisis_id": 33, "id": 107, "name": "African Union", "role": null}
+{"crisis_id": 33, "id": 108, "name": "national governments", "role": null}
+{"crisis_id": 34, "id": 109, "name": "WFP", "role": null}
+{"crisis_id": 34, "id": 110, "name": "UN OCHA", "role": null}
+{"crisis_id": 34, "id": 111, "name": "Red Cross", "role": null}
+{"crisis_id": 34, "id": 112, "name": "FEWS NET", "role": null}
+{"crisis_id": 34, "id": 113, "name": "Oxfam", "role": null}
+{"crisis_id": 34, "id": 114, "name": "CARE International", "role": null}
+{"crisis_id": 35, "id": 115, "name": "WFP", "role": null}
+{"crisis_id": 35, "id": 116, "name": "FAO", "role": null}
+{"crisis_id": 35, "id": 117, "name": "OCHA", "role": null}
+{"crisis_id": 35, "id": 118, "name": "regional partners", "role": null}
+{"crisis_id": 36, "id": 119, "name": "NDMA", "role": null}
+{"crisis_id": 36, "id": 120, "name": "state governments", "role": null}
+{"crisis_id": 36, "id": 121, "name": "WFP", "role": null}
+{"crisis_id": 36, "id": 122, "name": "international donors", "role": null}
+{"crisis_id": 37, "id": 123, "name": "UN OCHA", "role": null}
+{"crisis_id": 37, "id": 124, "name": "WFP", "role": null}
+{"crisis_id": 37, "id": 125, "name": "ICRC", "role": null}
+{"crisis_id": 37, "id": 126, "name": "Save the Children", "role": null}
+{"crisis_id": 37, "id": 127, "name": "Oxfam", "role": null}
+{"crisis_id": 37, "id": 128, "name": "national government", "role": null}
+{"crisis_id": 38, "id": 129, "name": "WFP", "role": null}
+{"crisis_id": 38, "id": 130, "name": "FEWS", "role": null}
+{"crisis_id": 38, "id": 131, "name": "government", "role": null}
+{"crisis_id": 38, "id": 132, "name": "NGOs", "role": null}
+{"crisis_id": 38, "id": 133, "name": "UN agencies", "role": null}
+{"crisis_id": 39, "id": 134, "name": "Australian government", "role": null}
+{"crisis_id": 39, "id": 135, "name": "state authorities", "role": null}
+{"crisis_id": 39, "id": 136, "name": "ABARES", "role": null}
+{"crisis_id": 40, "id": 137, "name": "SADC", "role": null}
+{"crisis_id": 40, "id": 138, "name": "WFP", "role": null}
+{"crisis_id": 40, "id": 139, "name": "World Bank", "role": null}
+{"crisis_id": 40, "id": 140, "name": "national governments", "role": null}
+{"crisis_id": 41, "id": 141, "name": "SADC", "role": null}
+{"crisis_id": 41, "id": 142, "name": "UN OCHA", "role": null}
+{"crisis_id": 41, "id": 143, "name": "WFP", "role": null}
+{"crisis_id": 41, "id": 144, "name": "World Bank", "role": null}
+{"crisis_id": 41, "id": 145, "name": "African Union", "role": null}
+{"crisis_id": 41, "id": 146, "name": "national governments", "role": null}
+{"crisis_id": 42, "id": 147, "name": "SADC", "role": null}
+{"crisis_id": 42, "id": 148, "name": "WFP", "role": null}
+{"crisis_id": 42, "id": 149, "name": "FEWS", "role": null}
+{"crisis_id": 42, "id": 150, "name": "national governments", "role": null}
+{"crisis_id": 43, "id": 151, "name": "UN OCHA", "role": null}
+{"crisis_id": 43, "id": 152, "name": "ICRC", "role": null}
+{"crisis_id": 43, "id": 153, "name": "World Food Programme", "role": null}
+{"crisis_id": 43, "id": 154, "name": "Madagascar Red Cross", "role": null}
+{"crisis_id": 43, "id": 155, "name": "national authorities", "role": null}
+{"crisis_id": 44, "id": 156, "name": "UN OCHA", "role": null}
+{"crisis_id": 44, "id": 157, "name": "WFP", "role": null}
+{"crisis_id": 44, "id": 158, "name": "ICRC", "role": null}
+{"crisis_id": 44, "id": 159, "name": "International Organization for Migration", "role": null}
+{"crisis_id": 44, "id": 160, "name": "national authorities", "role": null}
+{"crisis_id": 45, "id": 161, "name": "Government of Pakistan", "role": null}
+{"crisis_id": 45, "id": 162, "name": "UN OCHA", "role": null}
+{"crisis_id": 45, "id": 163, "name": "ICRC", "role": null}
+{"crisis_id": 45, "id": 164, "name": "International Organization for Migration", "role": null}
+{"crisis_id": 45, "id": 165, "name": "provincial authorities", "role": null}
+{"crisis_id": 46, "id": 166, "name": "National governments", "role": null}
+{"crisis_id": 46, "id": 167, "name": "regional authorities", "role": null}
+{"crisis_id": 47, "id": 168, "name": "US Army", "role": null}
+{"crisis_id": 47, "id": 169, "name": "Red Cross", "role": null}
+{"crisis_id": 47, "id": 170, "name": "state", "role": null}
+{"crisis_id": 47, "id": 171, "name": "local authorities", "role": null}
+{"crisis_id": 48, "id": 172, "name": "Chilean government", "role": null}
+{"crisis_id": 48, "id": 173, "name": "international relief", "role": null}
+{"crisis_id": 49, "id": 174, "name": "Japanese military", "role": null}
+{"crisis_id": 49, "id": 175, "name": "Imperial government", "role": null}
+{"crisis_id": 49, "id": 176, "name": "international relief", "role": null}
+{"crisis_id": 50, "id": 177, "name": "New Zealand Defence Forces", "role": null}
+{"crisis_id": 50, "id": 178, "name": "Red Cross", "role": null}
+{"crisis_id": 50, "id": 179, "name": "local authorities", "role": null}
+{"crisis_id": 51, "id": 180, "name": "Argentine military", "role": null}
+{"crisis_id": 51, "id": 181, "name": "government assistance", "role": null}
+{"crisis_id": 52, "id": 182, "name": "Chilean military", "role": null}
+{"crisis_id": 52, "id": 183, "name": "international relief organizations", "role": null}
+{"crisis_id": 52, "id": 184, "name": "Red Cross", "role": null}
+{"crisis_id": 53, "id": 185, "name": "Turkish military", "role": null}
+{"crisis_id": 53, "id": 186, "name": "international relief organizations", "role": null}
+{"crisis_id": 54, "id": 187, "name": "Peruvian military", "role": null}
+{"crisis_id": 54, "id": 188, "name": "international relief organizations", "role": null}
+{"crisis_id": 55, "id": 189, "name": "Chinese military", "role": null}
+{"crisis_id": 55, "id": 190, "name": "State Council", "role": null}
+{"crisis_id": 55, "id": 191, "name": "provincial authorities", "role": null}
+{"crisis_id": 56, "id": 192, "name": "Chinese government", "role": null}
+{"crisis_id": 56, "id": 193, "name": "military", "role": null}
+{"crisis_id": 56, "id": 194, "name": "regional authorities", "role": null}
+{"crisis_id": 57, "id": 195, "name": "Iranian military", "role": null}
+{"crisis_id": 57, "id": 196, "name": "Red Crescent", "role": null}
+{"crisis_id": 58, "id": 197, "name": "Mexican government", "role": null}
+{"crisis_id": 58, "id": 198, "name": "international rescue teams", "role": null}
+{"crisis_id": 58, "id": 199, "name": "Red Cross", "role": null}
+{"crisis_id": 59, "id": 200, "name": "Soviet government", "role": null}
+{"crisis_id": 59, "id": 201, "name": "international relief organizations", "role": null}
+{"crisis_id": 59, "id": 202, "name": "Red Cross", "role": null}
+{"crisis_id": 60, "id": 203, "name": "Iran Red Crescent", "role": null}
+{"crisis_id": 60, "id": 204, "name": "Red Cross", "role": null}
+{"crisis_id": 60, "id": 205, "name": "UN", "role": null}
+{"crisis_id": 60, "id": 206, "name": "Turkey", "role": null}
+{"crisis_id": 60, "id": 207, "name": "Germany", "role": null}
+{"crisis_id": 60, "id": 208, "name": "rescue teams", "role": null}
+{"crisis_id": 61, "id": 209, "name": "Egyptian government", "role": null}
+{"crisis_id": 61, "id": 210, "name": "international organizations", "role": null}
+{"crisis_id": 62, "id": 211, "name": "Indian military", "role": null}
+{"crisis_id": 62, "id": 212, "name": "state government", "role": null}
+{"crisis_id": 62, "id": 213, "name": "Red Cross", "role": null}
+{"crisis_id": 63, "id": 214, "name": "Japan military", "role": null}
+{"crisis_id": 63, "id": 215, "name": "national government", "role": null}
+{"crisis_id": 63, "id": 216, "name": "international technical teams", "role": null}
+{"crisis_id": 64, "id": 217, "name": "Japanese government", "role": null}
+{"crisis_id": 64, "id": 218, "name": "military", "role": null}
+{"crisis_id": 64, "id": 219, "name": "local authorities", "role": null}
+{"crisis_id": 64, "id": 220, "name": "international assistance teams", "role": null}
+{"crisis_id": 65, "id": 221, "name": "Russia Emergency Ministry", "role": null}
+{"crisis_id": 65, "id": 222, "name": "Red Cross", "role": null}
+{"crisis_id": 65, "id": 223, "name": "Japan", "role": null}
+{"crisis_id": 65, "id": 224, "name": "South Korea rescue teams", "role": null}
+{"crisis_id": 66, "id": 225, "name": "Iranian government", "role": null}
+{"crisis_id": 66, "id": 226, "name": "international relief", "role": null}
+{"crisis_id": 67, "id": 227, "name": "Italy Civil Protection", "role": null}
+{"crisis_id": 67, "id": 228, "name": "Red Cross", "role": null}
+{"crisis_id": 67, "id": 229, "name": "UNESCO", "role": null}
+{"crisis_id": 67, "id": 230, "name": "international agencies", "role": null}
+{"crisis_id": 68, "id": 231, "name": "Afghanistan Red Crescent", "role": null}
+{"crisis_id": 68, "id": 232, "name": "ICRC", "role": null}
+{"crisis_id": 68, "id": 233, "name": "UN", "role": null}
+{"crisis_id": 68, "id": 234, "name": "limited international NGOs", "role": null}
+{"crisis_id": 69, "id": 235, "name": "Turkey government", "role": null}
+{"crisis_id": 69, "id": 236, "name": "NATO countries", "role": null}
+{"crisis_id": 69, "id": 237, "name": "EU", "role": null}
+{"crisis_id": 69, "id": 238, "name": "UN OCHA", "role": null}
+{"crisis_id": 70, "id": 239, "name": "Greece Civil Protection", "role": null}
+{"crisis_id": 70, "id": 240, "name": "Red Cross", "role": null}
+{"crisis_id": 70, "id": 241, "name": "EU", "role": null}
+{"crisis_id": 70, "id": 242, "name": "international rescue teams", "role": null}
+{"crisis_id": 71, "id": 243, "name": "El Salvador Red Cross", "role": null}
+{"crisis_id": 71, "id": 244, "name": "USA rescue teams", "role": null}
+{"crisis_id": 71, "id": 245, "name": "UN", "role": null}
+{"crisis_id": 71, "id": 246, "name": "international NGOs", "role": null}
+{"crisis_id": 72, "id": 247, "name": "India Red Cross", "role": null}
+{"crisis_id": 72, "id": 248, "name": "UN", "role": null}
+{"crisis_id": 72, "id": 249, "name": "international rescue teams", "role": null}
+{"crisis_id": 72, "id": 250, "name": "UNICEF", "role": null}
+{"crisis_id": 73, "id": 251, "name": "Afghan government", "role": null}
+{"crisis_id": 73, "id": 252, "name": "limited international NGO response", "role": null}
+{"crisis_id": 74, "id": 253, "name": "Algeria Red Crescent", "role": null}
+{"crisis_id": 74, "id": 254, "name": "France", "role": null}
+{"crisis_id": 74, "id": 255, "name": "Spain", "role": null}
+{"crisis_id": 74, "id": 256, "name": "European rescue teams", "role": null}
+{"crisis_id": 75, "id": 257, "name": "Iran Red Crescent", "role": null}
+{"crisis_id": 75, "id": 258, "name": "UN OCHA", "role": null}
+{"crisis_id": 75, "id": 259, "name": "International Red Cross", "role": null}
+{"crisis_id": 76, "id": 260, "name": "Morocco Red Crescent", "role": null}
+{"crisis_id": 76, "id": 261, "name": "international rescue teams", "role": null}
+{"crisis_id": 77, "id": 262, "name": "UN OCHA", "role": null}
+{"crisis_id": 77, "id": 263, "name": "ICRC", "role": null}
+{"crisis_id": 77, "id": 264, "name": "Red Cross", "role": null}
+{"crisis_id": 77, "id": 265, "name": "ASEAN", "role": null}
+{"crisis_id": 77, "id": 266, "name": "national militaries", "role": null}
+{"crisis_id": 78, "id": 267, "name": "UN OCHA", "role": null}
+{"crisis_id": 78, "id": 268, "name": "international governments", "role": null}
+{"crisis_id": 78, "id": 269, "name": "NGOs", "role": null}
+{"crisis_id": 78, "id": 270, "name": "Red Cross", "role": null}
+{"crisis_id": 79, "id": 271, "name": "UN OCHA", "role": null}
+{"crisis_id": 79, "id": 272, "name": "USAID", "role": null}
+{"crisis_id": 79, "id": 273, "name": "Red Cross", "role": null}
+{"crisis_id": 79, "id": 274, "name": "international governments", "role": null}
+{"crisis_id": 79, "id": 275, "name": "NGOs", "role": null}
+{"crisis_id": 80, "id": 276, "name": "Pakistan government", "role": null}
+{"crisis_id": 80, "id": 277, "name": "UN OCHA", "role": null}
+{"crisis_id": 80, "id": 278, "name": "ICRC", "role": null}
+{"crisis_id": 80, "id": 279, "name": "Red Cross", "role": null}
+{"crisis_id": 80, "id": 280, "name": "China Earthquake Administration", "role": null}
+{"crisis_id": 81, "id": 281, "name": "Indonesia government", "role": null}
+{"crisis_id": 81, "id": 282, "name": "UN OCHA", "role": null}
+{"crisis_id": 81, "id": 283, "name": "Indonesian Red Cross", "role": null}
+{"crisis_id": 82, "id": 284, "name": "Indonesia Red Cross", "role": null}
+{"crisis_id": 82, "id": 285, "name": "international rescue", "role": null}
+{"crisis_id": 82, "id": 286, "name": "UNESCO", "role": null}
+{"crisis_id": 82, "id": 287, "name": "UNICEF", "role": null}
+{"crisis_id": 83, "id": 288, "name": "Japanese government", "role": null}
+{"crisis_id": 83, "id": 289, "name": "local authorities", "role": null}
+{"crisis_id": 84, "id": 290, "name": "Japan Meteorological Agency", "role": null}
+{"crisis_id": 84, "id": 291, "name": "JSDF", "role": null}
+{"crisis_id": 84, "id": 292, "name": "Red Cross", "role": null}
+{"crisis_id": 84, "id": 293, "name": "local governments", "role": null}
+{"crisis_id": 85, "id": 294, "name": "Japanese government", "role": null}
+{"crisis_id": 85, "id": 295, "name": "Tokyo Electric Power Company", "role": null}
+{"crisis_id": 86, "id": 296, "name": "Peru Red Cross", "role": null}
+{"crisis_id": 86, "id": 297, "name": "international rescue teams", "role": null}
+{"crisis_id": 86, "id": 298, "name": "PAHO", "role": null}
+{"crisis_id": 87, "id": 299, "name": "Indonesian government", "role": null}
+{"crisis_id": 87, "id": 300, "name": "international coordination", "role": null}
+{"crisis_id": 88, "id": 301, "name": "Chinese military", "role": null}
+{"crisis_id": 88, "id": 302, "name": "Red Cross", "role": null}
+{"crisis_id": 88, "id": 303, "name": "UN agencies", "role": null}
+{"crisis_id": 88, "id": 304, "name": "international NGOs", "role": null}
+{"crisis_id": 89, "id": 305, "name": "Chinese authorities", "role": null}
+{"crisis_id": 89, "id": 306, "name": "local emergency services", "role": null}
+{"crisis_id": 90, "id": 307, "name": "Indonesian government", "role": null}
+{"crisis_id": 90, "id": 308, "name": "international NGOs", "role": null}
+{"crisis_id": 90, "id": 309, "name": "UN agencies", "role": null}
+{"crisis_id": 91, "id": 310, "name": "Italy Civil Protection", "role": null}
+{"crisis_id": 91, "id": 311, "name": "Red Cross", "role": null}
+{"crisis_id": 91, "id": 312, "name": "international rescue teams", "role": null}
+{"crisis_id": 92, "id": 313, "name": "Italian government", "role": null}
+{"crisis_id": 92, "id": 314, "name": "EU emergency response", "role": null}
+{"crisis_id": 92, "id": 315, "name": "regional authorities", "role": null}
+{"crisis_id": 92, "id": 316, "name": "Red Cross", "role": null}
+{"crisis_id": 93, "id": 317, "name": "UN", "role": null}
+{"crisis_id": 93, "id": 318, "name": "Red Cross", "role": null}
+{"crisis_id": 93, "id": 319, "name": "FEMA", "role": null}
+{"crisis_id": 93, "id": 320, "name": "Doctors Without Borders", "role": null}
+{"crisis_id": 93, "id": 321, "name": "IOM", "role": null}
+{"crisis_id": 94, "id": 322, "name": "Chile government", "role": null}
+{"crisis_id": 94, "id": 323, "name": "PAHO", "role": null}
+{"crisis_id": 94, "id": 324, "name": "international rescue teams", "role": null}
+{"crisis_id": 95, "id": 325, "name": "FEMA", "role": null}
+{"crisis_id": 95, "id": 326, "name": "Mexican Red Cross", "role": null}
+{"crisis_id": 95, "id": 327, "name": "CONAGUA", "role": null}
+{"crisis_id": 96, "id": 328, "name": "New Zealand government", "role": null}
+{"crisis_id": 96, "id": 329, "name": "emergency services", "role": null}
+{"crisis_id": 97, "id": 330, "name": "New Zealand Emergency Management", "role": null}
+{"crisis_id": 97, "id": 331, "name": "Red Cross", "role": null}
+{"crisis_id": 97, "id": 332, "name": "Australian assistance", "role": null}
+{"crisis_id": 98, "id": 333, "name": "New Zealand Defence Forces", "role": null}
+{"crisis_id": 98, "id": 334, "name": "state agencies", "role": null}
+{"crisis_id": 99, "id": 335, "name": "New Zealand government", "role": null}
+{"crisis_id": 99, "id": 336, "name": "emergency services", "role": null}
+{"crisis_id": 99, "id": 337, "name": "international assistance", "role": null}
+{"crisis_id": 100, "id": 338, "name": "Japan Self-Defense Forces", "role": null}
+{"crisis_id": 100, "id": 339, "name": "UN", "role": null}
+{"crisis_id": 100, "id": 340, "name": "Red Cross", "role": null}
+{"crisis_id": 100, "id": 341, "name": "IAEA", "role": null}
+{"crisis_id": 100, "id": 342, "name": "international technical teams", "role": null}
+{"crisis_id": 101, "id": 343, "name": "Indonesian government", "role": null}
+{"crisis_id": 101, "id": 344, "name": "international agencies", "role": null}
+{"crisis_id": 102, "id": 345, "name": "Indian Navy", "role": null}
+{"crisis_id": 102, "id": 346, "name": "NDRF", "role": null}
+{"crisis_id": 102, "id": 347, "name": "ISRO", "role": null}
+{"crisis_id": 103, "id": 348, "name": "Philippines National Disaster Risk Reduction Commission", "role": null}
+{"crisis_id": 103, "id": 349, "name": "Red Cross", "role": null}
+{"crisis_id": 104, "id": 350, "name": "Pakistani military", "role": null}
+{"crisis_id": 104, "id": 351, "name": "international relief organizations", "role": null}
+{"crisis_id": 105, "id": 352, "name": "Philippine government", "role": null}
+{"crisis_id": 105, "id": 353, "name": "international relief organizations", "role": null}
+{"crisis_id": 106, "id": 354, "name": "ONEMI", "role": null}
+{"crisis_id": 106, "id": 355, "name": "Chilean Red Cross", "role": null}
+{"crisis_id": 106, "id": 356, "name": "MINVU", "role": null}
+{"crisis_id": 107, "id": 357, "name": "Nepal government", "role": null}
+{"crisis_id": 107, "id": 358, "name": "UN OCHA", "role": null}
+{"crisis_id": 107, "id": 359, "name": "international rescue teams", "role": null}
+{"crisis_id": 107, "id": 360, "name": "Red Cross", "role": null}
+{"crisis_id": 108, "id": 361, "name": "China government", "role": null}
+{"crisis_id": 108, "id": 362, "name": "Chinese military", "role": null}
+{"crisis_id": 109, "id": 363, "name": "California state agencies", "role": null}
+{"crisis_id": 109, "id": 364, "name": "FEMA", "role": null}
+{"crisis_id": 110, "id": 365, "name": "Nepal government", "role": null}
+{"crisis_id": 110, "id": 366, "name": "India", "role": null}
+{"crisis_id": 110, "id": 367, "name": "UN OCHA", "role": null}
+{"crisis_id": 110, "id": 368, "name": "Red Cross", "role": null}
+{"crisis_id": 110, "id": 369, "name": "international NGOs", "role": null}
+{"crisis_id": 111, "id": 370, "name": "UN OCHA", "role": null}
+{"crisis_id": 111, "id": 371, "name": "Nepal government", "role": null}
+{"crisis_id": 111, "id": 372, "name": "international relief organizations", "role": null}
+{"crisis_id": 112, "id": 373, "name": "Chilean government", "role": null}
+{"crisis_id": 112, "id": 374, "name": "emergency response", "role": null}
+{"crisis_id": 113, "id": 375, "name": "Japan Meteorological Agency", "role": null}
+{"crisis_id": 113, "id": 376, "name": "JSDF", "role": null}
+{"crisis_id": 113, "id": 377, "name": "local governments", "role": null}
+{"crisis_id": 113, "id": 378, "name": "Red Cross", "role": null}
+{"crisis_id": 114, "id": 379, "name": "Japanese government", "role": null}
+{"crisis_id": 114, "id": 380, "name": "local authorities", "role": null}
+{"crisis_id": 115, "id": 381, "name": "Ecuadorian military", "role": null}
+{"crisis_id": 115, "id": 382, "name": "international relief organizations", "role": null}
+{"crisis_id": 116, "id": 383, "name": "Italy civil protection", "role": null}
+{"crisis_id": 116, "id": 384, "name": "EU", "role": null}
+{"crisis_id": 116, "id": 385, "name": "international donors", "role": null}
+{"crisis_id": 117, "id": 386, "name": "Italian government", "role": null}
+{"crisis_id": 117, "id": 387, "name": "international rescue teams", "role": null}
+{"crisis_id": 118, "id": 388, "name": "Mexico government", "role": null}
+{"crisis_id": 118, "id": 389, "name": "CENAPRED", "role": null}
+{"crisis_id": 118, "id": 390, "name": "international countries", "role": null}
+{"crisis_id": 119, "id": 391, "name": "Mexican government", "role": null}
+{"crisis_id": 119, "id": 392, "name": "international rescue teams", "role": null}
+{"crisis_id": 120, "id": 393, "name": "Hawaii Emergency Management", "role": null}
+{"crisis_id": 120, "id": 394, "name": "USGS Hawaiian Volcano Observatory", "role": null}
+{"crisis_id": 121, "id": 395, "name": "Indonesian government", "role": null}
+{"crisis_id": 121, "id": 396, "name": "international relief organizations", "role": null}
+{"crisis_id": 122, "id": 397, "name": "Indonesian government", "role": null}
+{"crisis_id": 122, "id": 398, "name": "UN OCHA", "role": null}
+{"crisis_id": 122, "id": 399, "name": "international NGOs", "role": null}
+{"crisis_id": 123, "id": 400, "name": "Indonesia BNPB", "role": null}
+{"crisis_id": 123, "id": 401, "name": "UN OCHA", "role": null}
+{"crisis_id": 123, "id": 402, "name": "Red Cross", "role": null}
+{"crisis_id": 123, "id": 403, "name": "international NGOs", "role": null}
+{"crisis_id": 124, "id": 404, "name": "Indonesian government", "role": null}
+{"crisis_id": 124, "id": 405, "name": "UN OCHA", "role": null}
+{"crisis_id": 124, "id": 406, "name": "international relief organizations", "role": null}
+{"crisis_id": 125, "id": 407, "name": "BNPB", "role": null}
+{"crisis_id": 125, "id": 408, "name": "ICRC", "role": null}
+{"crisis_id": 125, "id": 409, "name": "UN OCHA", "role": null}
+{"crisis_id": 125, "id": 410, "name": "Red Crescent", "role": null}
+{"crisis_id": 126, "id": 411, "name": "California state agencies", "role": null}
+{"crisis_id": 126, "id": 412, "name": "FEMA", "role": null}
+{"crisis_id": 127, "id": 413, "name": "California state agencies", "role": null}
+{"crisis_id": 127, "id": 414, "name": "FEMA", "role": null}
+{"crisis_id": 128, "id": 415, "name": "Philippines government", "role": null}
+{"crisis_id": 128, "id": 416, "name": "disaster management agencies", "role": null}
+{"crisis_id": 129, "id": 417, "name": "Albania government", "role": null}
+{"crisis_id": 129, "id": 418, "name": "regional countries", "role": null}
+{"crisis_id": 129, "id": 419, "name": "EU", "role": null}
+{"crisis_id": 130, "id": 420, "name": "Turkish government", "role": null}
+{"crisis_id": 130, "id": 421, "name": "international relief organizations", "role": null}
+{"crisis_id": 131, "id": 422, "name": "Croatian government", "role": null}
+{"crisis_id": 131, "id": 423, "name": "EU assistance", "role": null}
+{"crisis_id": 131, "id": 424, "name": "international rescue teams", "role": null}
+{"crisis_id": 132, "id": 425, "name": "Japanese government", "role": null}
+{"crisis_id": 132, "id": 426, "name": "Tokyo Electric Power Company", "role": null}
+{"crisis_id": 133, "id": 427, "name": "Greek government", "role": null}
+{"crisis_id": 133, "id": 428, "name": "EU assistance", "role": null}
+{"crisis_id": 134, "id": 429, "name": "Japanese government", "role": null}
+{"crisis_id": 134, "id": 430, "name": "Tokyo Electric Power Company", "role": null}
+{"crisis_id": 135, "id": 431, "name": "Afghan government", "role": null}
+{"crisis_id": 135, "id": 432, "name": "limited international NGO response", "role": null}
+{"crisis_id": 136, "id": 433, "name": "UN OCHA", "role": null}
+{"crisis_id": 136, "id": 434, "name": "Turkey government", "role": null}
+{"crisis_id": 136, "id": 435, "name": "Red Crescent", "role": null}
+{"crisis_id": 136, "id": 436, "name": "ICRC", "role": null}
+{"crisis_id": 136, "id": 437, "name": "international donors", "role": null}
+{"crisis_id": 137, "id": 438, "name": "Morocco government", "role": null}
+{"crisis_id": 137, "id": 439, "name": "UN OCHA", "role": null}
+{"crisis_id": 137, "id": 440, "name": "Red Crescent", "role": null}
+{"crisis_id": 138, "id": 441, "name": "Afghan government", "role": null}
+{"crisis_id": 138, "id": 442, "name": "limited international NGO response", "role": null}
+{"crisis_id": 139, "id": 443, "name": "Indian health authorities", "role": null}
+{"crisis_id": 139, "id": 444, "name": "state governments", "role": null}
+{"crisis_id": 140, "id": 445, "name": "WHO", "role": null}
+{"crisis_id": 140, "id": 446, "name": "CDC", "role": null}
+{"crisis_id": 140, "id": 447, "name": "national health agencies", "role": null}
+{"crisis_id": 140, "id": 448, "name": "vaccine manufacturers", "role": null}
+{"crisis_id": 141, "id": 449, "name": "MINUSTAH", "role": null}
+{"crisis_id": 141, "id": 450, "name": "PAHO", "role": null}
+{"crisis_id": 141, "id": 451, "name": "IFRC", "role": null}
+{"crisis_id": 141, "id": 452, "name": "Doctors Without Borders", "role": null}
+{"crisis_id": 142, "id": 453, "name": "Regional health agencies", "role": null}
+{"crisis_id": 142, "id": 454, "name": "WHO", "role": null}
+{"crisis_id": 143, "id": 455, "name": "Saudi Ministry of Health", "role": null}
+{"crisis_id": 143, "id": 456, "name": "WHO", "role": null}
+{"crisis_id": 143, "id": 457, "name": "national health agencies", "role": null}
+{"crisis_id": 144, "id": 458, "name": "WHO", "role": null}
+{"crisis_id": 144, "id": 459, "name": "CDC", "role": null}
+{"crisis_id": 144, "id": 460, "name": "Doctors Without Borders", "role": null}
+{"crisis_id": 144, "id": 461, "name": "African Union", "role": null}
+{"crisis_id": 144, "id": 462, "name": "military", "role": null}
+{"crisis_id": 145, "id": 463, "name": "WHO", "role": null}
+{"crisis_id": 145, "id": 464, "name": "CDC", "role": null}
+{"crisis_id": 145, "id": 465, "name": "PAHO", "role": null}
+{"crisis_id": 145, "id": 466, "name": "national health agencies", "role": null}
+{"crisis_id": 146, "id": 467, "name": "Brazilian Ministry of Health", "role": null}
+{"crisis_id": 146, "id": 468, "name": "PAHO", "role": null}
+{"crisis_id": 146, "id": 469, "name": "international agencies", "role": null}
+{"crisis_id": 147, "id": 470, "name": "Madagascar Ministry of Health", "role": null}
+{"crisis_id": 147, "id": 471, "name": "WHO", "role": null}
+{"crisis_id": 147, "id": 472, "name": "international partners", "role": null}
+{"crisis_id": 148, "id": 473, "name": "Indian Ministry of Health", "role": null}
+{"crisis_id": 148, "id": 474, "name": "state health authorities", "role": null}
+{"crisis_id": 148, "id": 475, "name": "WHO", "role": null}
+{"crisis_id": 149, "id": 476, "name": "WHO", "role": null}
+{"crisis_id": 149, "id": 477, "name": "Doctors Without Borders", "role": null}
+{"crisis_id": 149, "id": 478, "name": "CDC", "role": null}
+{"crisis_id": 149, "id": 479, "name": "international partners", "role": null}
+{"crisis_id": 150, "id": 480, "name": "Indian Ministry of Health", "role": null}
+{"crisis_id": 150, "id": 481, "name": "state health authorities", "role": null}
+{"crisis_id": 151, "id": 482, "name": "Samoa Ministry of Health", "role": null}
+{"crisis_id": 151, "id": 483, "name": "UNICEF", "role": null}
+{"crisis_id": 151, "id": 484, "name": "WHO", "role": null}
+{"crisis_id": 151, "id": 485, "name": "Pacific partners", "role": null}
+{"crisis_id": 152, "id": 486, "name": "Zaire government", "role": null}
+{"crisis_id": 152, "id": 487, "name": "WHO", "role": null}
+{"crisis_id": 152, "id": 488, "name": "International agencies", "role": null}
+{"crisis_id": 152, "id": 489, "name": "Médecins Sans Frontières", "role": null}
+{"crisis_id": 153, "id": 490, "name": "CDC", "role": null}
+{"crisis_id": 153, "id": 491, "name": "WHO", "role": null}
+{"crisis_id": 153, "id": 492, "name": "National health authorities", "role": null}
+{"crisis_id": 153, "id": 493, "name": "NGOs", "role": null}
+{"crisis_id": 153, "id": 494, "name": "UNAIDS", "role": null}
+{"crisis_id": 154, "id": 495, "name": "WHO", "role": null}
+{"crisis_id": 154, "id": 496, "name": "national health ministries", "role": null}
+{"crisis_id": 154, "id": 497, "name": "CDC", "role": null}
+{"crisis_id": 154, "id": 498, "name": "international research teams", "role": null}
+{"crisis_id": 155, "id": 499, "name": "WHO", "role": null}
+{"crisis_id": 155, "id": 500, "name": "CDC", "role": null}
+{"crisis_id": 155, "id": 501, "name": "national health agencies", "role": null}
+{"crisis_id": 155, "id": 502, "name": "healthcare institutions", "role": null}
+{"crisis_id": 156, "id": 503, "name": "WHO", "role": null}
+{"crisis_id": 156, "id": 504, "name": "CDC", "role": null}
+{"crisis_id": 156, "id": 505, "name": "National health authorities", "role": null}
+{"crisis_id": 156, "id": 506, "name": "Hospitals", "role": null}
+{"crisis_id": 156, "id": 507, "name": "International agencies", "role": null}
+{"crisis_id": 157, "id": 508, "name": "CDC", "role": null}
+{"crisis_id": 157, "id": 509, "name": "WHO", "role": null}
+{"crisis_id": 157, "id": 510, "name": "National health authorities", "role": null}
+{"crisis_id": 157, "id": 511, "name": "GAVI Alliance", "role": null}
+{"crisis_id": 158, "id": 512, "name": "WHO", "role": null}
+{"crisis_id": 158, "id": 513, "name": "CDC", "role": null}
+{"crisis_id": 158, "id": 514, "name": "national health ministries", "role": null}
+{"crisis_id": 158, "id": 515, "name": "vaccine manufacturers", "role": null}
+{"crisis_id": 159, "id": 516, "name": "WHO", "role": null}
+{"crisis_id": 159, "id": 517, "name": "CDC", "role": null}
+{"crisis_id": 159, "id": 518, "name": "national health agencies", "role": null}
+{"crisis_id": 159, "id": 519, "name": "vaccine manufacturers", "role": null}
+{"crisis_id": 160, "id": 520, "name": "WHO", "role": null}
+{"crisis_id": 160, "id": 521, "name": "Haiti health ministry", "role": null}
+{"crisis_id": 160, "id": 522, "name": "Doctors Without Borders", "role": null}
+{"crisis_id": 160, "id": 523, "name": "CDC", "role": null}
+{"crisis_id": 161, "id": 524, "name": "Yemen health ministry", "role": null}
+{"crisis_id": 161, "id": 525, "name": "WHO", "role": null}
+{"crisis_id": 161, "id": 526, "name": "MSF", "role": null}
+{"crisis_id": 161, "id": 527, "name": "International NGOs", "role": null}
+{"crisis_id": 161, "id": 528, "name": "WFP", "role": null}
+{"crisis_id": 162, "id": 529, "name": "German health authorities", "role": null}
+{"crisis_id": 162, "id": 530, "name": "EU", "role": null}
+{"crisis_id": 162, "id": 531, "name": "food safety agencies", "role": null}
+{"crisis_id": 163, "id": 532, "name": "Germany RKI", "role": null}
+{"crisis_id": 163, "id": 533, "name": "EU authorities", "role": null}
+{"crisis_id": 163, "id": 534, "name": "national health agencies", "role": null}
+{"crisis_id": 164, "id": 535, "name": "Saudi Arabia Ministry of Health", "role": null}
+{"crisis_id": 164, "id": 536, "name": "WHO", "role": null}
+{"crisis_id": 164, "id": 537, "name": "CDC", "role": null}
+{"crisis_id": 164, "id": 538, "name": "ECDC", "role": null}
+{"crisis_id": 165, "id": 539, "name": "Saudi Arabia Ministry of Health", "role": null}
+{"crisis_id": 165, "id": 540, "name": "WHO", "role": null}
+{"crisis_id": 165, "id": 541, "name": "CDC", "role": null}
+{"crisis_id": 165, "id": 542, "name": "ECDC", "role": null}
+{"crisis_id": 166, "id": 543, "name": "China CDC", "role": null}
+{"crisis_id": 166, "id": 544, "name": "WHO", "role": null}
+{"crisis_id": 166, "id": 545, "name": "national health agencies", "role": null}
+{"crisis_id": 166, "id": 546, "name": "veterinary authorities", "role": null}
+{"crisis_id": 167, "id": 547, "name": "WHO", "role": null}
+{"crisis_id": 167, "id": 548, "name": "UNICEF", "role": null}
+{"crisis_id": 167, "id": 549, "name": "national health programs", "role": null}
+{"crisis_id": 168, "id": 550, "name": "WHO", "role": null}
+{"crisis_id": 168, "id": 551, "name": "UNICEF", "role": null}
+{"crisis_id": 168, "id": 552, "name": "CDC", "role": null}
+{"crisis_id": 168, "id": 553, "name": "GAVI", "role": null}
+{"crisis_id": 169, "id": 554, "name": "WHO", "role": null}
+{"crisis_id": 169, "id": 555, "name": "The Carter Center", "role": null}
+{"crisis_id": 169, "id": 556, "name": "UNICEF", "role": null}
+{"crisis_id": 169, "id": 557, "name": "NGOs", "role": null}
+{"crisis_id": 169, "id": 558, "name": "Government health agencies", "role": null}
+{"crisis_id": 170, "id": 559, "name": "WHO", "role": null}
+{"crisis_id": 170, "id": 560, "name": "CDC", "role": null}
+{"crisis_id": 170, "id": 561, "name": "Doctors Without Borders", "role": null}
+{"crisis_id": 170, "id": 562, "name": "national health ministries", "role": null}
+{"crisis_id": 171, "id": 563, "name": "WHO", "role": null}
+{"crisis_id": 171, "id": 564, "name": "CDC", "role": null}
+{"crisis_id": 171, "id": 565, "name": "MSF", "role": null}
+{"crisis_id": 171, "id": 566, "name": "UNICEF", "role": null}
+{"crisis_id": 171, "id": 567, "name": "IFRC", "role": null}
+{"crisis_id": 171, "id": 568, "name": "US Military", "role": null}
+{"crisis_id": 172, "id": 569, "name": "Indian Ministry of Health", "role": null}
+{"crisis_id": 172, "id": 570, "name": "State health departments", "role": null}
+{"crisis_id": 172, "id": 571, "name": "WHO", "role": null}
+{"crisis_id": 173, "id": 572, "name": "WHO", "role": null}
+{"crisis_id": 173, "id": 573, "name": "national health ministries of Thailand/Indonesia/Philippines", "role": null}
+{"crisis_id": 173, "id": 574, "name": "Asian Dengue Foundation", "role": null}
+{"crisis_id": 174, "id": 575, "name": "Pan American Health Organization", "role": null}
+{"crisis_id": 174, "id": 576, "name": "CDC", "role": null}
+{"crisis_id": 174, "id": 577, "name": "National health ministries", "role": null}
+{"crisis_id": 174, "id": 578, "name": "WHO", "role": null}
+{"crisis_id": 175, "id": 579, "name": "Brazil Ministry of Health", "role": null}
+{"crisis_id": 175, "id": 580, "name": "PAHO", "role": null}
+{"crisis_id": 175, "id": 581, "name": "CDC", "role": null}
+{"crisis_id": 175, "id": 582, "name": "WHO", "role": null}
+{"crisis_id": 175, "id": 583, "name": "UNICEF", "role": null}
+{"crisis_id": 176, "id": 584, "name": "WHO", "role": null}
+{"crisis_id": 176, "id": 585, "name": "CDC", "role": null}
+{"crisis_id": 176, "id": 586, "name": "Pan American Health Organization", "role": null}
+{"crisis_id": 176, "id": 587, "name": "PAHO", "role": null}
+{"crisis_id": 176, "id": 588, "name": "Brazil Ministry of Health", "role": null}
+{"crisis_id": 177, "id": 589, "name": "South Korea KCDC", "role": null}
+{"crisis_id": 177, "id": 590, "name": "WHO", "role": null}
+{"crisis_id": 177, "id": 591, "name": "national health authorities", "role": null}
+{"crisis_id": 178, "id": 592, "name": "South Korean Ministry of Health", "role": null}
+{"crisis_id": 178, "id": 593, "name": "Welfare", "role": null}
+{"crisis_id": 178, "id": 594, "name": "WHO", "role": null}
+{"crisis_id": 178, "id": 595, "name": "CDC", "role": null}
+{"crisis_id": 179, "id": 596, "name": "Brazil Ministry of Health", "role": null}
+{"crisis_id": 179, "id": 597, "name": "PAHO", "role": null}
+{"crisis_id": 179, "id": 598, "name": "CDC", "role": null}
+{"crisis_id": 179, "id": 599, "name": "WHO", "role": null}
+{"crisis_id": 179, "id": 600, "name": "international research institutions", "role": null}
+{"crisis_id": 180, "id": 601, "name": "UN OCHA", "role": null}
+{"crisis_id": 180, "id": 602, "name": "WHO", "role": null}
+{"crisis_id": 180, "id": 603, "name": "ICRC", "role": null}
+{"crisis_id": 180, "id": 604, "name": "MSF", "role": null}
+{"crisis_id": 180, "id": 605, "name": "IRC", "role": null}
+{"crisis_id": 181, "id": 606, "name": "India health ministry", "role": null}
+{"crisis_id": 181, "id": 607, "name": "state authorities", "role": null}
+{"crisis_id": 181, "id": 608, "name": "CDC", "role": null}
+{"crisis_id": 182, "id": 609, "name": "China CDC", "role": null}
+{"crisis_id": 182, "id": 610, "name": "WHO Western Pacific", "role": null}
+{"crisis_id": 182, "id": 611, "name": "local health authorities", "role": null}
+{"crisis_id": 183, "id": 612, "name": "China CDC", "role": null}
+{"crisis_id": 183, "id": 613, "name": "WHO", "role": null}
+{"crisis_id": 183, "id": 614, "name": "FAO", "role": null}
+{"crisis_id": 183, "id": 615, "name": "Food Security Agencies", "role": null}
+{"crisis_id": 184, "id": 616, "name": "WHO", "role": null}
+{"crisis_id": 184, "id": 617, "name": "GAVI Alliance", "role": null}
+{"crisis_id": 184, "id": 618, "name": "Rotary International", "role": null}
+{"crisis_id": 184, "id": 619, "name": "National health ministry", "role": null}
+{"crisis_id": 185, "id": 620, "name": "Yemen Ministry of Health", "role": null}
+{"crisis_id": 185, "id": 621, "name": "WHO", "role": null}
+{"crisis_id": 185, "id": 622, "name": "OCHA", "role": null}
+{"crisis_id": 185, "id": 623, "name": "UNICEF", "role": null}
+{"crisis_id": 185, "id": 624, "name": "MSF", "role": null}
+{"crisis_id": 185, "id": 625, "name": "IOM", "role": null}
+{"crisis_id": 186, "id": 626, "name": "Madagascar Ministry of Health", "role": null}
+{"crisis_id": 186, "id": 627, "name": "WHO", "role": null}
+{"crisis_id": 186, "id": 628, "name": "CDC", "role": null}
+{"crisis_id": 186, "id": 629, "name": "international NGOs", "role": null}
+{"crisis_id": 187, "id": 630, "name": "Brazil Ministry of Health", "role": null}
+{"crisis_id": 187, "id": 631, "name": "WHO", "role": null}
+{"crisis_id": 187, "id": 632, "name": "Pan American Health Organization", "role": null}
+{"crisis_id": 187, "id": 633, "name": "CDC", "role": null}
+{"crisis_id": 188, "id": 634, "name": "Nigeria CDC", "role": null}
+{"crisis_id": 188, "id": 635, "name": "WHO", "role": null}
+{"crisis_id": 188, "id": 636, "name": "CDC", "role": null}
+{"crisis_id": 188, "id": 637, "name": "MSF", "role": null}
+{"crisis_id": 188, "id": 638, "name": "international NGOs", "role": null}
+{"crisis_id": 189, "id": 639, "name": "Nigeria Center for Disease Control", "role": null}
+{"crisis_id": 189, "id": 640, "name": "WHO", "role": null}
+{"crisis_id": 189, "id": 641, "name": "International NGOs", "role": null}
+{"crisis_id": 190, "id": 642, "name": "DRC Ministry of Health", "role": null}
+{"crisis_id": 190, "id": 643, "name": "WHO", "role": null}
+{"crisis_id": 190, "id": 644, "name": "GAVI", "role": null}
+{"crisis_id": 190, "id": 645, "name": "MSF", "role": null}
+{"crisis_id": 190, "id": 646, "name": "UNICEF", "role": null}
+{"crisis_id": 190, "id": 647, "name": "Red Cross", "role": null}
+{"crisis_id": 191, "id": 648, "name": "DRC Ministry of Health", "role": null}
+{"crisis_id": 191, "id": 649, "name": "WHO", "role": null}
+{"crisis_id": 191, "id": 650, "name": "CDC", "role": null}
+{"crisis_id": 191, "id": 651, "name": "MSF", "role": null}
+{"crisis_id": 191, "id": 652, "name": "UNICEF", "role": null}
+{"crisis_id": 192, "id": 653, "name": "DRC Ministry of Health", "role": null}
+{"crisis_id": 192, "id": 654, "name": "WHO", "role": null}
+{"crisis_id": 192, "id": 655, "name": "CDC", "role": null}
+{"crisis_id": 192, "id": 656, "name": "MSF", "role": null}
+{"crisis_id": 192, "id": 657, "name": "UNICEF", "role": null}
+{"crisis_id": 192, "id": 658, "name": "UNHCR", "role": null}
+{"crisis_id": 193, "id": 659, "name": "DRC Ministry of Health", "role": null}
+{"crisis_id": 193, "id": 660, "name": "WHO", "role": null}
+{"crisis_id": 193, "id": 661, "name": "UNICEF", "role": null}
+{"crisis_id": 193, "id": 662, "name": "MSF", "role": null}
+{"crisis_id": 193, "id": 663, "name": "CDC", "role": null}
+{"crisis_id": 193, "id": 664, "name": "international partners", "role": null}
+{"crisis_id": 194, "id": 665, "name": "WHO", "role": null}
+{"crisis_id": 194, "id": 666, "name": "national health ministries", "role": null}
+{"crisis_id": 194, "id": 667, "name": "Asian Dengue Foundation", "role": null}
+{"crisis_id": 195, "id": 668, "name": "Indian Ministry of Health", "role": null}
+{"crisis_id": 195, "id": 669, "name": "WHO", "role": null}
+{"crisis_id": 195, "id": 670, "name": "State health authorities", "role": null}
+{"crisis_id": 195, "id": 671, "name": "CDC", "role": null}
+{"crisis_id": 196, "id": 672, "name": "Uganda Ministry of Health", "role": null}
+{"crisis_id": 196, "id": 673, "name": "WHO", "role": null}
+{"crisis_id": 196, "id": 674, "name": "CDC", "role": null}
+{"crisis_id": 196, "id": 675, "name": "MSF", "role": null}
+{"crisis_id": 197, "id": 676, "name": "DRC Ministry of Health", "role": null}
+{"crisis_id": 197, "id": 677, "name": "WHO", "role": null}
+{"crisis_id": 197, "id": 678, "name": "GAVI", "role": null}
+{"crisis_id": 197, "id": 679, "name": "Médecins Sans Frontières", "role": null}
+{"crisis_id": 197, "id": 680, "name": "UNICEF", "role": null}
+{"crisis_id": 198, "id": 681, "name": "DRC Ministry of Health", "role": null}
+{"crisis_id": 198, "id": 682, "name": "WHO", "role": null}
+{"crisis_id": 198, "id": 683, "name": "Médecins Sans Frontières", "role": null}
+{"crisis_id": 198, "id": 684, "name": "CDC", "role": null}
+{"crisis_id": 199, "id": 685, "name": "US CDC", "role": null}
+{"crisis_id": 199, "id": 686, "name": "HHS", "role": null}
+{"crisis_id": 199, "id": 687, "name": "state health departments", "role": null}
+{"crisis_id": 199, "id": 688, "name": "healthcare providers", "role": null}
+{"crisis_id": 200, "id": 689, "name": "CDC", "role": null}
+{"crisis_id": 200, "id": 690, "name": "NIH", "role": null}
+{"crisis_id": 200, "id": 691, "name": "HHS", "role": null}
+{"crisis_id": 200, "id": 692, "name": "state health departments", "role": null}
+{"crisis_id": 201, "id": 693, "name": "WHO", "role": null}
+{"crisis_id": 201, "id": 694, "name": "CDC", "role": null}
+{"crisis_id": 201, "id": 695, "name": "GAVI Alliance", "role": null}
+{"crisis_id": 201, "id": 696, "name": "National health authorities", "role": null}
+{"crisis_id": 202, "id": 697, "name": "WHO", "role": null}
+{"crisis_id": 202, "id": 698, "name": "CDC", "role": null}
+{"crisis_id": 202, "id": 699, "name": "national health authorities", "role": null}
+{"crisis_id": 202, "id": 700, "name": "vaccine manufacturers", "role": null}
+{"crisis_id": 203, "id": 701, "name": "WHO", "role": null}
+{"crisis_id": 203, "id": 702, "name": "CDC", "role": null}
+{"crisis_id": 203, "id": 703, "name": "ECDC", "role": null}
+{"crisis_id": 203, "id": 704, "name": "national health agencies", "role": null}
+{"crisis_id": 203, "id": 705, "name": "UNAIDS", "role": null}
+{"crisis_id": 203, "id": 706, "name": "sexual health organizations", "role": null}
+{"crisis_id": 204, "id": 707, "name": "China CDC", "role": null}
+{"crisis_id": 204, "id": 708, "name": "national health authorities", "role": null}
+{"crisis_id": 205, "id": 709, "name": "PAHO", "role": null}
+{"crisis_id": 205, "id": 710, "name": "national health agencies", "role": null}
+{"crisis_id": 205, "id": 711, "name": "WHO", "role": null}
+{"crisis_id": 205, "id": 712, "name": "CDC", "role": null}
+{"crisis_id": 205, "id": 713, "name": "research institutions", "role": null}
+{"crisis_id": 206, "id": 714, "name": "WHO", "role": null}
+{"crisis_id": 206, "id": 715, "name": "UNICEF", "role": null}
+{"crisis_id": 206, "id": 716, "name": "IRC", "role": null}
+{"crisis_id": 206, "id": 717, "name": "MSF", "role": null}
+{"crisis_id": 206, "id": 718, "name": "national health ministries", "role": null}
+{"crisis_id": 207, "id": 719, "name": "WHO", "role": null}
+{"crisis_id": 207, "id": 720, "name": "CDC", "role": null}
+{"crisis_id": 207, "id": 721, "name": "national health authorities", "role": null}
+{"crisis_id": 208, "id": 722, "name": "WHO", "role": null}
+{"crisis_id": 208, "id": 723, "name": "CDC", "role": null}
+{"crisis_id": 208, "id": 724, "name": "national health ministries", "role": null}
+{"crisis_id": 209, "id": 725, "name": "CDC", "role": null}
+{"crisis_id": 209, "id": 726, "name": "NIH", "role": null}
+{"crisis_id": 209, "id": 727, "name": "HHS", "role": null}
+{"crisis_id": 209, "id": 728, "name": "state health departments", "role": null}
+{"crisis_id": 210, "id": 729, "name": "Brazil Ministry of Health", "role": null}
+{"crisis_id": 210, "id": 730, "name": "WHO", "role": null}
+{"crisis_id": 210, "id": 731, "name": "Pan American Health Organization", "role": null}
+{"crisis_id": 211, "id": 732, "name": "UN OCHA", "role": null}
+{"crisis_id": 211, "id": 733, "name": "WFP", "role": null}
+{"crisis_id": 211, "id": 734, "name": "UNICEF", "role": null}
+{"crisis_id": 211, "id": 735, "name": "Médecins Sans Frontières", "role": null}
+{"crisis_id": 211, "id": 736, "name": "ICRC", "role": null}
+{"crisis_id": 211, "id": 737, "name": "World Bank", "role": null}
+{"crisis_id": 212, "id": 738, "name": "Local authorities", "role": null}
+{"crisis_id": 212, "id": 739, "name": "National government", "role": null}
+{"crisis_id": 212, "id": 740, "name": "International humanitarian organizations", "role": null}
+{"crisis_id": 213, "id": 741, "name": "Local authorities", "role": null}
+{"crisis_id": 213, "id": 742, "name": "National government", "role": null}
+{"crisis_id": 213, "id": 743, "name": "International humanitarian organizations", "role": null}
+{"crisis_id": 214, "id": 744, "name": "French", "role": null}
+{"crisis_id": 214, "id": 745, "name": "Belgian military", "role": null}
+{"crisis_id": 214, "id": 746, "name": "governments", "role": null}
+{"crisis_id": 215, "id": 747, "name": "California State authorities", "role": null}
+{"crisis_id": 215, "id": 748, "name": "US Army Corps of Engineers", "role": null}
+{"crisis_id": 215, "id": 749, "name": "Local governments", "role": null}
+{"crisis_id": 216, "id": 750, "name": "Chinese government", "role": null}
+{"crisis_id": 216, "id": 751, "name": "limited international relief", "role": null}
+{"crisis_id": 217, "id": 752, "name": "Local authorities", "role": null}
+{"crisis_id": 217, "id": 753, "name": "National government", "role": null}
+{"crisis_id": 217, "id": 754, "name": "International humanitarian organizations", "role": null}
+{"crisis_id": 218, "id": 755, "name": "US Army Corps of Engineers", "role": null}
+{"crisis_id": 218, "id": 756, "name": "Red Cross", "role": null}
+{"crisis_id": 218, "id": 757, "name": "Oregon authorities", "role": null}
+{"crisis_id": 218, "id": 758, "name": "Federal government", "role": null}
+{"crisis_id": 219, "id": 759, "name": "FEMA predecessor", "role": null}
+{"crisis_id": 219, "id": 760, "name": "Red Cross", "role": null}
+{"crisis_id": 219, "id": 761, "name": "Army Corps of Engineers", "role": null}
+{"crisis_id": 219, "id": 762, "name": "Local governments", "role": null}
+{"crisis_id": 220, "id": 763, "name": "British Red Cross", "role": null}
+{"crisis_id": 220, "id": 764, "name": "Military", "role": null}
+{"crisis_id": 220, "id": 765, "name": "Local authorities", "role": null}
+{"crisis_id": 220, "id": 766, "name": "RAF", "role": null}
+{"crisis_id": 221, "id": 767, "name": "Chinese government", "role": null}
+{"crisis_id": 221, "id": 768, "name": "Local authorities", "role": null}
+{"crisis_id": 221, "id": 769, "name": "Military", "role": null}
+{"crisis_id": 222, "id": 770, "name": "Chilean government", "role": null}
+{"crisis_id": 222, "id": 771, "name": "international relief", "role": null}
+{"crisis_id": 223, "id": 772, "name": "North Vietnamese government", "role": null}
+{"crisis_id": 223, "id": 773, "name": "Soviet Union", "role": null}
+{"crisis_id": 223, "id": 774, "name": "China", "role": null}
+{"crisis_id": 223, "id": 775, "name": "Local authorities", "role": null}
+{"crisis_id": 224, "id": 776, "name": "Italian Red Cross", "role": null}
+{"crisis_id": 224, "id": 777, "name": "UNESCO", "role": null}
+{"crisis_id": 224, "id": 778, "name": "International restoration organizations", "role": null}
+{"crisis_id": 225, "id": 779, "name": "Pakistan government", "role": null}
+{"crisis_id": 225, "id": 780, "name": "international relief organizations", "role": null}
+{"crisis_id": 226, "id": 781, "name": "US Army Corps of Engineers", "role": null}
+{"crisis_id": 226, "id": 782, "name": "FEMA predecessor", "role": null}
+{"crisis_id": 226, "id": 783, "name": "South Dakota authorities", "role": null}
+{"crisis_id": 226, "id": 784, "name": "Red Cross", "role": null}
+{"crisis_id": 227, "id": 785, "name": "Local authorities", "role": null}
+{"crisis_id": 227, "id": 786, "name": "National government", "role": null}
+{"crisis_id": 227, "id": 787, "name": "International humanitarian organizations", "role": null}
+{"crisis_id": 228, "id": 788, "name": "Italian Red Cross", "role": null}
+{"crisis_id": 228, "id": 789, "name": "Protezione Civile", "role": null}
+{"crisis_id": 228, "id": 790, "name": "Local authorities", "role": null}
+{"crisis_id": 229, "id": 791, "name": "Italian Red Cross", "role": null}
+{"crisis_id": 229, "id": 792, "name": "NATO", "role": null}
+{"crisis_id": 229, "id": 793, "name": "European countries", "role": null}
+{"crisis_id": 229, "id": 794, "name": "UN", "role": null}
+{"crisis_id": 230, "id": 795, "name": "Local authorities", "role": null}
+{"crisis_id": 230, "id": 796, "name": "National government", "role": null}
+{"crisis_id": 230, "id": 797, "name": "International humanitarian organizations", "role": null}
+{"crisis_id": 231, "id": 798, "name": "Local authorities", "role": null}
+{"crisis_id": 231, "id": 799, "name": "National government", "role": null}
+{"crisis_id": 231, "id": 800, "name": "International humanitarian organizations", "role": null}
+{"crisis_id": 232, "id": 801, "name": "Soviet authorities", "role": null}
+{"crisis_id": 232, "id": 802, "name": "International nuclear agencies", "role": null}
+{"crisis_id": 232, "id": 803, "name": "Red Cross", "role": null}
+{"crisis_id": 233, "id": 804, "name": "Hong Kong authorities", "role": null}
+{"crisis_id": 233, "id": 805, "name": "Voluntary agencies", "role": null}
+{"crisis_id": 233, "id": 806, "name": "International NGOs", "role": null}
+{"crisis_id": 234, "id": 807, "name": "NDRRMC", "role": null}
+{"crisis_id": 234, "id": 808, "name": "Red Cross", "role": null}
+{"crisis_id": 234, "id": 809, "name": "UN OCHA", "role": null}
+{"crisis_id": 234, "id": 810, "name": "USAID", "role": null}
+{"crisis_id": 234, "id": 811, "name": "World Food Programme", "role": null}
+{"crisis_id": 235, "id": 812, "name": "FEMA", "role": null}
+{"crisis_id": 235, "id": 813, "name": "US Army Corps of Engineers", "role": null}
+{"crisis_id": 235, "id": 814, "name": "state agencies", "role": null}
+{"crisis_id": 236, "id": 815, "name": "Local authorities", "role": null}
+{"crisis_id": 236, "id": 816, "name": "National government", "role": null}
+{"crisis_id": 236, "id": 817, "name": "International humanitarian organizations", "role": null}
+{"crisis_id": 237, "id": 818, "name": "Georgian authorities", "role": null}
+{"crisis_id": 237, "id": 819, "name": "International NGOs", "role": null}
+{"crisis_id": 238, "id": 820, "name": "Local authorities", "role": null}
+{"crisis_id": 238, "id": 821, "name": "National government", "role": null}
+{"crisis_id": 238, "id": 822, "name": "International humanitarian organizations", "role": null}
+{"crisis_id": 239, "id": 823, "name": "China government", "role": null}
+{"crisis_id": 239, "id": 824, "name": "military", "role": null}
+{"crisis_id": 239, "id": 825, "name": "UN agencies", "role": null}
+{"crisis_id": 240, "id": 826, "name": "Local authorities", "role": null}
+{"crisis_id": 240, "id": 827, "name": "National government", "role": null}
+{"crisis_id": 240, "id": 828, "name": "International humanitarian organizations", "role": null}
+{"crisis_id": 241, "id": 829, "name": "National governments", "role": null}
+{"crisis_id": 241, "id": 830, "name": "emerging EU mechanisms", "role": null}
+{"crisis_id": 241, "id": 831, "name": "Red Cross", "role": null}
+{"crisis_id": 242, "id": 832, "name": "India government", "role": null}
+{"crisis_id": 242, "id": 833, "name": "national disaster agencies", "role": null}
+{"crisis_id": 242, "id": 834, "name": "NGOs", "role": null}
+{"crisis_id": 243, "id": 835, "name": "Local authorities", "role": null}
+{"crisis_id": 243, "id": 836, "name": "National government", "role": null}
+{"crisis_id": 243, "id": 837, "name": "International humanitarian organizations", "role": null}
+{"crisis_id": 244, "id": 838, "name": "Bangladesh government", "role": null}
+{"crisis_id": 244, "id": 839, "name": "UN agencies", "role": null}
+{"crisis_id": 245, "id": 840, "name": "Indian Army", "role": null}
+{"crisis_id": 245, "id": 841, "name": "Navy", "role": null}
+{"crisis_id": 245, "id": 842, "name": "Coast Guard", "role": null}
+{"crisis_id": 245, "id": 843, "name": "Red Cross", "role": null}
+{"crisis_id": 245, "id": 844, "name": "NDMA", "role": null}
+{"crisis_id": 245, "id": 845, "name": "UN OCHA", "role": null}
+{"crisis_id": 246, "id": 846, "name": "Bangladesh government", "role": null}
+{"crisis_id": 246, "id": 847, "name": "UN OCHA", "role": null}
+{"crisis_id": 246, "id": 848, "name": "Red Crescent", "role": null}
+{"crisis_id": 247, "id": 849, "name": "UN Habitat", "role": null}
+{"crisis_id": 247, "id": 850, "name": "Sierra Leone Red Cross", "role": null}
+{"crisis_id": 247, "id": 851, "name": "International NGOs", "role": null}
+{"crisis_id": 247, "id": 852, "name": "ECOWAS", "role": null}
+{"crisis_id": 248, "id": 853, "name": "Chinese government", "role": null}
+{"crisis_id": 248, "id": 854, "name": "Red Cross", "role": null}
+{"crisis_id": 248, "id": 855, "name": "UN OCHA", "role": null}
+{"crisis_id": 248, "id": 856, "name": "International agencies", "role": null}
+{"crisis_id": 249, "id": 857, "name": "Local authorities", "role": null}
+{"crisis_id": 249, "id": 858, "name": "National government", "role": null}
+{"crisis_id": 249, "id": 859, "name": "International humanitarian organizations", "role": null}
+{"crisis_id": 250, "id": 860, "name": "Samoa government", "role": null}
+{"crisis_id": 250, "id": 861, "name": "USGS", "role": null}
+{"crisis_id": 250, "id": 862, "name": "Disaster relief organizations", "role": null}
+{"crisis_id": 250, "id": 863, "name": "Australasia agencies", "role": null}
+{"crisis_id": 251, "id": 864, "name": "Pakistan government", "role": null}
+{"crisis_id": 251, "id": 865, "name": "UN OCHA", "role": null}
+{"crisis_id": 251, "id": 866, "name": "Red Crescent", "role": null}
+{"crisis_id": 251, "id": 867, "name": "World Bank", "role": null}
+{"crisis_id": 252, "id": 868, "name": "Russian Emergency Ministry", "role": null}
+{"crisis_id": 252, "id": 869, "name": "Red Cross", "role": null}
+{"crisis_id": 252, "id": 870, "name": "UN", "role": null}
+{"crisis_id": 252, "id": 871, "name": "Local authorities", "role": null}
+{"crisis_id": 253, "id": 872, "name": "Russian EMERCOM", "role": null}
+{"crisis_id": 253, "id": 873, "name": "military", "role": null}
+{"crisis_id": 253, "id": 874, "name": "regional authorities", "role": null}
+{"crisis_id": 254, "id": 875, "name": "China government", "role": null}
+{"crisis_id": 254, "id": 876, "name": "military", "role": null}
+{"crisis_id": 254, "id": 877, "name": "national agencies", "role": null}
+{"crisis_id": 255, "id": 878, "name": "Thailand government", "role": null}
+{"crisis_id": 255, "id": 879, "name": "UN OCHA", "role": null}
+{"crisis_id": 255, "id": 880, "name": "ASEAN", "role": null}
+{"crisis_id": 255, "id": 881, "name": "international NGOs", "role": null}
+{"crisis_id": 256, "id": 882, "name": "NDMA", "role": null}
+{"crisis_id": 256, "id": 883, "name": "Indian Red Cross", "role": null}
+{"crisis_id": 256, "id": 884, "name": "state authorities", "role": null}
+{"crisis_id": 257, "id": 885, "name": "Nepal government", "role": null}
+{"crisis_id": 257, "id": 886, "name": "UN OCHA", "role": null}
+{"crisis_id": 257, "id": 887, "name": "International NGOs", "role": null}
+{"crisis_id": 257, "id": 888, "name": "Red Cross", "role": null}
+{"crisis_id": 258, "id": 889, "name": "European Union", "role": null}
+{"crisis_id": 258, "id": 890, "name": "Red Cross", "role": null}
+{"crisis_id": 258, "id": 891, "name": "NATO", "role": null}
+{"crisis_id": 258, "id": 892, "name": "Local governments", "role": null}
+{"crisis_id": 259, "id": 893, "name": "EU civil protection", "role": null}
+{"crisis_id": 259, "id": 894, "name": "national governments", "role": null}
+{"crisis_id": 259, "id": 895, "name": "Red Cross", "role": null}
+{"crisis_id": 260, "id": 896, "name": "NDMA", "role": null}
+{"crisis_id": 260, "id": 897, "name": "Indian Army", "role": null}
+{"crisis_id": 260, "id": 898, "name": "state authorities", "role": null}
+{"crisis_id": 261, "id": 899, "name": "China government", "role": null}
+{"crisis_id": 261, "id": 900, "name": "military", "role": null}
+{"crisis_id": 261, "id": 901, "name": "provincial authorities", "role": null}
+{"crisis_id": 262, "id": 902, "name": "Myanmar Red Crescent", "role": null}
+{"crisis_id": 262, "id": 903, "name": "ASEAN", "role": null}
+{"crisis_id": 262, "id": 904, "name": "UN agencies", "role": null}
+{"crisis_id": 263, "id": 905, "name": "India government", "role": null}
+{"crisis_id": 263, "id": 906, "name": "state authorities", "role": null}
+{"crisis_id": 263, "id": 907, "name": "Red Cross", "role": null}
+{"crisis_id": 263, "id": 908, "name": "NDRF", "role": null}
+{"crisis_id": 264, "id": 909, "name": "India government", "role": null}
+{"crisis_id": 264, "id": 910, "name": "military", "role": null}
+{"crisis_id": 264, "id": 911, "name": "disaster relief agencies", "role": null}
+{"crisis_id": 265, "id": 912, "name": "China government", "role": null}
+{"crisis_id": 265, "id": 913, "name": "provincial authorities", "role": null}
+{"crisis_id": 266, "id": 914, "name": "Bangladesh government", "role": null}
+{"crisis_id": 266, "id": 915, "name": "UN OCHA", "role": null}
+{"crisis_id": 266, "id": 916, "name": "ICRC", "role": null}
+{"crisis_id": 266, "id": 917, "name": "international NGOs", "role": null}
+{"crisis_id": 267, "id": 918, "name": "NDMC Bangladesh", "role": null}
+{"crisis_id": 267, "id": 919, "name": "IFRC", "role": null}
+{"crisis_id": 267, "id": 920, "name": "UN WFP", "role": null}
+{"crisis_id": 268, "id": 921, "name": "Japan SDF", "role": null}
+{"crisis_id": 268, "id": 922, "name": "Japanese Red Cross", "role": null}
+{"crisis_id": 268, "id": 923, "name": "JMA", "role": null}
+{"crisis_id": 269, "id": 924, "name": "ECOWAS", "role": null}
+{"crisis_id": 269, "id": 925, "name": "ICRC", "role": null}
+{"crisis_id": 269, "id": 926, "name": "national governments", "role": null}
+{"crisis_id": 270, "id": 927, "name": "India government", "role": null}
+{"crisis_id": 270, "id": 928, "name": "national disaster agencies", "role": null}
+{"crisis_id": 271, "id": 929, "name": "FEMA", "role": null}
+{"crisis_id": 271, "id": 930, "name": "state governments", "role": null}
+{"crisis_id": 271, "id": 931, "name": "Red Cross", "role": null}
+{"crisis_id": 272, "id": 932, "name": "UNDRR", "role": null}
+{"crisis_id": 272, "id": 933, "name": "ICRC", "role": null}
+{"crisis_id": 272, "id": 934, "name": "WFP", "role": null}
+{"crisis_id": 272, "id": 935, "name": "national authorities", "role": null}
+{"crisis_id": 273, "id": 936, "name": "Iran government", "role": null}
+{"crisis_id": 273, "id": 937, "name": "Red Crescent", "role": null}
+{"crisis_id": 274, "id": 938, "name": "ICRC", "role": null}
+{"crisis_id": 274, "id": 939, "name": "WFP", "role": null}
+{"crisis_id": 274, "id": 940, "name": "UN agencies", "role": null}
+{"crisis_id": 274, "id": 941, "name": "Red Crescent", "role": null}
+{"crisis_id": 275, "id": 942, "name": "Thai Red Cross", "role": null}
+{"crisis_id": 275, "id": 943, "name": "Royal Thai Army", "role": null}
+{"crisis_id": 276, "id": 944, "name": "Bangladesh government", "role": null}
+{"crisis_id": 276, "id": 945, "name": "UN OCHA", "role": null}
+{"crisis_id": 276, "id": 946, "name": "WFP", "role": null}
+{"crisis_id": 276, "id": 947, "name": "ICRC", "role": null}
+{"crisis_id": 277, "id": 948, "name": "SAARC", "role": null}
+{"crisis_id": 277, "id": 949, "name": "NDMA", "role": null}
+{"crisis_id": 277, "id": 950, "name": "national disaster agencies", "role": null}
+{"crisis_id": 278, "id": 951, "name": "Japan government", "role": null}
+{"crisis_id": 278, "id": 952, "name": "JSDF", "role": null}
+{"crisis_id": 278, "id": 953, "name": "local authorities", "role": null}
+{"crisis_id": 279, "id": 954, "name": "Bangladesh government", "role": null}
+{"crisis_id": 279, "id": 955, "name": "UN agencies", "role": null}
+{"crisis_id": 279, "id": 956, "name": "international NGOs", "role": null}
+{"crisis_id": 280, "id": 957, "name": "EU nations", "role": null}
+{"crisis_id": 280, "id": 958, "name": "national governments", "role": null}
+{"crisis_id": 280, "id": 959, "name": "Red Cross", "role": null}
+{"crisis_id": 281, "id": 960, "name": "Australia government", "role": null}
+{"crisis_id": 281, "id": 961, "name": "state emergency services", "role": null}
+{"crisis_id": 281, "id": 962, "name": "Red Cross", "role": null}
+{"crisis_id": 282, "id": 963, "name": "Pakistan government", "role": null}
+{"crisis_id": 282, "id": 964, "name": "UN OCHA", "role": null}
+{"crisis_id": 282, "id": 965, "name": "World Bank", "role": null}
+{"crisis_id": 282, "id": 966, "name": "bilateral donors", "role": null}
+{"crisis_id": 283, "id": 967, "name": "Brazil government", "role": null}
+{"crisis_id": 283, "id": 968, "name": "state authorities", "role": null}
+{"crisis_id": 283, "id": 969, "name": "defense forces", "role": null}
+{"crisis_id": 284, "id": 970, "name": "UN OCHA", "role": null}
+{"crisis_id": 284, "id": 971, "name": "Red Crescent", "role": null}
+{"crisis_id": 284, "id": 972, "name": "neighboring countries", "role": null}
+{"crisis_id": 285, "id": 973, "name": "Greece government", "role": null}
+{"crisis_id": 285, "id": 974, "name": "EU civil protection", "role": null}
+{"crisis_id": 286, "id": 975, "name": "Brazil government", "role": null}
+{"crisis_id": 286, "id": 976, "name": "DEFESA", "role": null}
+{"crisis_id": 286, "id": 977, "name": "humanitarian organizations", "role": null}
+{"crisis_id": 287, "id": 978, "name": "US military", "role": null}
+{"crisis_id": 287, "id": 979, "name": "state authorities", "role": null}
+{"crisis_id": 287, "id": 980, "name": "Red Cross", "role": null}
+{"crisis_id": 288, "id": 981, "name": "European governments", "role": null}
+{"crisis_id": 288, "id": 982, "name": "national health services", "role": null}
+{"crisis_id": 288, "id": 983, "name": "EU coordination bodies", "role": null}
+{"crisis_id": 288, "id": 984, "name": "Red Cross organizations", "role": null}
+{"crisis_id": 289, "id": 985, "name": "National governments", "role": null}
+{"crisis_id": 289, "id": 986, "name": "Red Cross", "role": null}
+{"crisis_id": 289, "id": 987, "name": "health agencies", "role": null}
+{"crisis_id": 290, "id": 988, "name": "Russian government health services", "role": null}
+{"crisis_id": 290, "id": 989, "name": "Emergency Situations Ministry", "role": null}
+{"crisis_id": 290, "id": 990, "name": "regional authorities", "role": null}
+{"crisis_id": 290, "id": 991, "name": "international coordination", "role": null}
+{"crisis_id": 291, "id": 992, "name": "Russian government", "role": null}
+{"crisis_id": 291, "id": 993, "name": "emergency ministry", "role": null}
+{"crisis_id": 291, "id": 994, "name": "health services", "role": null}
+{"crisis_id": 292, "id": 995, "name": "Indian health ministries", "role": null}
+{"crisis_id": 292, "id": 996, "name": "state authorities", "role": null}
+{"crisis_id": 292, "id": 997, "name": "NDMA", "role": null}
+{"crisis_id": 293, "id": 998, "name": "NOAA", "role": null}
+{"crisis_id": 293, "id": 999, "name": "national authorities", "role": null}
+{"crisis_id": 293, "id": 1000, "name": "emergency services", "role": null}
+{"crisis_id": 293, "id": 1001, "name": "health agencies", "role": null}
+{"crisis_id": 294, "id": 1002, "name": "BC Ministry of Health", "role": null}
+{"crisis_id": 294, "id": 1003, "name": "Washington State Department of Health", "role": null}
+{"crisis_id": 294, "id": 1004, "name": "provincial/state authorities", "role": null}
+{"crisis_id": 294, "id": 1005, "name": "NOAA", "role": null}
+{"crisis_id": 294, "id": 1006, "name": "Canadian meteorological services", "role": null}
+{"crisis_id": 295, "id": 1007, "name": "Indian government health ministries", "role": null}
+{"crisis_id": 295, "id": 1008, "name": "state authorities", "role": null}
+{"crisis_id": 295, "id": 1009, "name": "NGOs", "role": null}
+{"crisis_id": 295, "id": 1010, "name": "meteorological department", "role": null}
+{"crisis_id": 296, "id": 1011, "name": "US government", "role": null}
+{"crisis_id": 296, "id": 1012, "name": "state of Texas", "role": null}
+{"crisis_id": 296, "id": 1013, "name": "American Red Cross (first major disaster response operation)", "role": null}
+{"crisis_id": 297, "id": 1014, "name": "US government emergency response", "role": null}
+{"crisis_id": 297, "id": 1015, "name": "state authorities", "role": null}
+{"crisis_id": 298, "id": 1016, "name": "Regional emergency management agencies", "role": null}
+{"crisis_id": 299, "id": 1017, "name": "Federal emergency response", "role": null}
+{"crisis_id": 299, "id": 1018, "name": "Texas state authorities", "role": null}
+{"crisis_id": 300, "id": 1019, "name": "Federal emergency response", "role": null}
+{"crisis_id": 300, "id": 1020, "name": "state authorities", "role": null}
+{"crisis_id": 301, "id": 1021, "name": "FEMA", "role": null}
+{"crisis_id": 301, "id": 1022, "name": "Texas state emergency management", "role": null}
+{"crisis_id": 301, "id": 1023, "name": "National Guard", "role": null}
+{"crisis_id": 302, "id": 1024, "name": "Regional governments", "role": null}
+{"crisis_id": 302, "id": 1025, "name": "international disaster response", "role": null}
+{"crisis_id": 303, "id": 1026, "name": "FEMA", "role": null}
+{"crisis_id": 303, "id": 1027, "name": "National Guard", "role": null}
+{"crisis_id": 303, "id": 1028, "name": "Caribbean governments", "role": null}
+{"crisis_id": 303, "id": 1029, "name": "Red Cross", "role": null}
+{"crisis_id": 304, "id": 1030, "name": "FEMA", "role": null}
+{"crisis_id": 304, "id": 1031, "name": "National Guard", "role": null}
+{"crisis_id": 304, "id": 1032, "name": "Florida state emergency management", "role": null}
+{"crisis_id": 304, "id": 1033, "name": "Red Cross", "role": null}
+{"crisis_id": 305, "id": 1034, "name": "FEMA", "role": null}
+{"crisis_id": 305, "id": 1035, "name": "National Weather Service", "role": null}
+{"crisis_id": 305, "id": 1036, "name": "state emergency management agencies", "role": null}
+{"crisis_id": 305, "id": 1037, "name": "international coordination", "role": null}
+{"crisis_id": 306, "id": 1038, "name": "FEMA", "role": null}
+{"crisis_id": 306, "id": 1039, "name": "North Carolina emergency management", "role": null}
+{"crisis_id": 306, "id": 1040, "name": "National Guard", "role": null}
+{"crisis_id": 307, "id": 1041, "name": "UN OCHA", "role": null}
+{"crisis_id": 307, "id": 1042, "name": "World Bank", "role": null}
+{"crisis_id": 307, "id": 1043, "name": "national governments", "role": null}
+{"crisis_id": 307, "id": 1044, "name": "international NGOs", "role": null}
+{"crisis_id": 307, "id": 1045, "name": "Red Cross/Red Crescent", "role": null}
+{"crisis_id": 308, "id": 1046, "name": "FEMA", "role": null}
+{"crisis_id": 308, "id": 1047, "name": "state emergency management agencies", "role": null}
+{"crisis_id": 308, "id": 1048, "name": "National Guard", "role": null}
+{"crisis_id": 309, "id": 1049, "name": "FEMA", "role": null}
+{"crisis_id": 309, "id": 1050, "name": "state emergency management", "role": null}
+{"crisis_id": 309, "id": 1051, "name": "Mid-Atlantic authorities", "role": null}
+{"crisis_id": 310, "id": 1052, "name": "FEMA", "role": null}
+{"crisis_id": 310, "id": 1053, "name": "Florida state emergency management", "role": null}
+{"crisis_id": 311, "id": 1054, "name": "FEMA", "role": null}
+{"crisis_id": 311, "id": 1055, "name": "state emergency management", "role": null}
+{"crisis_id": 312, "id": 1056, "name": "FEMA", "role": null}
+{"crisis_id": 312, "id": 1057, "name": "regional governments", "role": null}
+{"crisis_id": 312, "id": 1058, "name": "international organizations", "role": null}
+{"crisis_id": 313, "id": 1059, "name": "FEMA", "role": null}
+{"crisis_id": 313, "id": 1060, "name": "US military", "role": null}
+{"crisis_id": 313, "id": 1061, "name": "state governments", "role": null}
+{"crisis_id": 313, "id": 1062, "name": "Red Cross", "role": null}
+{"crisis_id": 313, "id": 1063, "name": "NGOs", "role": null}
+{"crisis_id": 314, "id": 1064, "name": "FEMA", "role": null}
+{"crisis_id": 314, "id": 1065, "name": "Red Cross", "role": null}
+{"crisis_id": 314, "id": 1066, "name": "state governments", "role": null}
+{"crisis_id": 315, "id": 1067, "name": "FEMA", "role": null}
+{"crisis_id": 315, "id": 1068, "name": "National Guard", "role": null}
+{"crisis_id": 315, "id": 1069, "name": "state emergency management agencies", "role": null}
+{"crisis_id": 315, "id": 1070, "name": "Red Cross", "role": null}
+{"crisis_id": 316, "id": 1071, "name": "FEMA", "role": null}
+{"crisis_id": 316, "id": 1072, "name": "state emergency management", "role": null}
+{"crisis_id": 316, "id": 1073, "name": "National Guard", "role": null}
+{"crisis_id": 317, "id": 1074, "name": "Mexican government", "role": null}
+{"crisis_id": 317, "id": 1075, "name": "Central American authorities", "role": null}
+{"crisis_id": 317, "id": 1076, "name": "regional coordination bodies", "role": null}
+{"crisis_id": 318, "id": 1077, "name": "State emergency management agencies", "role": null}
+{"crisis_id": 319, "id": 1078, "name": "FEMA", "role": null}
+{"crisis_id": 319, "id": 1079, "name": "state emergency management", "role": null}
+{"crisis_id": 319, "id": 1080, "name": "National Guard", "role": null}
+{"crisis_id": 319, "id": 1081, "name": "Red Cross", "role": null}
+{"crisis_id": 320, "id": 1082, "name": "FEMA", "role": null}
+{"crisis_id": 320, "id": 1083, "name": "state emergency management", "role": null}
+{"crisis_id": 320, "id": 1084, "name": "Gulf Coast authorities", "role": null}
+{"crisis_id": 321, "id": 1085, "name": "FEMA", "role": null}
+{"crisis_id": 321, "id": 1086, "name": "state governments", "role": null}
+{"crisis_id": 321, "id": 1087, "name": "Red Cross", "role": null}
+{"crisis_id": 322, "id": 1088, "name": "FEMA", "role": null}
+{"crisis_id": 322, "id": 1089, "name": "National Guard", "role": null}
+{"crisis_id": 322, "id": 1090, "name": "state emergency management agencies", "role": null}
+{"crisis_id": 322, "id": 1091, "name": "international organizations", "role": null}
+{"crisis_id": 323, "id": 1092, "name": "MINUSTAH", "role": null}
+{"crisis_id": 323, "id": 1093, "name": "IFRC", "role": null}
+{"crisis_id": 323, "id": 1094, "name": "UN agencies", "role": null}
+{"crisis_id": 323, "id": 1095, "name": "NGOs", "role": null}
+{"crisis_id": 324, "id": 1096, "name": "FEMA", "role": null}
+{"crisis_id": 324, "id": 1097, "name": "US military", "role": null}
+{"crisis_id": 324, "id": 1098, "name": "Texas government", "role": null}
+{"crisis_id": 324, "id": 1099, "name": "Red Cross", "role": null}
+{"crisis_id": 324, "id": 1100, "name": "NGOs", "role": null}
+{"crisis_id": 325, "id": 1101, "name": "FEMA", "role": null}
+{"crisis_id": 325, "id": 1102, "name": "US military", "role": null}
+{"crisis_id": 325, "id": 1103, "name": "state governments", "role": null}
+{"crisis_id": 325, "id": 1104, "name": "Caribbean nations", "role": null}
+{"crisis_id": 325, "id": 1105, "name": "Red Cross", "role": null}
+{"crisis_id": 326, "id": 1106, "name": "FEMA", "role": null}
+{"crisis_id": 326, "id": 1107, "name": "Red Cross", "role": null}
+{"crisis_id": 326, "id": 1108, "name": "CARICOM", "role": null}
+{"crisis_id": 326, "id": 1109, "name": "US military", "role": null}
+{"crisis_id": 327, "id": 1110, "name": "FEMA", "role": null}
+{"crisis_id": 327, "id": 1111, "name": "US military", "role": null}
+{"crisis_id": 327, "id": 1112, "name": "Puerto Rico government", "role": null}
+{"crisis_id": 327, "id": 1113, "name": "Red Cross", "role": null}
+{"crisis_id": 327, "id": 1114, "name": "NGOs", "role": null}
+{"crisis_id": 328, "id": 1115, "name": "FEMA", "role": null}
+{"crisis_id": 328, "id": 1116, "name": "Red Cross", "role": null}
+{"crisis_id": 328, "id": 1117, "name": "Puerto Rico authorities", "role": null}
+{"crisis_id": 328, "id": 1118, "name": "US military", "role": null}
+{"crisis_id": 329, "id": 1119, "name": "Caribbean governments", "role": null}
+{"crisis_id": 329, "id": 1120, "name": "CARICOM", "role": null}
+{"crisis_id": 329, "id": 1121, "name": "USA agencies", "role": null}
+{"crisis_id": 329, "id": 1122, "name": "Red Cross", "role": null}
+{"crisis_id": 330, "id": 1123, "name": "FEMA", "role": null}
+{"crisis_id": 330, "id": 1124, "name": "US military", "role": null}
+{"crisis_id": 330, "id": 1125, "name": "state governments", "role": null}
+{"crisis_id": 330, "id": 1126, "name": "Red Cross", "role": null}
+{"crisis_id": 331, "id": 1127, "name": "FEMA", "role": null}
+{"crisis_id": 331, "id": 1128, "name": "US military", "role": null}
+{"crisis_id": 331, "id": 1129, "name": "state governments", "role": null}
+{"crisis_id": 332, "id": 1130, "name": "US military", "role": null}
+{"crisis_id": 332, "id": 1131, "name": "Red Cross", "role": null}
+{"crisis_id": 332, "id": 1132, "name": "local authorities", "role": null}
+{"crisis_id": 333, "id": 1133, "name": "UK emergency services", "role": null}
+{"crisis_id": 333, "id": 1134, "name": "local authorities", "role": null}
+{"crisis_id": 334, "id": 1135, "name": "Indian government health services", "role": null}
+{"crisis_id": 334, "id": 1136, "name": "Red Cross", "role": null}
+{"crisis_id": 334, "id": 1137, "name": "WHO", "role": null}
+{"crisis_id": 334, "id": 1138, "name": "international medical teams", "role": null}
+{"crisis_id": 334, "id": 1139, "name": "environmental agencies", "role": null}
+{"crisis_id": 335, "id": 1140, "name": "Indian government", "role": null}
+{"crisis_id": 335, "id": 1141, "name": "medical authorities", "role": null}
+{"crisis_id": 335, "id": 1142, "name": "Red Cross", "role": null}
+{"crisis_id": 336, "id": 1143, "name": "Soviet Ministry of Emergency Situations", "role": null}
+{"crisis_id": 336, "id": 1144, "name": "International Atomic Energy Agency", "role": null}
+{"crisis_id": 336, "id": 1145, "name": "Red Cross", "role": null}
+{"crisis_id": 336, "id": 1146, "name": "international nuclear agencies", "role": null}
+{"crisis_id": 337, "id": 1147, "name": "NOAA", "role": null}
+{"crisis_id": 337, "id": 1148, "name": "EPA", "role": null}
+{"crisis_id": 337, "id": 1149, "name": "Coast Guard", "role": null}
+{"crisis_id": 337, "id": 1150, "name": "Exxon Corporation", "role": null}
+{"crisis_id": 337, "id": 1151, "name": "fisheries agencies", "role": null}
+{"crisis_id": 338, "id": 1152, "name": "US emergency services", "role": null}
+{"crisis_id": 338, "id": 1153, "name": "EPA", "role": null}
+{"crisis_id": 338, "id": 1154, "name": "state authorities", "role": null}
+{"crisis_id": 339, "id": 1155, "name": "French emergency services", "role": null}
+{"crisis_id": 339, "id": 1156, "name": "Red Cross", "role": null}
+{"crisis_id": 339, "id": 1157, "name": "chemical experts", "role": null}
+{"crisis_id": 340, "id": 1158, "name": "Regional maritime authorities", "role": null}
+{"crisis_id": 340, "id": 1159, "name": "environmental ministries", "role": null}
+{"crisis_id": 340, "id": 1160, "name": "international maritime organizations", "role": null}
+{"crisis_id": 341, "id": 1161, "name": "OSHA", "role": null}
+{"crisis_id": 341, "id": 1162, "name": "EPA", "role": null}
+{"crisis_id": 341, "id": 1163, "name": "Texas state agencies", "role": null}
+{"crisis_id": 341, "id": 1164, "name": "emergency response teams", "role": null}
+{"crisis_id": 342, "id": 1165, "name": "Japanese regulatory authority", "role": null}
+{"crisis_id": 342, "id": 1166, "name": "facility operator", "role": null}
+{"crisis_id": 343, "id": 1167, "name": "NOAA", "role": null}
+{"crisis_id": 343, "id": 1168, "name": "EPA", "role": null}
+{"crisis_id": 343, "id": 1169, "name": "Coast Guard", "role": null}
+{"crisis_id": 343, "id": 1170, "name": "BP response teams", "role": null}
+{"crisis_id": 343, "id": 1171, "name": "environmental NGOs", "role": null}
+{"crisis_id": 343, "id": 1172, "name": "local authorities", "role": null}
+{"crisis_id": 344, "id": 1173, "name": "Japanese government", "role": null}
+{"crisis_id": 344, "id": 1174, "name": "Tokyo Electric Power Company", "role": null}
+{"crisis_id": 344, "id": 1175, "name": "IAEA", "role": null}
+{"crisis_id": 344, "id": 1176, "name": "International Atomic Energy Agency", "role": null}
+{"crisis_id": 344, "id": 1177, "name": "international technical teams", "role": null}
+{"crisis_id": 345, "id": 1178, "name": "Bangladesh government", "role": null}
+{"crisis_id": 345, "id": 1179, "name": "ILO", "role": null}
+{"crisis_id": 345, "id": 1180, "name": "international labor organizations", "role": null}
+{"crisis_id": 345, "id": 1181, "name": "NGOs", "role": null}
+{"crisis_id": 345, "id": 1182, "name": "clothing brands", "role": null}
+{"crisis_id": 346, "id": 1183, "name": "Bangladesh government", "role": null}
+{"crisis_id": 346, "id": 1184, "name": "ILO", "role": null}
+{"crisis_id": 346, "id": 1185, "name": "factory workers unions", "role": null}
+{"crisis_id": 346, "id": 1186, "name": "NGOs", "role": null}
+{"crisis_id": 347, "id": 1187, "name": "Transportation Safety Board Canada", "role": null}
+{"crisis_id": 347, "id": 1188, "name": "Royal Canadian Mounted Police", "role": null}
+{"crisis_id": 347, "id": 1189, "name": "provincial emergency services", "role": null}
+{"crisis_id": 348, "id": 1190, "name": "Chinese government", "role": null}
+{"crisis_id": 348, "id": 1191, "name": "military", "role": null}
+{"crisis_id": 348, "id": 1192, "name": "emergency services", "role": null}
+{"crisis_id": 349, "id": 1193, "name": "Local authorities", "role": null}
+{"crisis_id": 349, "id": 1194, "name": "National government", "role": null}
+{"crisis_id": 349, "id": 1195, "name": "International humanitarian organizations", "role": null}
+{"crisis_id": 350, "id": 1196, "name": "Indonesian Red Cross", "role": null}
+{"crisis_id": 350, "id": 1197, "name": "UN OCHA", "role": null}
+{"crisis_id": 350, "id": 1198, "name": "ASEAN Coordination Centre", "role": null}
+{"crisis_id": 350, "id": 1199, "name": "Local authorities", "role": null}
+{"crisis_id": 351, "id": 1200, "name": "China government", "role": null}
+{"crisis_id": 351, "id": 1201, "name": "military", "role": null}
+{"crisis_id": 351, "id": 1202, "name": "healthcare authorities", "role": null}
+{"crisis_id": 352, "id": 1203, "name": "China CDC", "role": null}
+{"crisis_id": 352, "id": 1204, "name": "WHO", "role": null}
+{"crisis_id": 352, "id": 1205, "name": "Wuhan authorities", "role": null}
+{"crisis_id": 353, "id": 1206, "name": "Japan health ministry", "role": null}
+{"crisis_id": 353, "id": 1207, "name": "local authorities", "role": null}
+{"crisis_id": 354, "id": 1208, "name": "WHO", "role": null}
+{"crisis_id": 354, "id": 1209, "name": "CDC", "role": null}
+{"crisis_id": 354, "id": 1210, "name": "national health ministries", "role": null}
+{"crisis_id": 354, "id": 1211, "name": "vaccine manufacturers", "role": null}
+{"crisis_id": 354, "id": 1212, "name": "UN", "role": null}
+{"crisis_id": 355, "id": 1213, "name": "South Korea KCDC", "role": null}
+{"crisis_id": 355, "id": 1214, "name": "local authorities", "role": null}
+{"crisis_id": 356, "id": 1215, "name": "WHO", "role": null}
+{"crisis_id": 356, "id": 1216, "name": "CDC", "role": null}
+{"crisis_id": 356, "id": 1217, "name": "NIH", "role": null}
+{"crisis_id": 356, "id": 1218, "name": "national governments", "role": null}
+{"crisis_id": 356, "id": 1219, "name": "GAVI", "role": null}
+{"crisis_id": 356, "id": 1220, "name": "CEPI", "role": null}
+{"crisis_id": 357, "id": 1221, "name": "CDC", "role": null}
+{"crisis_id": 357, "id": 1222, "name": "FEMA", "role": null}
+{"crisis_id": 357, "id": 1223, "name": "HHS", "role": null}
+{"crisis_id": 357, "id": 1224, "name": "state governments", "role": null}
+{"crisis_id": 358, "id": 1225, "name": "Singapore health ministry", "role": null}
+{"crisis_id": 358, "id": 1226, "name": "border authorities", "role": null}
+{"crisis_id": 359, "id": 1227, "name": "France health authorities", "role": null}
+{"crisis_id": 359, "id": 1228, "name": "regional governments", "role": null}
+{"crisis_id": 360, "id": 1229, "name": "Australian Department of Health", "role": null}
+{"crisis_id": 360, "id": 1230, "name": "state health departments", "role": null}
+{"crisis_id": 360, "id": 1231, "name": "ADF", "role": null}
+{"crisis_id": 360, "id": 1232, "name": "Red Cross", "role": null}
+{"crisis_id": 361, "id": 1233, "name": "India health ministry", "role": null}
+{"crisis_id": 361, "id": 1234, "name": "state authorities", "role": null}
+{"crisis_id": 362, "id": 1235, "name": "UK health service", "role": null}
+{"crisis_id": 362, "id": 1236, "name": "local authorities", "role": null}
+{"crisis_id": 363, "id": 1237, "name": "Russia health ministry", "role": null}
+{"crisis_id": 363, "id": 1238, "name": "regional authorities", "role": null}
+{"crisis_id": 364, "id": 1239, "name": "Spain health ministry", "role": null}
+{"crisis_id": 364, "id": 1240, "name": "regional governments", "role": null}
+{"crisis_id": 365, "id": 1241, "name": "Iran health ministry", "role": null}
+{"crisis_id": 365, "id": 1242, "name": "UN agencies", "role": null}
+{"crisis_id": 366, "id": 1243, "name": "Italy government", "role": null}
+{"crisis_id": 366, "id": 1244, "name": "EU", "role": null}
+{"crisis_id": 366, "id": 1245, "name": "WHO", "role": null}
+{"crisis_id": 367, "id": 1246, "name": "Brazil health ministry", "role": null}
+{"crisis_id": 367, "id": 1247, "name": "state governments", "role": null}
+{"crisis_id": 368, "id": 1248, "name": "Mexico health ministry", "role": null}
+{"crisis_id": 368, "id": 1249, "name": "state authorities", "role": null}
+{"crisis_id": 369, "id": 1250, "name": "New Zealand health ministry", "role": null}
+{"crisis_id": 369, "id": 1251, "name": "border authorities", "role": null}
+{"crisis_id": 370, "id": 1252, "name": "South Africa health ministry", "role": null}
+{"crisis_id": 370, "id": 1253, "name": "provincial governments", "role": null}
+{"crisis_id": 371, "id": 1254, "name": "India health ministry", "role": null}
+{"crisis_id": 371, "id": 1255, "name": "international donors", "role": null}
+{"crisis_id": 372, "id": 1256, "name": "India Ministry of Health", "role": null}
+{"crisis_id": 372, "id": 1257, "name": "WHO", "role": null}
+{"crisis_id": 372, "id": 1258, "name": "international partners", "role": null}
+{"crisis_id": 373, "id": 1259, "name": "WHO", "role": null}
+{"crisis_id": 373, "id": 1260, "name": "CDC", "role": null}
+{"crisis_id": 373, "id": 1261, "name": "national health ministries", "role": null}
+{"crisis_id": 373, "id": 1262, "name": "vaccine manufacturers", "role": null}
+{"crisis_id": 374, "id": 1263, "name": "Thailand Ministry of Public Health", "role": null}
+{"crisis_id": 374, "id": 1264, "name": "WHO", "role": null}
+{"crisis_id": 374, "id": 1265, "name": "ADB", "role": null}
+{"crisis_id": 374, "id": 1266, "name": "ASEAN", "role": null}
+{"crisis_id": 375, "id": 1267, "name": "WHO", "role": null}
+{"crisis_id": 375, "id": 1268, "name": "national governments", "role": null}
+{"crisis_id": 375, "id": 1269, "name": "GAVI", "role": null}
+{"crisis_id": 375, "id": 1270, "name": "CEPI", "role": null}
+{"crisis_id": 376, "id": 1271, "name": "Vietnam Ministry of Health", "role": null}
+{"crisis_id": 376, "id": 1272, "name": "WHO", "role": null}
+{"crisis_id": 376, "id": 1273, "name": "UNICEF", "role": null}
+{"crisis_id": 376, "id": 1274, "name": "ADB", "role": null}
+{"crisis_id": 377, "id": 1275, "name": "Myanmar Ministry of Health", "role": null}
+{"crisis_id": 377, "id": 1276, "name": "WHO", "role": null}
+{"crisis_id": 377, "id": 1277, "name": "ICRC", "role": null}
+{"crisis_id": 377, "id": 1278, "name": "international NGOs", "role": null}
+{"crisis_id": 378, "id": 1279, "name": "WHO", "role": null}
+{"crisis_id": 378, "id": 1280, "name": "CDC", "role": null}
+{"crisis_id": 378, "id": 1281, "name": "national health ministries", "role": null}
+{"crisis_id": 379, "id": 1282, "name": "WHO", "role": null}
+{"crisis_id": 379, "id": 1283, "name": "national governments", "role": null}
+{"crisis_id": 379, "id": 1284, "name": "health agencies", "role": null}
+{"crisis_id": 380, "id": 1285, "name": "Hong Kong Department of Health", "role": null}
+{"crisis_id": 380, "id": 1286, "name": "Hospital Authority", "role": null}
+{"crisis_id": 380, "id": 1287, "name": "WHO", "role": null}
+{"crisis_id": 381, "id": 1288, "name": "China government", "role": null}
+{"crisis_id": 381, "id": 1289, "name": "health authorities", "role": null}
+{"crisis_id": 382, "id": 1290, "name": "Taiwan CECC", "role": null}
+{"crisis_id": 382, "id": 1291, "name": "Ministry of Health", "role": null}
+{"crisis_id": 382, "id": 1292, "name": "hospitals", "role": null}
+{"crisis_id": 382, "id": 1293, "name": "CDC Taiwan", "role": null}
+{"crisis_id": 383, "id": 1294, "name": "Medieval governments", "role": null}
+{"crisis_id": 383, "id": 1295, "name": "Church authorities", "role": null}
+{"crisis_id": 383, "id": 1296, "name": "local communities", "role": null}
+{"crisis_id": 384, "id": 1297, "name": "National health authorities", "role": null}
+{"crisis_id": 384, "id": 1298, "name": "WHO (for eradication)", "role": null}
+{"crisis_id": 384, "id": 1299, "name": "PAHO", "role": null}
+{"crisis_id": 385, "id": 1300, "name": "National governments", "role": null}
+{"crisis_id": 385, "id": 1301, "name": "International medical societies", "role": null}
+{"crisis_id": 386, "id": 1302, "name": "National health authorities", "role": null}
+{"crisis_id": 386, "id": 1303, "name": "International medical societies", "role": null}
+{"crisis_id": 386, "id": 1304, "name": "Red Cross", "role": null}
+{"crisis_id": 387, "id": 1305, "name": "WHO", "role": null}
+{"crisis_id": 387, "id": 1306, "name": "CDC", "role": null}
+{"crisis_id": 387, "id": 1307, "name": "National health authorities", "role": null}
+{"crisis_id": 387, "id": 1308, "name": "Red Cross", "role": null}
+{"crisis_id": 387, "id": 1309, "name": "UNICEF", "role": null}
+{"crisis_id": 388, "id": 1310, "name": "China CDC", "role": null}
+{"crisis_id": 388, "id": 1311, "name": "Wuhan government", "role": null}
+{"crisis_id": 388, "id": 1312, "name": "WHO", "role": null}
+{"crisis_id": 388, "id": 1313, "name": "international health organizations", "role": null}
+{"crisis_id": 389, "id": 1314, "name": "FEMA", "role": null}
+{"crisis_id": 389, "id": 1315, "name": "National Weather Service", "role": null}
+{"crisis_id": 389, "id": 1316, "name": "state emergency management agencies", "role": null}
+{"crisis_id": 390, "id": 1317, "name": "UN OCHA", "role": null}
+{"crisis_id": 390, "id": 1318, "name": "World Bank", "role": null}
+{"crisis_id": 390, "id": 1319, "name": "Red Cross/Red Crescent societies", "role": null}
+{"crisis_id": 390, "id": 1320, "name": "major donor nations", "role": null}
+{"crisis_id": 390, "id": 1321, "name": "international NGOs", "role": null}
+{"crisis_id": 391, "id": 1322, "name": "Indonesian National Disaster Management Authority", "role": null}
+{"crisis_id": 391, "id": 1323, "name": "UN OCHA", "role": null}
+{"crisis_id": 391, "id": 1324, "name": "International Red Cross", "role": null}
+{"crisis_id": 391, "id": 1325, "name": "bilateral aid providers", "role": null}
+{"crisis_id": 392, "id": 1326, "name": "Japanese government", "role": null}
+{"crisis_id": 392, "id": 1327, "name": "US occupation authorities", "role": null}
+{"crisis_id": 393, "id": 1328, "name": "Japanese government", "role": null}
+{"crisis_id": 393, "id": 1329, "name": "emergency services", "role": null}
+{"crisis_id": 394, "id": 1330, "name": "Chinese government", "role": null}
+{"crisis_id": 394, "id": 1331, "name": "regional authorities", "role": null}
+{"crisis_id": 395, "id": 1332, "name": "Philippine government", "role": null}
+{"crisis_id": 395, "id": 1333, "name": "Taiwan authorities", "role": null}
+{"crisis_id": 395, "id": 1334, "name": "regional organizations", "role": null}
+{"crisis_id": 396, "id": 1335, "name": "Myanmar government", "role": null}
+{"crisis_id": 396, "id": 1336, "name": "ASEAN", "role": null}
+{"crisis_id": 396, "id": 1337, "name": "limited international NGOs", "role": null}
+{"crisis_id": 397, "id": 1338, "name": "Philippines government", "role": null}
+{"crisis_id": 397, "id": 1339, "name": "national disaster agency", "role": null}
+{"crisis_id": 397, "id": 1340, "name": "Red Cross", "role": null}
+{"crisis_id": 398, "id": 1341, "name": "Regional governments", "role": null}
+{"crisis_id": 398, "id": 1342, "name": "UN OCHA", "role": null}
+{"crisis_id": 398, "id": 1343, "name": "WFP", "role": null}
+{"crisis_id": 398, "id": 1344, "name": "international NGOs", "role": null}
+{"crisis_id": 399, "id": 1345, "name": "China government", "role": null}
+{"crisis_id": 399, "id": 1346, "name": "regional authorities", "role": null}
+{"crisis_id": 400, "id": 1347, "name": "Regional governments", "role": null}
+{"crisis_id": 400, "id": 1348, "name": "international organizations", "role": null}
+{"crisis_id": 401, "id": 1349, "name": "Philippine government", "role": null}
+{"crisis_id": 401, "id": 1350, "name": "disaster management agencies", "role": null}
+{"crisis_id": 401, "id": 1351, "name": "international organizations", "role": null}
+{"crisis_id": 402, "id": 1352, "name": "Local governments", "role": null}
+{"crisis_id": 402, "id": 1353, "name": "Red Cross societies", "role": null}
+{"crisis_id": 403, "id": 1354, "name": "Philippines government", "role": null}
+{"crisis_id": 403, "id": 1355, "name": "US military", "role": null}
+{"crisis_id": 403, "id": 1356, "name": "UN OCHA", "role": null}
+{"crisis_id": 403, "id": 1357, "name": "Red Cross", "role": null}
+{"crisis_id": 404, "id": 1358, "name": "Philippines government", "role": null}
+{"crisis_id": 404, "id": 1359, "name": "UN OCHA", "role": null}
+{"crisis_id": 404, "id": 1360, "name": "international governments", "role": null}
+{"crisis_id": 404, "id": 1361, "name": "NGOs", "role": null}
+{"crisis_id": 405, "id": 1362, "name": "NDRRMC", "role": null}
+{"crisis_id": 405, "id": 1363, "name": "IFRC", "role": null}
+{"crisis_id": 405, "id": 1364, "name": "USAID", "role": null}
+{"crisis_id": 405, "id": 1365, "name": "Doctors Without Borders", "role": null}
+{"crisis_id": 405, "id": 1366, "name": "UN", "role": null}
+{"crisis_id": 406, "id": 1367, "name": "Chinese emergency management", "role": null}
+{"crisis_id": 406, "id": 1368, "name": "Red Cross", "role": null}
+{"crisis_id": 407, "id": 1369, "name": "Philippines", "role": null}
+{"crisis_id": 407, "id": 1370, "name": "China governments", "role": null}
+{"crisis_id": 407, "id": 1371, "name": "national disaster agencies", "role": null}
+{"crisis_id": 408, "id": 1372, "name": "Philippines", "role": null}
+{"crisis_id": 408, "id": 1373, "name": "China national disaster agencies", "role": null}
+{"crisis_id": 409, "id": 1374, "name": "NDRRMC", "role": null}
+{"crisis_id": 409, "id": 1375, "name": "IFRC", "role": null}
+{"crisis_id": 409, "id": 1376, "name": "international agencies", "role": null}
+{"crisis_id": 410, "id": 1377, "name": "Taiwan emergency management agencies", "role": null}
+{"crisis_id": 411, "id": 1378, "name": "Regional governments", "role": null}
+{"crisis_id": 411, "id": 1379, "name": "disaster agencies", "role": null}
+{"crisis_id": 411, "id": 1380, "name": "Red Cross", "role": null}
+{"crisis_id": 412, "id": 1381, "name": "NDRRMC", "role": null}
+{"crisis_id": 412, "id": 1382, "name": "IFRC", "role": null}
+{"crisis_id": 412, "id": 1383, "name": "government agencies", "role": null}
+{"crisis_id": 413, "id": 1384, "name": "Philippines", "role": null}
+{"crisis_id": 413, "id": 1385, "name": "China governments", "role": null}
+{"crisis_id": 413, "id": 1386, "name": "disaster agencies", "role": null}
+{"crisis_id": 414, "id": 1387, "name": "China government", "role": null}
+{"crisis_id": 414, "id": 1388, "name": "disaster management agencies", "role": null}
+{"crisis_id": 415, "id": 1389, "name": "South Korea authorities", "role": null}
+{"crisis_id": 415, "id": 1390, "name": "regional agencies", "role": null}
+{"crisis_id": 416, "id": 1391, "name": "Philippines government", "role": null}
+{"crisis_id": 416, "id": 1392, "name": "pandemic agencies", "role": null}
+{"crisis_id": 416, "id": 1393, "name": "humanitarian organizations", "role": null}
+{"crisis_id": 417, "id": 1394, "name": "Philippines", "role": null}
+{"crisis_id": 417, "id": 1395, "name": "Taiwan governments", "role": null}
+{"crisis_id": 418, "id": 1396, "name": "Philippines", "role": null}
+{"crisis_id": 418, "id": 1397, "name": "Vietnam governments", "role": null}
+{"crisis_id": 418, "id": 1398, "name": "regional agencies", "role": null}
+{"crisis_id": 419, "id": 1399, "name": "Philippines", "role": null}
+{"crisis_id": 419, "id": 1400, "name": "China governments", "role": null}
+{"crisis_id": 420, "id": 1401, "name": "Regional governments", "role": null}
+{"crisis_id": 420, "id": 1402, "name": "agencies", "role": null}
+{"crisis_id": 421, "id": 1403, "name": "Local authorities", "role": null}
+{"crisis_id": 421, "id": 1404, "name": "National government", "role": null}
+{"crisis_id": 421, "id": 1405, "name": "International humanitarian organizations", "role": null}
+{"crisis_id": 422, "id": 1406, "name": "Dutch colonial administration", "role": null}
+{"crisis_id": 422, "id": 1407, "name": "local authorities", "role": null}
+{"crisis_id": 422, "id": 1408, "name": "merchant ships", "role": null}
+{"crisis_id": 423, "id": 1409, "name": "Colombian Red Cross", "role": null}
+{"crisis_id": 423, "id": 1410, "name": "Civil Defense", "role": null}
+{"crisis_id": 423, "id": 1411, "name": "military", "role": null}
+{"crisis_id": 424, "id": 1412, "name": "PHIVOLCS", "role": null}
+{"crisis_id": 424, "id": 1413, "name": "Philippine Red Cross", "role": null}
+{"crisis_id": 424, "id": 1414, "name": "US Military", "role": null}
+{"crisis_id": 424, "id": 1415, "name": "UN OCHA", "role": null}
+{"crisis_id": 424, "id": 1416, "name": "USAID", "role": null}
+{"crisis_id": 425, "id": 1417, "name": "Philippine military", "role": null}
+{"crisis_id": 425, "id": 1418, "name": "USAID", "role": null}
+{"crisis_id": 425, "id": 1419, "name": "international agencies", "role": null}
+{"crisis_id": 425, "id": 1420, "name": "Red Cross", "role": null}
+{"crisis_id": 426, "id": 1421, "name": "Montserrat authorities", "role": null}
+{"crisis_id": 426, "id": 1422, "name": "UK assistance", "role": null}
+{"crisis_id": 426, "id": 1423, "name": "Caribbean partners", "role": null}
+{"crisis_id": 427, "id": 1424, "name": "Iceland Civil Protection", "role": null}
+{"crisis_id": 427, "id": 1425, "name": "Eurocontrol", "role": null}
+{"crisis_id": 427, "id": 1426, "name": "European aviation authorities", "role": null}
+{"crisis_id": 428, "id": 1427, "name": "Icelandic authorities", "role": null}
+{"crisis_id": 428, "id": 1428, "name": "European air traffic control", "role": null}
+{"crisis_id": 428, "id": 1429, "name": "IATA", "role": null}
+{"crisis_id": 429, "id": 1430, "name": "Indonesian Red Cross", "role": null}
+{"crisis_id": 429, "id": 1431, "name": "UN OCHA", "role": null}
+{"crisis_id": 429, "id": 1432, "name": "BNPB", "role": null}
+{"crisis_id": 429, "id": 1433, "name": "International NGOs", "role": null}
+{"crisis_id": 429, "id": 1434, "name": "ASEAN", "role": null}
+{"crisis_id": 430, "id": 1435, "name": "BNPB", "role": null}
+{"crisis_id": 430, "id": 1436, "name": "Indonesian military", "role": null}
+{"crisis_id": 430, "id": 1437, "name": "regional authorities", "role": null}
+{"crisis_id": 431, "id": 1438, "name": "BNPB", "role": null}
+{"crisis_id": 431, "id": 1439, "name": "tourism authority", "role": null}
+{"crisis_id": 431, "id": 1440, "name": "Indonesian military", "role": null}
+{"crisis_id": 432, "id": 1441, "name": "USGS Hawaiian Volcano Observatory", "role": null}
+{"crisis_id": 432, "id": 1442, "name": "US Federal government", "role": null}
+{"crisis_id": 432, "id": 1443, "name": "State of Hawaii", "role": null}
+{"crisis_id": 433, "id": 1444, "name": "New Zealand authorities", "role": null}
+{"crisis_id": 433, "id": 1445, "name": "GeoNet", "role": null}
+{"crisis_id": 433, "id": 1446, "name": "Civil Defence", "role": null}
+{"crisis_id": 433, "id": 1447, "name": "International agencies", "role": null}
+{"crisis_id": 434, "id": 1448, "name": "New Zealand Emergency Management", "role": null}
+{"crisis_id": 434, "id": 1449, "name": "Police", "role": null}
+{"crisis_id": 434, "id": 1450, "name": "search", "role": null}
+{"crisis_id": 434, "id": 1451, "name": "rescue", "role": null}
+{"crisis_id": 435, "id": 1452, "name": "Spanish civil protection", "role": null}
+{"crisis_id": 435, "id": 1453, "name": "Canary Islands government", "role": null}
+{"crisis_id": 435, "id": 1454, "name": "International support", "role": null}
+{"crisis_id": 436, "id": 1455, "name": "Tonga government", "role": null}
+{"crisis_id": 436, "id": 1456, "name": "Pacific Island emergency agencies", "role": null}
+{"crisis_id": 436, "id": 1457, "name": "Australia", "role": null}
+{"crisis_id": 436, "id": 1458, "name": "New Zealand", "role": null}
+{"crisis_id": 437, "id": 1459, "name": "Local authorities", "role": null}
+{"crisis_id": 437, "id": 1460, "name": "National government", "role": null}
+{"crisis_id": 437, "id": 1461, "name": "International humanitarian organizations", "role": null}
+{"crisis_id": 438, "id": 1462, "name": "National governments", "role": null}
+{"crisis_id": 438, "id": 1463, "name": "European emergency services", "role": null}
+{"crisis_id": 439, "id": 1464, "name": "Local authorities", "role": null}
+{"crisis_id": 439, "id": 1465, "name": "National government", "role": null}
+{"crisis_id": 439, "id": 1466, "name": "International humanitarian organizations", "role": null}
+{"crisis_id": 440, "id": 1467, "name": "Portuguese Civil Protection", "role": null}
+{"crisis_id": 440, "id": 1468, "name": "EU firefighting assistance", "role": null}
+{"crisis_id": 441, "id": 1469, "name": "Russian Emergency Ministry", "role": null}
+{"crisis_id": 441, "id": 1470, "name": "regional authorities", "role": null}
+{"crisis_id": 442, "id": 1471, "name": "Local authorities", "role": null}
+{"crisis_id": 442, "id": 1472, "name": "National government", "role": null}
+{"crisis_id": 442, "id": 1473, "name": "International humanitarian organizations", "role": null}
+{"crisis_id": 443, "id": 1474, "name": "Greek Fire Service", "role": null}
+{"crisis_id": 443, "id": 1475, "name": "EU emergency response", "role": null}
+{"crisis_id": 443, "id": 1476, "name": "NATO", "role": null}
+{"crisis_id": 444, "id": 1477, "name": "Cal Fire", "role": null}
+{"crisis_id": 444, "id": 1478, "name": "FEMA", "role": null}
+{"crisis_id": 444, "id": 1479, "name": "Red Cross", "role": null}
+{"crisis_id": 444, "id": 1480, "name": "National Guard", "role": null}
+{"crisis_id": 444, "id": 1481, "name": "CAL EMA", "role": null}
+{"crisis_id": 445, "id": 1482, "name": "Local authorities", "role": null}
+{"crisis_id": 445, "id": 1483, "name": "National government", "role": null}
+{"crisis_id": 445, "id": 1484, "name": "International humanitarian organizations", "role": null}
+{"crisis_id": 446, "id": 1485, "name": "Algerian civil protection", "role": null}
+{"crisis_id": 446, "id": 1486, "name": "Military", "role": null}
+{"crisis_id": 446, "id": 1487, "name": "Regional authorities", "role": null}
+{"crisis_id": 447, "id": 1488, "name": "Local authorities", "role": null}
+{"crisis_id": 447, "id": 1489, "name": "National government", "role": null}
+{"crisis_id": 447, "id": 1490, "name": "International humanitarian organizations", "role": null}
+{"crisis_id": 448, "id": 1491, "name": "Local authorities", "role": null}
+{"crisis_id": 448, "id": 1492, "name": "National government", "role": null}
+{"crisis_id": 448, "id": 1493, "name": "International humanitarian organizations", "role": null}
+{"crisis_id": 449, "id": 1494, "name": "Australian Defence Force", "role": null}
+{"crisis_id": 449, "id": 1495, "name": "RFS", "role": null}
+{"crisis_id": 449, "id": 1496, "name": "CFA", "role": null}
+{"crisis_id": 449, "id": 1497, "name": "emergency services", "role": null}
+{"crisis_id": 449, "id": 1498, "name": "intl firefighters", "role": null}
+{"crisis_id": 450, "id": 1499, "name": "Local authorities", "role": null}
+{"crisis_id": 450, "id": 1500, "name": "National government", "role": null}
+{"crisis_id": 450, "id": 1501, "name": "International humanitarian organizations", "role": null}
+{"crisis_id": 451, "id": 1502, "name": "CalFire", "role": null}
+{"crisis_id": 451, "id": 1503, "name": "CAL GUARD", "role": null}
+{"crisis_id": 451, "id": 1504, "name": "federal agencies", "role": null}
+{"crisis_id": 451, "id": 1505, "name": "interstate firefighters", "role": null}
+{"crisis_id": 452, "id": 1506, "name": "Local authorities", "role": null}
+{"crisis_id": 452, "id": 1507, "name": "National government", "role": null}
+{"crisis_id": 452, "id": 1508, "name": "International humanitarian organizations", "role": null}
+{"crisis_id": 453, "id": 1509, "name": "Turkish Forestry Service", "role": null}
+{"crisis_id": 453, "id": 1510, "name": "Civil protection", "role": null}
+{"crisis_id": 453, "id": 1511, "name": "Regional governments", "role": null}
+{"crisis_id": 453, "id": 1512, "name": "International support", "role": null}
+{"crisis_id": 454, "id": 1513, "name": "BNPB", "role": null}
+{"crisis_id": 454, "id": 1514, "name": "local fire services", "role": null}
+{"crisis_id": 454, "id": 1515, "name": "military", "role": null}
+{"crisis_id": 455, "id": 1516, "name": "Canadian Armed Forces", "role": null}
+{"crisis_id": 455, "id": 1517, "name": "provincial fire services", "role": null}
+{"crisis_id": 455, "id": 1518, "name": "intl firefighters", "role": null}
+{"crisis_id": 456, "id": 1519, "name": "Moroccan civil protection", "role": null}
+{"crisis_id": 456, "id": 1520, "name": "Regional authorities", "role": null}
+{"crisis_id": 456, "id": 1521, "name": "International support", "role": null}
+{"crisis_id": 457, "id": 1522, "name": "Indonesia BNPB / Smithsonian GVP", "role": null}
+{"crisis_id": 458, "id": 1523, "name": "Indonesia BNPB / USGS", "role": null}
+{"crisis_id": 459, "id": 1524, "name": "NCEI NOAA / Smithsonian", "role": null}
+{"crisis_id": 460, "id": 1525, "name": "EU Health Report", "role": null}
+{"crisis_id": 461, "id": 1526, "name": "CRED EM-DAT / WHO", "role": null}
+{"crisis_id": 462, "id": 1527, "name": "JMA / Korea KDCA", "role": null}
+{"crisis_id": 463, "id": 1528, "name": "EuroMOMO", "role": null}
+{"crisis_id": 464, "id": 1529, "name": "Nature Medicine 2023 / EuroMOMO", "role": null}
+{"crisis_id": 465, "id": 1530, "name": "WWA / IMD", "role": null}
+{"crisis_id": 466, "id": 1531, "name": "Mexico SSA", "role": null}
+{"crisis_id": 467, "id": 1532, "name": "ISS / EuroMOMO", "role": null}
+{"crisis_id": 468, "id": 1533, "name": "Maricopa County PH", "role": null}
+{"crisis_id": 469, "id": 1534, "name": "Mexico SSA / CONAGUA", "role": null}
+{"crisis_id": 470, "id": 1535, "name": "WWA", "role": null}
+{"crisis_id": 471, "id": 1536, "name": "Wikipedia / Euromomo", "role": null}
+{"crisis_id": 472, "id": 1537, "name": "IMD / PMD", "role": null}
+{"crisis_id": 473, "id": 1538, "name": "Australian Royal Commission", "role": null}
+{"crisis_id": 474, "id": 1539, "name": "Greek Govt / EU", "role": null}
+{"crisis_id": 475, "id": 1540, "name": "CAL FIRE", "role": null}
+{"crisis_id": 476, "id": 1541, "name": "CAL FIRE", "role": null}
+{"crisis_id": 477, "id": 1542, "name": "CAL FIRE", "role": null}
+{"crisis_id": 478, "id": 1543, "name": "CAL FIRE", "role": null}
+{"crisis_id": 479, "id": 1544, "name": "Oregon Dept Forestry", "role": null}
+{"crisis_id": 480, "id": 1545, "name": "CAL FIRE", "role": null}
+{"crisis_id": 481, "id": 1546, "name": "CIFFC", "role": null}
+{"crisis_id": 482, "id": 1547, "name": "Chile CONAF", "role": null}
+{"crisis_id": 483, "id": 1548, "name": "Portuguese Govt", "role": null}
+{"crisis_id": 484, "id": 1549, "name": "CAL FIRE", "role": null}
+{"crisis_id": 485, "id": 1550, "name": "EFFIS", "role": null}
+{"crisis_id": 486, "id": 1551, "name": "Texas A&M Forest Service", "role": null}
+{"crisis_id": 487, "id": 1552, "name": "BC Wildfire Service", "role": null}
+{"crisis_id": 488, "id": 1553, "name": "INSIVUMEH / Smithsonian GVP", "role": null}
+{"crisis_id": 489, "id": 1554, "name": "UN OCHA / Smithsonian", "role": null}
+{"crisis_id": 490, "id": 1555, "name": "IGN Spain / Smithsonian GVP", "role": null}
+{"crisis_id": 491, "id": 1556, "name": "Indonesia BNPB", "role": null}
+{"crisis_id": 492, "id": 1557, "name": "JMA / Smithsonian", "role": null}
+{"crisis_id": 493, "id": 1558, "name": "SERNAGEOMIN", "role": null}
+{"crisis_id": 494, "id": 1559, "name": "USGS HVO", "role": null}
+{"crisis_id": 495, "id": 1560, "name": "ANA Brazil", "role": null}
+{"crisis_id": 496, "id": 1561, "name": "Brazil Federal Prosecutors", "role": null}
+{"crisis_id": 497, "id": 1562, "name": "Wikipedia / BNPB", "role": null}
+{"crisis_id": 498, "id": 1563, "name": "FERC / Michigan EGLE", "role": null}
+{"crisis_id": 499, "id": 1564, "name": "EPA / TVA", "role": null}
+{"crisis_id": 500, "id": 1565, "name": "UN OCHA / IOM", "role": null}
+{"crisis_id": 501, "id": 1566, "name": "USGS", "role": null}
+{"crisis_id": 502, "id": 1567, "name": "UN OCHA", "role": null}
+{"crisis_id": 503, "id": 1568, "name": "Kerala Govt", "role": null}
+{"crisis_id": 504, "id": 1569, "name": "Kerala SDRF / NDRF", "role": null}
+{"crisis_id": 505, "id": 1570, "name": "UN OCHA / PNG Govt", "role": null}
+{"crisis_id": 506, "id": 1571, "name": "Japan MLIT", "role": null}
+{"crisis_id": 507, "id": 1572, "name": "Brazil Prosecutors", "role": null}
+{"crisis_id": 508, "id": 1573, "name": "UN FAO ex-post 2013", "role": null}
+{"crisis_id": 509, "id": 1574, "name": "Save the Children / UN OCHA", "role": null}
+{"crisis_id": 510, "id": 1575, "name": "Ghent University / WFP", "role": null}
+{"crisis_id": 511, "id": 1576, "name": "USGS / NIDIS", "role": null}
+{"crisis_id": 512, "id": 1577, "name": "UN OCHA / Lancet 2023", "role": null}
+{"crisis_id": 513, "id": 1578, "name": "UN OCHA / WFP", "role": null}
+{"crisis_id": 514, "id": 1579, "name": "NWS / NOAA", "role": null}
+{"crisis_id": 515, "id": 1580, "name": "NOAA SPC", "role": null}
+{"crisis_id": 516, "id": 1581, "name": "NWS", "role": null}
+{"crisis_id": 517, "id": 1582, "name": "NWS / NOAA", "role": null}
+{"crisis_id": 518, "id": 1583, "name": "NWS", "role": null}
+{"crisis_id": 519, "id": 1584, "name": "UK Met Office", "role": null}
+{"crisis_id": 520, "id": 1585, "name": "NWS / NOAA", "role": null}
+{"crisis_id": 521, "id": 1586, "name": "NWS", "role": null}
+{"crisis_id": 522, "id": 1587, "name": "NOAA NHC", "role": null}
+{"crisis_id": 523, "id": 1588, "name": "NOAA NHC", "role": null}
+{"crisis_id": 524, "id": 1589, "name": "NOAA NHC", "role": null}
+{"crisis_id": 525, "id": 1590, "name": "NOAA NHC", "role": null}
+{"crisis_id": 526, "id": 1591, "name": "NOAA NHC", "role": null}
+{"crisis_id": 527, "id": 1592, "name": "NOAA NHC", "role": null}
+{"crisis_id": 528, "id": 1593, "name": "NDRRMC / PAGASA", "role": null}
+{"crisis_id": 529, "id": 1594, "name": "NDRRMC", "role": null}
+{"crisis_id": 530, "id": 1595, "name": "JMA / NOAA", "role": null}
+{"crisis_id": 531, "id": 1596, "name": "UN OCHA", "role": null}
+{"crisis_id": 532, "id": 1597, "name": "CWB Taiwan", "role": null}
+{"crisis_id": 533, "id": 1598, "name": "JMA", "role": null}
+{"crisis_id": 534, "id": 1599, "name": "UN OCHA / WMO", "role": null}
+{"crisis_id": 535, "id": 1600, "name": "IMD", "role": null}
+{"crisis_id": 536, "id": 1601, "name": "IMD / NDRF", "role": null}
+{"crisis_id": 537, "id": 1602, "name": "IMD / NDRF", "role": null}
+{"crisis_id": 538, "id": 1603, "name": "French Govt / UN OCHA", "role": null}
+{"crisis_id": 539, "id": 1604, "name": "IMD / BMD", "role": null}
+{"crisis_id": 540, "id": 1605, "name": "Nigeria NEMA", "role": null}
+{"crisis_id": 541, "id": 1606, "name": "SA COGTA", "role": null}
+{"crisis_id": 542, "id": 1607, "name": "AEMET / Govt Spain", "role": null}
+{"crisis_id": 543, "id": 1608, "name": "UN OCHA / KRCS", "role": null}
+{"crisis_id": 544, "id": 1609, "name": "NCM UAE", "role": null}
+{"crisis_id": 545, "id": 1610, "name": "UN OCHA", "role": null}
+{"crisis_id": 546, "id": 1611, "name": "China MEMO", "role": null}
+{"crisis_id": 547, "id": 1612, "name": "NWS", "role": null}
+{"crisis_id": 548, "id": 1613, "name": "Sixth Tone / Wikipedia", "role": null}
+{"crisis_id": 549, "id": 1614, "name": "JMA / USGS", "role": null}
+{"crisis_id": 550, "id": 1615, "name": "Taiwan CWB / USGS", "role": null}
+{"crisis_id": 551, "id": 1616, "name": "USGS / China Earthquake Admin", "role": null}
+{"crisis_id": 552, "id": 1617, "name": "USGS", "role": null}
+{"crisis_id": 553, "id": 1618, "name": "WHO / Uganda MoH", "role": null}
+{"crisis_id": 554, "id": 1619, "name": "WHO", "role": null}
+{"crisis_id": 555, "id": 1620, "name": "WHO", "role": null}
+{"crisis_id": 556, "id": 1621, "name": "WHO / Rwanda MoH", "role": null}
+{"crisis_id": 557, "id": 1622, "name": "CDC / USDA", "role": null}
+{"crisis_id": 558, "id": 1623, "name": "PAHO", "role": null}
+{"crisis_id": 559, "id": 1624, "name": "Turkish Govt", "role": null}
+{"crisis_id": 560, "id": 1625, "name": "Italian Civil Protection", "role": null}
+{"crisis_id": 561, "id": 1626, "name": "Human Rights Watch / UN", "role": null}
+{"crisis_id": 562, "id": 1627, "name": "Indian Govt", "role": null}
+{"crisis_id": 563, "id": 1628, "name": "CSB", "role": null}
+{"crisis_id": 564, "id": 1629, "name": "MSHA", "role": null}
+{"crisis_id": 565, "id": 1630, "name": "NTSB / EPA", "role": null}
+{"crisis_id": 566, "id": 1631, "name": "NTSB", "role": null}
+{"crisis_id": 567, "id": 1632, "name": "Wikipedia / ILO", "role": null}
+{"crisis_id": 568, "id": 1633, "name": "CAL FIRE / LA County", "role": null}
+{"crisis_id": 569, "id": 1634, "name": "USGS / UN OCHA", "role": null}
+{"crisis_id": 570, "id": 1635, "name": "USGS / China Earthquake Admin", "role": null}
+{"crisis_id": 571, "id": 1636, "name": "National Observatory of Athens", "role": null}
+{"crisis_id": 572, "id": 1637, "name": "USGS / BNPB", "role": null}
+{"crisis_id": 573, "id": 1638, "name": "AFAD / USGS", "role": null}
+{"crisis_id": 574, "id": 1639, "name": "USGS", "role": null}
+{"crisis_id": 575, "id": 1640, "name": "USGS / CEA", "role": null}
+{"crisis_id": 576, "id": 1641, "name": "USGS / Taiwan CWB", "role": null}
+{"crisis_id": 577, "id": 1642, "name": "USGS", "role": null}
+{"crisis_id": 578, "id": 1643, "name": "NDRRMC / JMA", "role": null}
+{"crisis_id": 579, "id": 1644, "name": "Taiwan CWB", "role": null}
+{"crisis_id": 580, "id": 1645, "name": "JMA", "role": null}
+{"crisis_id": 581, "id": 1646, "name": "JMA", "role": null}
+{"crisis_id": 582, "id": 1647, "name": "NOAA NHC", "role": null}
+{"crisis_id": 583, "id": 1648, "name": "NOAA NHC", "role": null}
+{"crisis_id": 584, "id": 1649, "name": "NOAA NHC", "role": null}
+{"crisis_id": 585, "id": 1650, "name": "NOAA NHC", "role": null}
+{"crisis_id": 586, "id": 1651, "name": "Queensland Govt", "role": null}
+{"crisis_id": 587, "id": 1652, "name": "TN Govt", "role": null}
+{"crisis_id": 588, "id": 1653, "name": "UN OCHA", "role": null}
+{"crisis_id": 589, "id": 1654, "name": "UN OCHA", "role": null}
+{"crisis_id": 590, "id": 1655, "name": "NOAA", "role": null}
+{"crisis_id": 591, "id": 1656, "name": "INPE Brazil", "role": null}
+{"crisis_id": 592, "id": 1657, "name": "Greek Civil Protection", "role": null}
+{"crisis_id": 593, "id": 1658, "name": "USFS", "role": null}
+{"crisis_id": 594, "id": 1659, "name": "WHO WPRO", "role": null}
+{"crisis_id": 595, "id": 1660, "name": "PAHO", "role": null}
+{"crisis_id": 596, "id": 1661, "name": "WHO AFRO", "role": null}
+{"crisis_id": 597, "id": 1662, "name": "WHO", "role": null}
+{"crisis_id": 598, "id": 1663, "name": "NTSB", "role": null}
+{"crisis_id": 599, "id": 1664, "name": "NTSB / PHMSA", "role": null}
+{"crisis_id": 600, "id": 1665, "name": "Chinese State Council", "role": null}
+{"crisis_id": 601, "id": 1666, "name": "Indonesia BNPB", "role": null}
+{"crisis_id": 602, "id": 1667, "name": "Indonesian Govt", "role": null}
+{"crisis_id": 603, "id": 1668, "name": "EuroMOMO", "role": null}
+{"crisis_id": 604, "id": 1669, "name": "Saudi MoH / AFP", "role": null}
+{"crisis_id": 605, "id": 1670, "name": "PHIVOLCS", "role": null}
+{"crisis_id": 606, "id": 1671, "name": "IMD / UN", "role": null}
+{"crisis_id": 607, "id": 1672, "name": "NWS", "role": null}
+{"crisis_id": 608, "id": 1673, "name": "JMA", "role": null}
+{"crisis_id": 609, "id": 1674, "name": "USGS / CEA", "role": null}
+{"crisis_id": 610, "id": 1675, "name": "Brazil Govt / UN OCHA", "role": null}
+{"crisis_id": 611, "id": 1676, "name": "Korea KMA", "role": null}
+{"crisis_id": 612, "id": 1677, "name": "CAL FIRE", "role": null}
+{"crisis_id": 613, "id": 1678, "name": "Athens Geodynamic Institute", "role": null}
+{"crisis_id": 614, "id": 1679, "name": "USGS / UN OCHA", "role": null}
+{"crisis_id": 615, "id": 1680, "name": "Italy Civil Protection", "role": null}
+{"crisis_id": 616, "id": 1681, "name": "UN OCHA", "role": null}
+{"crisis_id": 617, "id": 1682, "name": "Vietnam NDRC", "role": null}
+{"crisis_id": 618, "id": 1683, "name": "Météo France", "role": null}
+{"crisis_id": 619, "id": 1684, "name": "NWS", "role": null}

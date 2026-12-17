@@ -1,0 +1,961 @@
+{
+ "49": {
+  "confidence": "medium",
+  "ifrc": null,
+  "ifrc_sources": {
+   "M23EA002": "no planning document"
+  },
+  "fts_plan": null,
+  "fts_fund": null
+ },
+ "57": {
+  "confidence": "high",
+  "ifrc": null,
+  "ifrc_sources": {
+   "M78EA016": "no planning document"
+  },
+  "fts_plan": null,
+  "fts_fund": null
+ },
+ "69": {
+  "confidence": "high",
+  "ifrc": null,
+  "ifrc_sources": {
+   "M99EA019": "no planning document"
+  },
+  "fts_plan": null,
+  "fts_fund": null
+ },
+ "75": {
+  "confidence": "high",
+  "ifrc": null,
+  "ifrc_sources": {
+   "M03EA025": "no planning document"
+  },
+  "fts_plan": {
+   "SUPPORT": 913580.0,
+   "EARLY_RECOVERY": 5882500.0,
+   "EDUCATION": 3950000.0,
+   "SHELTER": 3280000.0,
+   "FOOD_LIVELIHOODS": 2587237.0,
+   "HEALTH": 6395000.0,
+   "PROTECTION": 3900560.0,
+   "WASH": 5760000.0
+  },
+  "fts_fund": {
+   "SHELTER": 31192164.0,
+   "HEALTH": 16223548.0,
+   "EXCLUDED": 69659791.0,
+   "SUPPORT": 5059902.0,
+   "PROTECTION": 2478552.0,
+   "WASH": 2177152.0,
+   "EARLY_RECOVERY": 1046366.0,
+   "FOOD_LIVELIHOODS": 2003362.0,
+   "LOGISTICS": 64342.0,
+   "NUTRITION": 527801.0,
+   "TELECOM": 59382.0
+  }
+ },
+ "390": {
+  "confidence": "high",
+  "ifrc": null,
+  "ifrc_sources": {
+   "M04EA028": "no planning document"
+  },
+  "fts_plan": {
+   "FOOD_LIVELIHOODS": 287335636.0,
+   "SUPPORT": 234000023.0,
+   "EARLY_RECOVERY": 174707724.0,
+   "EDUCATION": 115519500.0,
+   "SHELTER": 205905879.0,
+   "HEALTH": 183066681.0,
+   "EXCLUDED": 56660212.0,
+   "PROTECTION": 46917500.0,
+   "WASH": 104982331.0
+  },
+  "fts_fund": null
+ },
+ "248": {
+  "confidence": "medium",
+  "ifrc": {
+   "SHELTER": 10455000.0,
+   "FOOD_LIVELIHOODS": 5000000.0,
+   "WASH": 285000.0,
+   "HEALTH": 740000.0
+  },
+  "ifrc_sources": {
+   "MDRCN003": "pdf-P6"
+  },
+  "fts_plan": null,
+  "fts_fund": {
+   "EXCLUDED": 267204331.0,
+   "SUPPORT": 1108783.0,
+   "SHELTER": 22325676.0,
+   "FOOD_LIVELIHOODS": 2742932.0,
+   "HEALTH": 5092139.0,
+   "EARLY_RECOVERY": 1996844.0,
+   "WASH": 3192433.0
+  },
+  "ifrc_budget_complete": true,
+  "ifrc_quality": "item_category_budget",
+  "flag": "test record is a Flood-category record of the Sichuan earthquake; matched appeal is the earthquake appeal"
+ },
+ "253": {
+  "confidence": "medium",
+  "ifrc": {
+   "SHELTER": null,
+   "FOOD_LIVELIHOODS": null,
+   "WASH": null
+  },
+  "ifrc_sources": {
+   "MDRRU008": "manual: narrative: NFIs, food parcels, drinking water, hygiene kits; budget table garbled"
+  },
+  "fts_plan": null,
+  "fts_fund": null,
+  "ifrc_budget_complete": false,
+  "ifrc_quality": "presence_only",
+  "flag": "category mismatch between test record (Flood) and matched operation; DB row flagged in round-1 D2"
+ },
+ "254": {
+  "confidence": "medium",
+  "ifrc": null,
+  "ifrc_sources": {
+   "MDRCN004": "no planning document"
+  },
+  "fts_plan": null,
+  "fts_fund": null
+ },
+ "508": {
+  "confidence": "high",
+  "ifrc": {
+   "SHELTER": 470250.0,
+   "FOOD_LIVELIHOODS": 51300.0,
+   "WASH": 483531.0,
+   "HEALTH": 261961.0
+  },
+  "ifrc_sources": {
+   "MDRSO001": "pdf-P4"
+  },
+  "fts_plan": {
+   "FOOD_LIVELIHOODS": 1035250072.0,
+   "SUPPORT": 46901772.0,
+   "EDUCATION": 59580152.0,
+   "SHELTER": 126590729.0,
+   "HEALTH": 419823704.0,
+   "LOGISTICS": 77299344.0,
+   "PROTECTION": 109772518.0,
+   "WASH": 174768196.0,
+   "EARLY_RECOVERY": 121075379.0
+  },
+  "fts_fund": null,
+  "ifrc_budget_complete": true,
+  "ifrc_quality": "item_category_budget"
+ },
+ "34": {
+  "confidence": "high",
+  "ifrc": {
+   "FOOD_LIVELIHOODS": 636505.0,
+   "WASH": 1971483.0,
+   "HEALTH": 590636.0,
+   "SHELTER": 470250.0
+  },
+  "ifrc_sources": {
+   "MDRKE016": "manual: budget annex read by eye (food, seeds, water & sanitation, medical)",
+   "MDRET010": "no planning document",
+   "MDRSO001": "pdf-P4"
+  },
+  "fts_plan": {
+   "FOOD_LIVELIHOODS": 866443152.0,
+   "SUPPORT": 24687120.0,
+   "EARLY_RECOVERY": 8848849.0,
+   "EDUCATION": 35689384.0,
+   "HEALTH": 304729955.0,
+   "EXCLUDED": 235827728.0,
+   "PROTECTION": 62978513.0,
+   "WASH": 113635660.0,
+   "SHELTER": 60427957.0,
+   "LOGISTICS": 31871895.0
+  },
+  "fts_fund": null,
+  "ifrc_budget_complete": true,
+  "ifrc_quality": "item_category_budget"
+ },
+ "573": {
+  "confidence": "high",
+  "ifrc": null,
+  "ifrc_sources": {
+   "MDRTR002": "no planning document"
+  },
+  "fts_plan": null,
+  "fts_fund": {
+   "EXCLUDED": 11608574.0,
+   "SHELTER": 17643122.0,
+   "SUPPORT": 1109074.0,
+   "FOOD_LIVELIHOODS": 2346181.0,
+   "WASH": 48666.0,
+   "HEALTH": 178861.0
+  }
+ },
+ "104": {
+  "confidence": "high",
+  "ifrc": {
+   "FOOD_LIVELIHOODS": 47000.0,
+   "HEALTH": 10000.0
+  },
+  "ifrc_sources": {
+   "MDRPK009": "pdf-P4"
+  },
+  "fts_plan": null,
+  "fts_fund": null,
+  "ifrc_budget_complete": true,
+  "ifrc_quality": "item_category_budget"
+ },
+ "404": {
+  "confidence": "high",
+  "ifrc": {
+   "SHELTER": 38651000.0,
+   "FOOD_LIVELIHOODS": 2300000.0,
+   "WASH": 2705000.0,
+   "HEALTH": 100000.0
+  },
+  "ifrc_sources": {
+   "MDRPH014": "pdf-P4"
+  },
+  "fts_plan": {
+   "FOOD_LIVELIHOODS": 182285327.0,
+   "CCCM": 7983641.0,
+   "SUPPORT": 10660393.0,
+   "EARLY_RECOVERY": 115132049.0,
+   "EDUCATION": 44900000.0,
+   "SHELTER": 172927513.0,
+   "TELECOM": 3113854.0,
+   "HEALTH": 79431944.0,
+   "LOGISTICS": 19777000.0,
+   "NUTRITION": 15029559.0,
+   "PROTECTION": 43499716.0,
+   "WASH": 81007660.0
+  },
+  "fts_fund": {
+   "EDUCATION": 38447859.0,
+   "NUTRITION": 14985670.0,
+   "HEALTH": 66347900.0,
+   "PROTECTION": 24087130.0,
+   "WASH": 65417609.0,
+   "LOGISTICS": 55324743.0,
+   "SUPPORT": 47203067.0,
+   "EXCLUDED": 226800441.0,
+   "EARLY_RECOVERY": 68247839.0,
+   "SHELTER": 107934522.0,
+   "FOOD_LIVELIHOODS": 144747919.0,
+   "TELECOM": 1942605.0,
+   "CCCM": 6261624.0
+  },
+  "ifrc_budget_complete": true,
+  "ifrc_quality": "item_category_budget"
+ },
+ "558": {
+  "confidence": "medium",
+  "ifrc": {
+   "WASH": 79698.0,
+   "HEALTH": 63555.0
+  },
+  "ifrc_sources": {
+   "MDRSV007": "pdf-P4",
+   "MDRHT011": "pdf-P4"
+  },
+  "fts_plan": null,
+  "fts_fund": null,
+  "ifrc_budget_complete": true,
+  "ifrc_quality": "item_category_budget"
+ },
+ "171": {
+  "confidence": "high",
+  "ifrc": null,
+  "ifrc_sources": {
+   "MDRGN007": "no planning document",
+   "MDRSL005": "no planning document",
+   "MDRLR001": "no planning document"
+  },
+  "fts_plan": null,
+  "fts_fund": null
+ },
+ "174": {
+  "confidence": "medium",
+  "ifrc": null,
+  "ifrc_sources": {
+   "MDR42003": "no planning document"
+  },
+  "fts_plan": null,
+  "fts_fund": null
+ },
+ "15": {
+  "confidence": "high",
+  "ifrc": {
+   "SHELTER": 128935.0,
+   "WASH": 17902.0,
+   "PROTECTION": null
+  },
+  "ifrc_sources": {
+   "MDRVU002": "pdf-P4",
+   "MDR55001": "manual: operations update no. 1 of 10 Apr 2015: headings WASH and hygiene promotion, Shelter and settlements, RFL",
+   "MDRKI001": "pdf-P4",
+   "MDRTV001": "pdf-P4"
+  },
+  "fts_plan": {
+   "FOOD_LIVELIHOODS": 7900373.0,
+   "SUPPORT": 372900.0,
+   "EARLY_RECOVERY": 3465000.0,
+   "EDUCATION": 5031560.0,
+   "SHELTER": 2805842.0,
+   "TELECOM": 250000.0,
+   "HEALTH": 7346900.0,
+   "LOGISTICS": 1878000.0,
+   "PROTECTION": 1081775.0,
+   "WASH": 7958271.0
+  },
+  "fts_fund": {
+   "HEALTH": 2757508.0,
+   "WASH": 4209895.0,
+   "PROTECTION": 702210.0,
+   "EDUCATION": 1966717.0,
+   "EARLY_RECOVERY": 1502446.0,
+   "SHELTER": 3969030.0,
+   "FOOD_LIVELIHOODS": 5859331.0,
+   "EXCLUDED": 16116614.0,
+   "SUPPORT": 4867453.0,
+   "LOGISTICS": 925141.0,
+   "TELECOM": 292700.0,
+   "CCCM": 70188.0
+  },
+  "ifrc_budget_complete": false,
+  "ifrc_quality": "presence_only"
+ },
+ "176": {
+  "confidence": "high",
+  "ifrc": {
+   "WASH": 56838.0,
+   "HEALTH": 8250.0
+  },
+  "ifrc_sources": {
+   "MDR42003": "no planning document",
+   "MDRDO008": "pdf-P4",
+   "MDRHN009": "pdf-P4"
+  },
+  "fts_plan": null,
+  "fts_fund": null,
+  "ifrc_budget_complete": true,
+  "ifrc_quality": "item_category_budget"
+ },
+ "437": {
+  "confidence": "high",
+  "ifrc": {
+   "HEALTH": null
+  },
+  "ifrc_sources": {
+   "MDRID010": "manual: narrative: masks and health promotion for haze; budget only IEC material and volunteers"
+  },
+  "fts_plan": null,
+  "fts_fund": null,
+  "ifrc_budget_complete": false,
+  "ifrc_quality": "presence_only"
+ },
+ "40": {
+  "confidence": "high",
+  "ifrc": null,
+  "ifrc_sources": {
+   "MDRMW012": "no planning document",
+   "MDRZW011": "no planning document"
+  },
+  "fts_plan": {
+   "FOOD_LIVELIHOODS": 267007013.0,
+   "SUPPORT": 795735.0,
+   "EARLY_RECOVERY": 11337402.0,
+   "HEALTH": 25653480.0,
+   "PROTECTION": 8714860.0,
+   "WASH": 38810505.0
+  },
+  "fts_fund": null
+ },
+ "587": {
+  "confidence": "high",
+  "ifrc": {
+   "SHELTER": 220924.0,
+   "WASH": 800.0
+  },
+  "ifrc_sources": {
+   "MDRIN016": "pdf-P4"
+  },
+  "fts_plan": null,
+  "fts_fund": null,
+  "ifrc_budget_complete": true,
+  "ifrc_quality": "item_category_budget"
+ },
+ "147": {
+  "confidence": "high",
+  "ifrc": {
+   "WASH": 17100.0,
+   "HEALTH": 58850.0
+  },
+  "ifrc_sources": {
+   "MDRMG013": "pdf-P4"
+  },
+  "fts_plan": null,
+  "fts_fund": null,
+  "ifrc_budget_complete": true,
+  "ifrc_quality": "item_category_budget"
+ },
+ "502": {
+  "confidence": "high",
+  "ifrc": {
+   "SHELTER": 171296.0,
+   "HEALTH": 9000.0
+  },
+  "ifrc_sources": {
+   "MDRSL007": "pdf-P4"
+  },
+  "fts_plan": null,
+  "fts_fund": null,
+  "ifrc_budget_complete": true,
+  "ifrc_quality": "item_category_budget"
+ },
+ "431": {
+  "confidence": "high",
+  "ifrc": {
+   "SHELTER": 46980.0,
+   "WASH": 16281.0,
+   "HEALTH": 1771.0
+  },
+  "ifrc_sources": {
+   "MDRID012": "pdf-P4"
+  },
+  "fts_plan": null,
+  "fts_fund": null,
+  "ifrc_budget_complete": true,
+  "ifrc_quality": "item_category_budget"
+ },
+ "583": {
+  "confidence": "medium",
+  "ifrc": {
+   "HEALTH": null,
+   "WASH": null,
+   "FOOD_LIVELIHOODS": null,
+   "DRR": null,
+   "SHELTER": 10227.0
+  },
+  "ifrc_sources": {
+   "MDRCR016": "manual: operations update no. 1 of 3 Nov 2017: headings Health, WASH, Livelihoods and basic needs, DRR",
+   "MDRNI007": "pdf-P4"
+  },
+  "fts_plan": null,
+  "fts_fund": null,
+  "ifrc_budget_complete": false,
+  "ifrc_quality": "presence_only"
+ },
+ "189": {
+  "confidence": "high",
+  "ifrc": {
+   "WASH": 60000.0,
+   "HEALTH": 3571.0
+  },
+  "ifrc_sources": {
+   "MDRNG023": "pdf-P4"
+  },
+  "fts_plan": null,
+  "fts_fund": null,
+  "ifrc_budget_complete": true,
+  "ifrc_quality": "item_category_budget"
+ },
+ "190": {
+  "confidence": "high",
+  "ifrc": {
+   "HEALTH": 145520.0,
+   "WASH": 7580.0,
+   "SUPPORT": 49875.0
+  },
+  "ifrc_sources": {
+   "MDRCD026": "pdf-P1"
+  },
+  "fts_plan": null,
+  "fts_fund": {
+   "HEALTH": 224005994.0,
+   "WASH": 11700898.0,
+   "FOOD_LIVELIHOODS": 95455758.0,
+   "LOGISTICS": 17798747.0,
+   "PROTECTION": 2926062.0,
+   "SUPPORT": 10182900.0,
+   "EXCLUDED": 65556126.0,
+   "NUTRITION": 1054234.0,
+   "EDUCATION": 1190000.0,
+   "EARLY_RECOVERY": 983984.0
+  },
+  "ifrc_budget_complete": true,
+  "ifrc_quality": "sector_budget"
+ },
+ "30": {
+  "confidence": "high",
+  "ifrc": null,
+  "ifrc_sources": {
+   "MDRLA005": "no planning document"
+  },
+  "fts_plan": null,
+  "fts_fund": null
+ },
+ "391": {
+  "confidence": "high",
+  "ifrc": {
+   "SHELTER": null,
+   "FOOD_LIVELIHOODS": null,
+   "HEALTH": null,
+   "WASH": null,
+   "PROTECTION": null,
+   "MIGRATION": null,
+   "DRR": null
+  },
+  "ifrc_sources": {
+   "MDRID013": "manual: EPoA update no. 3 of 9 Oct 2018 (first Sulawesi plan): sector headings Shelter, Livelihoods and basic needs, Health, WASH, PGI, Migration and displacement, DRR; no per-sector budget"
+  },
+  "fts_plan": {
+   "PROTECTION": 3600000.0,
+   "EARLY_RECOVERY": 2000000.0,
+   "FOOD_LIVELIHOODS": 3500000.0,
+   "WASH": 5000000.0,
+   "CCCM": 6000000.0,
+   "LOGISTICS": 6500000.0,
+   "EDUCATION": 1300000.0,
+   "SHELTER": 15600000.0,
+   "HEALTH": 7000000.0
+  },
+  "fts_fund": {
+   "WASH": 5962427.0,
+   "EXCLUDED": 13139715.0,
+   "EDUCATION": 1776332.0,
+   "EARLY_RECOVERY": 5648920.0,
+   "PROTECTION": 1951460.0,
+   "FOOD_LIVELIHOODS": 3175329.0,
+   "SHELTER": 3366907.0,
+   "LOGISTICS": 2367954.0,
+   "SUPPORT": 623826.0,
+   "HEALTH": 5025654.0,
+   "TELECOM": 66534.0
+  },
+  "ifrc_budget_complete": false,
+  "ifrc_quality": "presence_only"
+ },
+ "43": {
+  "confidence": "high",
+  "ifrc": {
+   "FOOD_LIVELIHOODS": 136100.0,
+   "HEALTH": 40668.0,
+   "WASH": 18280.0,
+   "SUPPORT": 38900.0
+  },
+  "ifrc_sources": {
+   "MDRMG017": "pdf-P1"
+  },
+  "fts_plan": {
+   "SUPPORT": 1561075.0,
+   "EDUCATION": 15952207.0,
+   "FOOD_LIVELIHOODS": 486742079.0,
+   "HEALTH": 24928101.0,
+   "NUTRITION": 56636575.0,
+   "PROTECTION": 7190190.0,
+   "WASH": 26399498.0,
+   "SHELTER": 4661884.0,
+   "TELECOM": 2980540.0,
+   "LOGISTICS": 6011355.0
+  },
+  "fts_fund": null,
+  "ifrc_budget_complete": true,
+  "ifrc_quality": "sector_budget"
+ },
+ "276": {
+  "confidence": "high",
+  "ifrc": {
+   "SHELTER": 36743.0,
+   "FOOD_LIVELIHOODS": 322429.0,
+   "WASH": 73485.0,
+   "PROTECTION": 22365.0,
+   "HEALTH": 55380.0,
+   "SUPPORT": 67095.0
+  },
+  "ifrc_sources": {
+   "MDRBD025": "pdf-P1"
+  },
+  "fts_plan": null,
+  "fts_fund": null,
+  "ifrc_budget_complete": true,
+  "ifrc_quality": "sector_budget"
+ },
+ "561": {
+  "confidence": "high",
+  "ifrc": null,
+  "ifrc_sources": {
+   "MGRLB001": "no planning document"
+  },
+  "fts_plan": {
+   "EDUCATION": 18472477.0,
+   "SHELTER": 65418765.0,
+   "FOOD_LIVELIHOODS": 52562099.0,
+   "HEALTH": 33376528.0,
+   "PROTECTION": 23943553.0,
+   "WASH": 2835720.0
+  },
+  "fts_fund": {
+   "EXCLUDED": 60333724.0,
+   "FOOD_LIVELIHOODS": 65848354.0,
+   "HEALTH": 95398696.0,
+   "EDUCATION": 29165836.0,
+   "LOGISTICS": 23959300.0,
+   "SUPPORT": 4222238.0,
+   "EARLY_RECOVERY": 9544378.0,
+   "SHELTER": 56301513.0,
+   "WASH": 3847097.0,
+   "PROTECTION": 5877565.0
+  }
+ },
+ "510": {
+  "confidence": "medium",
+  "ifrc": {
+   "FOOD_LIVELIHOODS": 369535.0,
+   "PROTECTION": 6383.0,
+   "SUPPORT": 91996.0,
+   "CEA": 1331.0
+  },
+  "ifrc_sources": {
+   "MDRET026": "pdf-P1",
+   "MDRET029": "dref3"
+  },
+  "fts_plan": {
+   "FOOD_LIVELIHOODS": 487300000.0,
+   "SUPPORT": 4400000.0,
+   "EDUCATION": 56700000.0,
+   "SHELTER": 86400000.0,
+   "HEALTH": 48200000.0,
+   "LOGISTICS": 8800000.0,
+   "NUTRITION": 75700000.0,
+   "WASH": 112000000.0,
+   "CCCM": 8000000.0,
+   "PROTECTION": 67300000.0,
+   "TELECOM": 1200000.0,
+   "EXCLUDED": 952000.0
+  },
+  "fts_fund": {
+   "WASH": 29260649.0,
+   "EXCLUDED": 164382288.0,
+   "LOGISTICS": 36896267.0,
+   "FOOD_LIVELIHOODS": 912438164.0,
+   "HEALTH": 39133857.0,
+   "SHELTER": 38536686.0,
+   "SUPPORT": 10314625.0,
+   "PROTECTION": 19077180.0,
+   "NUTRITION": 117052549.0,
+   "EARLY_RECOVERY": 300000.0,
+   "CCCM": 8026688.0,
+   "EDUCATION": 5557040.0
+  },
+  "ifrc_budget_complete": true,
+  "ifrc_quality": "sector_budget"
+ },
+ "585": {
+  "confidence": "high",
+  "ifrc": {
+   "SHELTER": 143800.0,
+   "WASH": 85000.0,
+   "HEALTH": 55000.0
+  },
+  "ifrc_sources": {
+   "MDR43007": "no planning document",
+   "MDRNI010": "pdf-P4"
+  },
+  "fts_plan": null,
+  "fts_fund": {
+   "LOGISTICS": 1264096.0,
+   "FOOD_LIVELIHOODS": 32105986.0,
+   "WASH": 4133346.0,
+   "EXCLUDED": 11339965.0,
+   "SUPPORT": 215017.0,
+   "SHELTER": 1427742.0,
+   "PROTECTION": 2377821.0,
+   "CCCM": 1100000.0,
+   "NUTRITION": 3005036.0,
+   "EDUCATION": 768817.0,
+   "HEALTH": 2671974.0,
+   "EARLY_RECOVERY": 504000.0
+  },
+  "ifrc_budget_complete": true,
+  "ifrc_quality": "item_category_budget"
+ },
+ "537": {
+  "confidence": "medium",
+  "ifrc": {
+   "SHELTER": 22837.0,
+   "FOOD_LIVELIHOODS": 59242.0,
+   "WASH": 41552.0,
+   "PROTECTION": 6684.0,
+   "DRR": 26346.0,
+   "HEALTH": 31738.0,
+   "SUPPORT": 39881.0
+  },
+  "ifrc_sources": {
+   "MDRBD027": "pdf-P1"
+  },
+  "fts_plan": null,
+  "fts_fund": null,
+  "ifrc_budget_complete": true,
+  "ifrc_quality": "sector_budget"
+ },
+ "459": {
+  "confidence": "high",
+  "ifrc": {
+   "SHELTER": null,
+   "FOOD_LIVELIHOODS": null,
+   "CASH": null,
+   "HEALTH": null,
+   "WASH": null,
+   "PROTECTION": null,
+   "CEA": null
+  },
+  "ifrc_sources": {
+   "MDRTO002": "manual: operational strategy headings: shelter, livelihood, multipurpose cash, health & care, WASH, protection, CEA; no table"
+  },
+  "fts_plan": null,
+  "fts_fund": null,
+  "ifrc_budget_complete": false,
+  "ifrc_quality": "presence_only"
+ },
+ "541": {
+  "confidence": "high",
+  "ifrc": {
+   "SHELTER": 2104000.0,
+   "FOOD_LIVELIHOODS": 610000.0,
+   "CASH": 2742000.0,
+   "HEALTH": 108000.0,
+   "WASH": 464000.0,
+   "PROTECTION": 201000.0,
+   "DRR": 275000.0,
+   "CEA": 77000.0,
+   "SUPPORT": 838000.0
+  },
+  "ifrc_sources": {
+   "MDRZA012": "pdf-P3"
+  },
+  "fts_plan": null,
+  "fts_fund": null,
+  "ifrc_budget_complete": true,
+  "ifrc_quality": "sector_budget"
+ },
+ "524": {
+  "confidence": "medium",
+  "ifrc": {
+   "SHELTER": 2024.0,
+   "FOOD_LIVELIHOODS": 35720.0,
+   "HEALTH": 59981.0
+  },
+  "ifrc_sources": {
+   "MDRDO014": "pdf-P1"
+  },
+  "fts_plan": null,
+  "fts_fund": null,
+  "ifrc_budget_complete": true,
+  "ifrc_quality": "sector_budget"
+ },
+ "206": {
+  "confidence": "medium",
+  "ifrc": {
+   "HEALTH": 348147.0,
+   "WASH": 304178.0,
+   "CEA": 27750.0,
+   "SUPPORT": 217701.0
+  },
+  "ifrc_sources": {
+   "MDRKE054": "dref3",
+   "MDRET028": "dref3"
+  },
+  "fts_plan": null,
+  "fts_fund": null,
+  "ifrc_budget_complete": true,
+  "ifrc_quality": "sector_budget"
+ },
+ "534": {
+  "confidence": "high",
+  "ifrc": {
+   "SHELTER": 1412541.0,
+   "FOOD_LIVELIHOODS": 318344.0,
+   "CASH": 375000.0,
+   "HEALTH": 643052.0,
+   "WASH": 1225481.0,
+   "PROTECTION": 263891.0,
+   "DRR": 394583.0,
+   "SUPPORT": 1262605.0,
+   "CEA": 162613.0
+  },
+  "ifrc_sources": {
+   "MDRMW018": "pdf-P3",
+   "MDRMZ020": "dref3",
+   "MDRMG020": "dref3"
+  },
+  "fts_plan": {
+   "WASH": 44959400.0,
+   "FOOD_LIVELIHOODS": 39365487.0,
+   "HEALTH": 25923081.0,
+   "SHELTER": 9675000.0,
+   "EDUCATION": 5211000.0,
+   "PROTECTION": 7621175.0,
+   "NUTRITION": 2210000.0,
+   "LOGISTICS": 1389718.0,
+   "CCCM": 1100000.0,
+   "SUPPORT": 554000.0
+  },
+  "fts_fund": {
+   "HEALTH": 155653.0,
+   "SHELTER": 2385536.0,
+   "FOOD_LIVELIHOODS": 19140463.0,
+   "PROTECTION": 553000.0,
+   "WASH": 3043038.0,
+   "EXCLUDED": 3067964.0,
+   "EARLY_RECOVERY": 500000.0,
+   "CASH": 20000.0,
+   "CCCM": 152000.0,
+   "EDUCATION": 1677188.0,
+   "LOGISTICS": 3299000.0,
+   "NUTRITION": 2354749.0
+  },
+  "ifrc_budget_complete": true,
+  "ifrc_quality": "sector_budget"
+ },
+ "554": {
+  "confidence": "high",
+  "ifrc": {
+   "HEALTH": 157558.0,
+   "WASH": 5784.0,
+   "CEA": 13839.0,
+   "SUPPORT": 122748.0
+  },
+  "ifrc_sources": {
+   "MDRGQ003": "dref3"
+  },
+  "fts_plan": null,
+  "fts_fund": null,
+  "ifrc_budget_complete": true,
+  "ifrc_quality": "sector_budget"
+ },
+ "419": {
+  "confidence": "medium",
+  "ifrc": {
+   "SHELTER": 127018.0,
+   "FOOD_LIVELIHOODS": 27868.0,
+   "HEALTH": 24788.0,
+   "WASH": 61195.0,
+   "PROTECTION": 4766.0,
+   "CEA": 3628.0,
+   "SUPPORT": 21238.0
+  },
+  "ifrc_sources": {
+   "MDRPH052": "dref3"
+  },
+  "fts_plan": null,
+  "fts_fund": null,
+  "ifrc_budget_complete": true,
+  "ifrc_quality": "sector_budget"
+ },
+ "500": {
+  "confidence": "high",
+  "ifrc": {
+   "SHELTER": 910000.0,
+   "FOOD_LIVELIHOODS": 1108000.0,
+   "CASH": 1667000.0,
+   "HEALTH": 586000.0,
+   "WASH": 410000.0,
+   "PROTECTION": 16000.0,
+   "DRR": 144000.0,
+   "CEA": 15000.0,
+   "SUPPORT": 4288000.0
+  },
+  "ifrc_sources": {
+   "MDRLY005": "pdf-P3"
+  },
+  "fts_plan": {
+   "HEALTH": 13675075.0,
+   "FOOD_LIVELIHOODS": 5231750.0,
+   "PROTECTION": 4880000.0,
+   "WASH": 3149095.0,
+   "SHELTER": 5172000.0,
+   "EDUCATION": 1532500.0,
+   "EARLY_RECOVERY": 1371440.0,
+   "EXCLUDED": 2104955.0,
+   "NUTRITION": 150000.0,
+   "SUPPORT": 500000.0,
+   "CASH": 2000000.0,
+   "CCCM": 70000.0
+  },
+  "fts_fund": {
+   "PROTECTION": 23393301.0,
+   "SHELTER": 13048791.0,
+   "SUPPORT": 15772869.0,
+   "HEALTH": 29832670.0,
+   "FOOD_LIVELIHOODS": 11303643.0,
+   "EXCLUDED": 17916955.0,
+   "LOGISTICS": 1070525.0,
+   "WASH": 9201113.0,
+   "EDUCATION": 4585902.0,
+   "CASH": 652689.0,
+   "EARLY_RECOVERY": 1829124.0,
+   "NUTRITION": 90822.0
+  },
+  "ifrc_budget_complete": true,
+  "ifrc_quality": "sector_budget"
+ },
+ "610": {
+  "confidence": "high",
+  "ifrc": {
+   "SHELTER": 1263000.0,
+   "FOOD_LIVELIHOODS": 192000.0,
+   "CASH": 999000.0,
+   "HEALTH": 270000.0,
+   "WASH": 1346000.0,
+   "PROTECTION": 54000.0,
+   "DRR": 135000.0,
+   "CEA": 56000.0,
+   "SUPPORT": 7370000.0
+  },
+  "ifrc_sources": {
+   "MDRBR011": "pdf-P3"
+  },
+  "fts_plan": null,
+  "fts_fund": null,
+  "ifrc_budget_complete": true,
+  "ifrc_quality": "sector_budget"
+ },
+ "538": {
+  "confidence": "medium",
+  "ifrc": {
+   "SHELTER": 281658.0,
+   "FOOD_LIVELIHOODS": null,
+   "CASH": null,
+   "HEALTH": 82578.0,
+   "WASH": 127845.0,
+   "PROTECTION": 29309.0,
+   "CEA": 13629.0,
+   "DRR": null,
+   "SUPPORT": 193249.0
+  },
+  "ifrc_sources": {
+   "MDRS1005": "manual: Emergency Appeal of 24 Dec 2024 (Chido only): integrated assistance (shelter, livelihoods, MPC), health, WASH, PGI and CEA, readiness/DRR; no per-sector budget",
+   "MDRMZ026": "dref3"
+  },
+  "fts_plan": {
+   "CCCM": 11000000.0,
+   "FOOD_LIVELIHOODS": 54961652.0,
+   "HEALTH": 20868098.0,
+   "NUTRITION": 4343457.0,
+   "PROTECTION": 21427720.0,
+   "SHELTER": 32424458.0,
+   "WASH": 33093637.0,
+   "LOGISTICS": 550000.0,
+   "EDUCATION": 18874102.0
+  },
+  "fts_fund": null,
+  "ifrc_budget_complete": false,
+  "ifrc_quality": "presence_only"
+ }
+}

@@ -1,0 +1,13 @@
+aspect,sector,lenient,strict,auditor_judgement,reason
+medical_health,HEALTH,yes,yes,agree,title and description name medical care and public health
+shelter_housing,SHELTER,yes,yes,agree,"emergency shelter, NFIs (tents, blankets, tarps)"
+shelter_housing,CCCM,yes,no,doubtful,"only the sub-aspect ""Settlement Management""; camp management is a separate service"
+food_water,FOOD_LIVELIHOODS,yes,yes,partly,"food distribution yes; livelihoods (income, agriculture, markets) not covered"
+food_water,WASH,yes,yes (not in no_wash),partly,"drinking-water supply only; sanitation and hygiene, the bulk of WASH budgets in outbreaks, not covered"
+food_water,NUTRITION,yes,no,doubtful,"""nutrition"" appears in the description, but the cluster is about malnutrition treatment and prevention"
+communication_info,TELECOM,yes,yes,agree,"restore communication infrastructure, satellite phones"
+communication_info,CEA,yes,no,doubtful,one-way public information and rumour control; CEA is two-way engagement and accountability
+transportation_access,LOGISTICS,yes,yes,partly,relief transport and road access; the Logistics cluster is common supply-chain services for agencies
+vulnerable_groups,PROTECTION,yes,yes,partly,"inclusion of special-needs groups and child protection; GBV, HLP and mine action are not covered"
+life_safety,-,no,no,agree,"search and rescue, evacuation: no cluster/IFRC area (first aid and RFL sit in Health/PGI)"
+energy_power,-,no,no,agree,power and fuel: no cluster/IFRC area

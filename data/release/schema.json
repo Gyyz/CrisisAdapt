@@ -1,0 +1,548 @@
+{
+  "dataset": "CrisisDB-619",
+  "null_semantics": "Null means unknown, not recorded, or withheld (see the column notes). Empty strings and empty JSON lists also occur for 'not recorded'.",
+  "provenance": "DATASHEET.md, section 9, gives the origin of every field and the fields not released",
+  "source_database_sha256": "2e1130f86e1f5295b7295fc75f53b6461afd3d73bc7b6419960b7996afe9535a",
+  "tables": {
+    "crises": {
+      "columns": {
+        "affected_countries": {
+          "nullable": true,
+          "origin": "entered by the author from English-language web references, with the help of a language model",
+          "type": "string",
+          "warning": "Encoded inconsistently (JSON list or comma-separated text); use the crisis_country table"
+        },
+        "affected_population": {
+          "note": "3 cells held text in the database and are null in the export",
+          "nullable": true,
+          "origin": "impact figure; see check_level for how far it was checked",
+          "type": "integer"
+        },
+        "caps_subtype": {
+          "description": "Subtype used by the taxonomy, derived from crisis_category",
+          "origin": "computed by the project's scripts",
+          "type": "string"
+        },
+        "check_level": {
+          "description": "checked: at least one impact figure was checked against a cited page (a valid verification_log entry); entered_with_source: inserted on 2026-04-23 with one cited source and no separate check; unchecked: no check",
+          "enum": [
+            "checked",
+            "entered_with_source",
+            "unchecked"
+          ],
+          "origin": "computed by the project's scripts",
+          "type": "string"
+        },
+        "crisis_category": {
+          "description": "One of 17 categories",
+          "origin": "entered by the author from English-language web references, with the help of a language model",
+          "type": "string"
+        },
+        "data_sources": {
+          "description": "Free-text list of sources; 166 of the 376 non-empty cells contain a URL (the 163 rows entered on 2026-04-23 and 3 others), the others name sources without one. Use data_sources_json for structured sources",
+          "nullable": true,
+          "origin": "entered by the author from English-language web references, with the help of a language model",
+          "type": "string"
+        },
+        "data_sources_json": {
+          "description": "[{tier, name, url, accessed_date, fields_verified, raw_snippet}]",
+          "encoding": "json-array-of-objects",
+          "note": "raw_snippet (and one name) written in Chinese is null; source pages keep their own licences",
+          "nullable": true,
+          "origin": "author's notes on the cited page",
+          "type": "string"
+        },
+        "description": {
+          "description": "One- or two-sentence summary",
+          "origin": "written with the help of a language model; not checked against a source",
+          "type": "string"
+        },
+        "detailed_narrative": {
+          "nullable": true,
+          "origin": "written with the help of a language model; not checked against a source",
+          "type": "string"
+        },
+        "displaced": {
+          "nullable": true,
+          "origin": "impact figure; see check_level for how far it was checked",
+          "type": "integer"
+        },
+        "displaced_original": {
+          "description": "Value before the April 2026 check",
+          "nullable": true,
+          "origin": "entered by the author from English-language web references, with the help of a language model",
+          "type": "string"
+        },
+        "economic_loss_currency": {
+          "enum": [
+            "USD",
+            null
+          ],
+          "nullable": true,
+          "origin": "computed by the project's scripts",
+          "type": "string"
+        },
+        "economic_loss_ref_year": {
+          "description": "Same as economic_loss_usd_year",
+          "nullable": true,
+          "origin": "computed by the project's scripts",
+          "type": "integer"
+        },
+        "economic_loss_usd": {
+          "nullable": true,
+          "origin": "impact figure; see check_level for how far it was checked",
+          "type": "string",
+          "warning": "Free text mixing value, currency and year"
+        },
+        "economic_loss_usd_num": {
+          "description": "Number parsed from economic_loss_usd (USD)",
+          "nullable": true,
+          "origin": "computed by the project's scripts",
+          "type": "number"
+        },
+        "economic_loss_usd_original": {
+          "description": "Value before the April 2026 check",
+          "nullable": true,
+          "origin": "entered by the author from English-language web references, with the help of a language model",
+          "type": "string"
+        },
+        "economic_loss_usd_year": {
+          "description": "Year parsed from economic_loss_usd",
+          "nullable": true,
+          "origin": "computed by the project's scripts",
+          "type": "integer"
+        },
+        "economic_loss_value": {
+          "description": "Same as economic_loss_usd_num",
+          "nullable": true,
+          "origin": "computed by the project's scripts",
+          "type": "number"
+        },
+        "emdat_disno": {
+          "description": "EM-DAT event number (DisNo), an identifier only; no EM-DAT data are included",
+          "nullable": true,
+          "origin": "automatic match on year, type and country, reviewed December 2026",
+          "type": "string"
+        },
+        "emdat_match": {
+          "description": "checked: compared with the EM-DAT record and found to be the same event; automatic: not confirmed; null: no identifier",
+          "enum": [
+            "checked",
+            "automatic",
+            null
+          ],
+          "nullable": true,
+          "origin": "computed by the project's scripts",
+          "type": "string"
+        },
+        "end_date": {
+          "format": "date",
+          "nullable": true,
+          "origin": "entered by the author from English-language web references, with the help of a language model",
+          "type": "string"
+        },
+        "fatalities": {
+          "note": "9 cells held text in the database and are null in the export",
+          "nullable": true,
+          "origin": "impact figure; see check_level for how far it was checked",
+          "type": "integer"
+        },
+        "fatalities_num": {
+          "description": "Numeric copy of fatalities",
+          "nullable": true,
+          "origin": "impact figure; see check_level for how far it was checked",
+          "type": "integer"
+        },
+        "fatalities_original": {
+          "description": "Value before the April 2026 check, where the check changed it",
+          "nullable": true,
+          "origin": "entered by the author from English-language web references, with the help of a language model",
+          "type": "string"
+        },
+        "geographic_scope": {
+          "nullable": true,
+          "origin": "entered by the author from English-language web references, with the help of a language model",
+          "type": "string"
+        },
+        "id": {
+          "description": "Row id",
+          "origin": "computed by the project's scripts",
+          "primary_key": true,
+          "type": "integer"
+        },
+        "injured": {
+          "nullable": true,
+          "origin": "impact figure; see check_level for how far it was checked",
+          "type": "integer"
+        },
+        "injured_original": {
+          "description": "Value before the April 2026 check",
+          "nullable": true,
+          "origin": "entered by the author from English-language web references, with the help of a language model",
+          "type": "string"
+        },
+        "is_duplicate_of": {
+          "description": "Row chosen to represent the same event; null for that row",
+          "nullable": true,
+          "origin": "author's review, corrected December 2026",
+          "type": "integer"
+        },
+        "known_issue": {
+          "description": "A doubt about the row that was recorded instead of guessed",
+          "nullable": true,
+          "origin": "December 2026 audit",
+          "type": "string"
+        },
+        "location": {
+          "nullable": true,
+          "origin": "entered by the author from English-language web references, with the help of a language model",
+          "type": "string"
+        },
+        "long_term_impact": {
+          "note": "Empty in 163 rows",
+          "nullable": true,
+          "origin": "written with the help of a language model; not checked against a source",
+          "type": "string"
+        },
+        "name": {
+          "description": "Event name, starting with its year",
+          "origin": "entered by the author from English-language web references, with the help of a language model",
+          "type": "string"
+        },
+        "prepared_items": {
+          "description": "Supplies grouped by heading; '[]' in 163 rows",
+          "encoding": "json",
+          "nullable": true,
+          "origin": "generated with the help of a language model; not observed",
+          "type": "string"
+        },
+        "provenance": {
+          "description": "Source named for each checked field",
+          "encoding": "json",
+          "nullable": true,
+          "origin": "author's notes",
+          "type": "string"
+        },
+        "resolution_summary": {
+          "note": "Empty in 163 rows",
+          "nullable": true,
+          "origin": "written with the help of a language model; not checked against a source",
+          "type": "string"
+        },
+        "response_organizations": {
+          "description": "Free text; see the crisis_organization table",
+          "nullable": true,
+          "origin": "written with the help of a language model; not checked against a source",
+          "type": "string"
+        },
+        "root_cause": {
+          "note": "Empty in 163 rows",
+          "nullable": true,
+          "origin": "written with the help of a language model; not checked against a source",
+          "type": "string"
+        },
+        "severity": {
+          "description": "Severity on a 1-5 scale",
+          "maximum": 5,
+          "minimum": 1,
+          "origin": "assigned with the help of a language model, without a codebook",
+          "type": "integer"
+        },
+        "start_date": {
+          "format": "date",
+          "note": "Dates ending in -01-01 may stand for an unknown day and month (38 rows)",
+          "origin": "entered by the author from English-language web references, with the help of a language model",
+          "type": "string"
+        },
+        "type": {
+          "description": "Broad type",
+          "enum": [
+            "Natural Disaster",
+            "Epidemic",
+            "Infectious Disease",
+            "Industrial Disaster"
+          ],
+          "origin": "entered by the author from English-language web references, with the help of a language model",
+          "type": "string"
+        },
+        "verification_date": {
+          "nullable": true,
+          "origin": "computed by the project's scripts",
+          "type": "string"
+        },
+        "verification_status": {
+          "description": "Follows check_level (verified = checked)",
+          "enum": [
+            "verified",
+            "entered_with_source",
+            "unverified"
+          ],
+          "origin": "computed by the project's scripts",
+          "type": "string"
+        }
+      },
+      "not_released": {
+        "a_c": "search-engine snippets credited to the wrong pages, and phrases matched in the template text",
+        "a_g": "copied from the template complaints, and search-engine snippets credited to the wrong pages",
+        "a_t": "copy of the type-shared template of core/aspect_taxonomy.py",
+        "a_u": "copy of the universal aspects of core/aspect_taxonomy.py",
+        "complaints": "filled by scripts/verify/update_lessons_complaints.py from fixed sentences per category",
+        "complaints_original": "earlier template text",
+        "complaints_provenance": "quarantine flag of the template text",
+        "dual_authority_tolls": "empty in every row",
+        "economic_loss_adj_year": "empty in every row",
+        "economic_loss_ci_high": "empty in every row",
+        "economic_loss_ci_low": "empty in every row",
+        "figure_uncertainty_high": "empty in every row",
+        "figure_uncertainty_low": "empty in every row",
+        "glide_number": "empty in every row",
+        "lessons": "filled by scripts/verify/update_lessons_complaints.py from fixed sentences per category",
+        "lessons_original": "earlier template text",
+        "lessons_provenance": "quarantine flag of the template text",
+        "llm_assisted_fields": "says 'lessons,complaints' in every row, which is wrong (see DATASHEET.md, section 9)",
+        "narrative_variants": "empty in every row (see crisis_narrative_variant)"
+      },
+      "purpose": "one row per compiled crisis; some events have several linked rows",
+      "rows": 619
+    },
+    "crisis_country": {
+      "columns": {
+        "country_name": {
+          "type": "string"
+        },
+        "crisis_id": {
+          "foreign_key": "crises.id",
+          "type": "integer"
+        },
+        "id": {
+          "primary_key": true,
+          "type": "integer"
+        },
+        "iso3": {
+          "nullable": true,
+          "type": "string"
+        },
+        "role": {
+          "enum": [
+            "primary",
+            "affected"
+          ],
+          "type": "string"
+        }
+      },
+      "not_released": {},
+      "purpose": "countries of each crisis",
+      "rows": 1108
+    },
+    "crisis_narrative_variant": {
+      "columns": {
+        "created_at": {
+          "type": "string"
+        },
+        "crisis_id": {
+          "foreign_key": "crises.id",
+          "type": "integer"
+        },
+        "fatality_high": {
+          "nullable": true,
+          "type": "integer"
+        },
+        "fatality_low": {
+          "nullable": true,
+          "type": "integer"
+        },
+        "id": {
+          "primary_key": true,
+          "type": "integer"
+        },
+        "jurisdiction": {
+          "type": "string"
+        },
+        "language": {
+          "nullable": true,
+          "type": "string"
+        },
+        "rationale": {
+          "nullable": true,
+          "origin": "author's note on why the event is contested",
+          "type": "string"
+        },
+        "source_url": {
+          "nullable": true,
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "pending_research"
+          ],
+          "type": "string"
+        },
+        "summary": {
+          "note": "Empty: placeholders, never filled by a model",
+          "nullable": true,
+          "type": "string"
+        },
+        "updated_at": {
+          "type": "string"
+        }
+      },
+      "not_released": {},
+      "purpose": "empty placeholders for per-jurisdiction accounts of 37 rows (8 contested events; 28 of the rows are national COVID-19 rows)",
+      "rows": 209
+    },
+    "crisis_organization": {
+      "columns": {
+        "crisis_id": {
+          "foreign_key": "crises.id",
+          "type": "integer"
+        },
+        "id": {
+          "primary_key": true,
+          "type": "integer"
+        },
+        "name": {
+          "origin": "split from response_organizations",
+          "type": "string"
+        },
+        "role": {
+          "nullable": true,
+          "type": "string"
+        }
+      },
+      "not_released": {},
+      "purpose": "responding organisations of each crisis",
+      "rows": 1684
+    },
+    "crisis_source": {
+      "columns": {
+        "accessed_at": {
+          "nullable": true,
+          "type": "string"
+        },
+        "crisis_id": {
+          "foreign_key": "crises.id",
+          "type": "integer"
+        },
+        "domain": {
+          "nullable": true,
+          "type": "string"
+        },
+        "id": {
+          "primary_key": true,
+          "type": "integer"
+        },
+        "source_url": {
+          "type": "string"
+        },
+        "tier": {
+          "enum": [
+            "A",
+            "B",
+            "C",
+            null
+          ],
+          "nullable": true,
+          "type": "string"
+        }
+      },
+      "not_released": {},
+      "purpose": "source URLs of each crisis",
+      "rows": 522
+    },
+    "verification_log": {
+      "columns": {
+        "action": {
+          "enum": [
+            "confirmed",
+            "overwritten",
+            "flagged"
+          ],
+          "type": "string"
+        },
+        "adopted_value": {
+          "nullable": true,
+          "type": "string"
+        },
+        "counts_as_check": {
+          "derived": true,
+          "description": "True if check_level counts this entry as a check: not a bulk_insert entry and not one of the checks that used a page about another event (scripts/correct_figures.py, INVALID_CHECKS)",
+          "origin": "computed by the project's scripts",
+          "type": "boolean"
+        },
+        "crisis_id": {
+          "foreign_key": "crises.id",
+          "type": "integer"
+        },
+        "db_value_before": {
+          "nullable": true,
+          "type": "string"
+        },
+        "domain": {
+          "nullable": true,
+          "type": "string"
+        },
+        "field_name": {
+          "note": "'bulk_insert' marks the insertion of the 163 rows entered on 2026-04-23; it is not a check",
+          "type": "string"
+        },
+        "id": {
+          "primary_key": true,
+          "type": "integer"
+        },
+        "notes": {
+          "note": "The author's notes; null where they were written in Chinese",
+          "nullable": true,
+          "type": "string"
+        },
+        "source_name": {
+          "nullable": true,
+          "type": "string"
+        },
+        "source_tier": {
+          "enum": [
+            "A",
+            "B",
+            "C"
+          ],
+          "type": "string",
+          "warning": "364 of the 650 tier-A entries cite an English Wikipedia page, not the agency"
+        },
+        "source_url": {
+          "nullable": true,
+          "type": "string"
+        },
+        "source_value": {
+          "note": "null where the value was written in Chinese",
+          "nullable": true,
+          "type": "string"
+        },
+        "url_pinning_status": {
+          "enum": [
+            "live_page",
+            "wikipedia_unpinned",
+            "static_doc"
+          ],
+          "note": "Wikipedia links are not pinned to a revision",
+          "type": "string"
+        },
+        "verified_at": {
+          "format": "date-time",
+          "type": "string"
+        }
+      },
+      "not_released": {
+        "archive_url": "empty in every row",
+        "content_hash": "empty in every row"
+      },
+      "purpose": "the April 2026 checks of impact figures, one entry per field and source",
+      "rows": 746
+    }
+  },
+  "tables_not_released": {
+    "alerts": "application table; emptied",
+    "crosswalk_log": "notes of the EM-DAT matching, which describe EM-DAT records",
+    "field_quarantine": "template sentences removed from lessons and complaints",
+    "knowledge_base": "application table; empty"
+  },
+  "version": "2.0.0"
+}

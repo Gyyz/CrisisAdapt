@@ -1,0 +1,16 @@
+
+no model (1 run, 120 crises)
+order                 NDCG@10              minus layer order                  minus Stage 3   W/T/L vs Stage 3
+layer order              86.3          +0.0 [  +0.0,   +0.0]          +6.8 [  +6.0,   +7.6]   114/0/6
+Stage 3                  79.5          -6.8 [  -7.6,   -6.0]          +0.0 [  +0.0,   +0.0]   0/120/0
+Laya urgency             66.0         -20.3 [ -22.2,  -18.4]         -13.5 [ -14.9,  -12.1]   3/0/117
+Laya critical            57.5         -28.8 [ -31.2,  -26.4]         -22.0 [ -23.9,  -20.1]   1/0/119
+Laya within layers       82.7          -3.6 [  -4.2,   -3.0]          +3.2 [  +2.2,   +4.1]   85/0/35
+
+Qwen/Qwen2.5-7B-Instruct (3 runs, 120 crises)
+order                 NDCG@10              minus layer order                  minus Stage 3   W/T/L vs Stage 3
+layer order              86.3          +0.0 [  +0.0,   +0.0]         +12.0 [ +11.2,  +12.8]   120/0/0
+Stage 3                  74.3         -12.0 [ -12.8,  -11.2]          +0.0 [  +0.0,   +0.0]   0/120/0
+Laya urgency             52.9         -33.4 [ -35.5,  -31.2]         -21.3 [ -23.2,  -19.5]   4/0/116
+Laya critical            44.6         -41.7 [ -44.0,  -39.4]         -29.7 [ -31.8,  -27.6]   0/0/120
+Laya within layers       82.7          -3.6 [  -4.2,   -3.0]          +8.4 [  +7.5,   +9.3]   113/0/7

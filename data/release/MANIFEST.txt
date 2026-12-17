@@ -1,0 +1,23 @@
+# CrisisDB-619 release manifest (written by scripts/export_dataset.py)
+# Source database: data/crises_caps.db, sha256 2e1130f86e1f5295b7295fc75f53b6461afd3d73bc7b6419960b7996afe9535a
+# sha256  bytes  file
+4e964e57c71d4c7920eb2b19270a81aa6310ce6ff2d797132b974f6f07c752bf       2860  README.md
+e482d7f3f7fa2f7bd87c604c897a0e1a023e21709dbf221c03d739dee2efaa58     848167  crises.csv
+412ec66bb92381453e8ba7dc99b8d43605a93890150ebfa92a34602a9edf7b29    1402728  crises.jsonl
+9a6c3178838305f05646b7797469266d6b965bcef60f7d216001fc39fe84285b     332028  crises.parquet
+f488064f695867b4cf44bb551fc7ae605cf0f3b30e5c4d9132833362fa84ea75      31311  crisis_country.csv
+4d2fcfb157760c730c19fd2761f34e8c80f785738a7cdab282f6eb2f613db664     101693  crisis_country.jsonl
+30e928aa7dfbba40ff3ed3853ebb60d3567691493ed9150479cdc7487ed6c8ff      19045  crisis_country.parquet
+476f535936b5c5a78040b050fd6a6295d13e7e6e404b16a3008be795bda6e05f      72969  crisis_narrative_variant.csv
+5cc321660674245bdac3e057a5b7562d9f61649a864e8568e578fc63626013a0     114022  crisis_narrative_variant.jsonl
+a52e1f2986e6dcc74214280ba62b008ca2e2034ed65f5ffacfb49335eefd9a37      11150  crisis_narrative_variant.parquet
+5df50ead3b53f91cdfdaa764b06f796c550a7d70818af9c8e15ec3a7aaffe4d6      42243  crisis_organization.csv
+62bc39a2dac1216f321d89782f3ef5a8ac9bf7c3fa29b7a47c0aca5a3a8ac318     119684  crisis_organization.jsonl
+3b28f3af4d6447956de2e6eed2b1923f3537558ab754fe8eed2d14be04a5d065      25511  crisis_organization.parquet
+d3f34561e3b23f29976810ca39189c68aad60409095d69ed977bf6a2f69fc5b3      53363  crisis_source.csv
+6cceb220755f1f8a0e1801d8cb083cb8774ad71f357fbbf89c992f30f82deed2      95591  crisis_source.jsonl
+0a29e1c474fccfd45bd610f29ec9f97fe109585abc43babe4254424f2b42ff5d      22935  crisis_source.parquet
+41d837b8babed2bab6e99f6594c978e76b7a15e1a3760b978577fa1cbd03731d      19382  schema.json
+7f310ca27f51a38677f7eea2016c2c364c184496f555ee323fcc20fb6c824f63     157176  verification_log.csv
+6fe55a84a2b34fd2d52f856d345e553bf39b2e616e0a360369cf81b6dc2c470f     347331  verification_log.jsonl
+4b62671b44783c5be22516a35870949ab873cd0a6c1f93fc6ca5f8f18b9f245b      56182  verification_log.parquet

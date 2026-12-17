@@ -1,0 +1,1326 @@
+{
+ "212": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "pre-1919; no international appeal records",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "46": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "pre-1919",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "47": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "pre-1919",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "48": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "pre-1919",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "49": {
+  "confidence": "medium",
+  "ifrc_codes": [
+   "M23EA002"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "IFRC appeal \"Earthquake\" JPN 1923, date has year precision only; no sector data",
+  "fts_plan_kind": {},
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "297": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "USA 1938, no international appeal",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "51": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "no ARG 1944 appeal in GO",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "218": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "USA domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "220": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "GBR 1952: no appeal (1953 North Sea flood appeal is a different event)",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "300": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "USA domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "26": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "USA domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "2": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "AUS domestic, no appeal",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "57": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "M78EA016"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "IFRC \"Earthquake\" IRN 1978-09 (month precision); no sector data",
+  "fts_plan_kind": {},
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "336": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "IFRC Chernobyl programme started 1990, outside window",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "234": {
+  "confidence": "low",
+  "ifrc_codes": [
+   "M90EA031"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "only a Nov 1990 cyclone appeal; DB event is a vague multi-month flood record",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "305": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "no appeal for Opal",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "69": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "M99EA019"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "Turkey: Earthquake 1999-08-17; no structured sector data, no documents before 2006",
+  "fts_plan_kind": {},
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "242": {
+  "confidence": "low",
+  "ifrc_codes": [
+   "M01EA021"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [
+   86
+  ],
+  "note": "India Floods 2001 appeal / FTS emergency are mainly Orissa floods; Assam not named | r2: downgraded, appeal is for Orissa floods",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "75": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "M03EA025"
+  ],
+  "fts_plans": [
+   153
+  ],
+  "fts_emergencies": [
+   220,
+   221
+  ],
+  "note": "Bam; FTS emergencies carry GLIDE EQ-2003-0630-IRN (same as EM-DAT 2003-0630-IRN in DB)",
+  "fts_plan_kind": {
+   "153": "event (Bam flash appeal)"
+  },
+  "evidence": "GLIDE/EM-DAT id shared (EQ-2003-0630-IRN)"
+ },
+ "310": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "USA domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "390": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "M04EA028"
+  ],
+  "fts_plans": [
+   180
+  ],
+  "fts_emergencies": [],
+  "note": "Asia - Tsunami 2004 appeal; FTS regional plan Indian Ocean Earthquake-Tsunami 2005",
+  "fts_plan_kind": {
+   "180": "event (tsunami regional)"
+  },
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "139": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "no chikungunya appeal for India 2005-2008",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "460": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "Western Europe heat 2006: no appeal",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "84": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "JPN domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "85": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "JPN domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "248": {
+  "confidence": "medium",
+  "ifrc_codes": [
+   "MDRCN003"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [
+   421
+  ],
+  "note": "test record is a Flood-category record of the Sichuan earthquake aftermath; appeal/emergency are for the earthquake",
+  "flag": "test record is a Flood-category record of the Sichuan earthquake; matched appeal is the earthquake appeal",
+  "fts_plan_kind": {},
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "249": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "USA domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "157": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "USA domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "497": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "no appeal found",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "575": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "Yushu: no IFRC appeal (domestic RCSC appeal)",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "461": {
+  "confidence": "low",
+  "ifrc_codes": [
+   "MDRRU008"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [
+   522
+  ],
+  "note": "only wildfire responses to the 2010 heat wave",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "253": {
+  "confidence": "medium",
+  "ifrc_codes": [
+   "MDRRU008"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [
+   522
+  ],
+  "note": "Russia - Wild Fires DREF (Aug 2010); the floods part has no appeal",
+  "flag": "category mismatch between test record (Flood) and matched operation; DB row flagged in round-1 D2",
+  "fts_plan_kind": {},
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "254": {
+  "confidence": "medium",
+  "ifrc_codes": [
+   "MDRCN004"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [
+   523
+  ],
+  "note": "China - Floods DREF 2010-08-12; FTS emergency \"CHINA - Land Slide - August 2010\" (Aug 8)",
+  "fts_plan_kind": {},
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "318": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "DB record mixes Hurricane Earl 2010 (USA) and Belize/Mexico; no matching appeal",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "508": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MDRSO001"
+  ],
+  "fts_plans": [
+   363,
+   375
+  ],
+  "fts_emergencies": [],
+  "note": "Somalia drought EA 2011; Somalia CAP 2011 and 2012",
+  "fts_plan_kind": {
+   "363": "annual country plan",
+   "375": "annual country plan"
+  },
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "34": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MDRKE016",
+   "MDRET010",
+   "MDRSO001"
+  ],
+  "fts_plans": [
+   353,
+   363
+  ],
+  "fts_emergencies": [],
+  "note": "three national drought EAs; Kenya EHRP 2011+, Somalia CAP 2011",
+  "fts_plan_kind": {
+   "353": "annual country plan",
+   "363": "annual country plan"
+  },
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "97": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "NZL domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "99": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "NZL domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "515": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "USA domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "163": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "DEU",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "514": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "USA domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "399": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "CHN, no appeal",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "573": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MDRTR002"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [
+   586
+  ],
+  "note": "Van earthquake; FTS emergency GLIDE EQ-2011-000162-TUR",
+  "fts_plan_kind": {},
+  "evidence": "named event + FTS GLIDE EQ-2011-000162-TUR"
+ },
+ "429": {
+  "confidence": "low",
+  "ifrc_codes": [
+   "MDRID006"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "DB date is 2011 but Merapi erupted Oct-Nov 2010; matches only after correcting the date",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "511": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "USA domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "164": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "SAU",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "165": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "SAU",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "101": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "little damage, no appeal",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "102": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "no appeal",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "257": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "no Nepal flood appeal in Aug 2012",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "104": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MDRPK009"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "Pakistan - Earthquake in Balochistan DREF 2013-09-30",
+  "fts_plan_kind": {},
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "404": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MDRPH014"
+  ],
+  "fts_plans": [
+   441
+  ],
+  "fts_emergencies": [
+   614
+  ],
+  "note": "Haiyan; FTS emergency GLIDE TC-2013-000139-PHL",
+  "fts_plan_kind": {
+   "441": "event"
+  },
+  "evidence": "named event + FTS GLIDE TC-2013-000139-PHL"
+ },
+ "558": {
+  "confidence": "medium",
+  "ifrc_codes": [
+   "MDRSV007",
+   "MDRHT011"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "two national chikungunya DREFs for a multi-country epidemic",
+  "fts_plan_kind": {},
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "171": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MDRGN007",
+   "MDRSL005",
+   "MDRLR001"
+  ],
+  "fts_plans": [
+   453
+  ],
+  "fts_emergencies": [],
+  "note": "Ebola national EAs; FTS Ebola Outbreak Response Plan 2014",
+  "fts_plan_kind": {
+   "453": "event (Ebola)"
+  },
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "501": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "USA domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "407": {
+  "confidence": "low",
+  "ifrc_codes": [
+   "MDRPH015"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "IFRC DREF is for Rammasun in the Philippines; the test record is China",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "109": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "USA domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "174": {
+  "confidence": "medium",
+  "ifrc_codes": [
+   "MDR42003"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "Zika Virus Disease Global Response EA (2016); Brazil not covered by a national appeal",
+  "fts_plan_kind": {},
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "15": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MDRVU002",
+   "MDR55001",
+   "MDRKI001",
+   "MDRTV001"
+  ],
+  "fts_plans": [
+   483
+  ],
+  "fts_emergencies": [
+   628
+  ],
+  "note": "Pam; FTS flash appeal Vanuatu",
+  "fts_plan_kind": {
+   "483": "event (flash)"
+  },
+  "evidence": "named event + FTS GLIDE TC-2015-000020-VUT"
+ },
+ "176": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MDR42003",
+   "MDRDO008",
+   "MDRHN009"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "Zika global EA plus national DREFs",
+  "fts_plan_kind": {},
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "177": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "KOR domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "437": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MDRID010"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "Indonesia - Forest Fires DREF Nov 2015 (haze)",
+  "fts_plan_kind": {},
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "600": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "CHN domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "40": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MDRMW012",
+   "MDRZW011"
+  ],
+  "fts_plans": [
+   519
+  ],
+  "fts_emergencies": [],
+  "note": "Malawi and Zimbabwe food insecurity EAs; Zimbabwe HRP 2016",
+  "fts_plan_kind": {
+   "519": "event-driven HRP (El Nino drought)"
+  },
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "587": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MDRIN016"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "India - Floods DREF 2015-11-30 (date and season fit Tamil Nadu; name does not say Chennai) | r2: upgraded, DREF names Tamil Nadu, GLIDE TC-2015-000163-IND, disaster 8-23 Nov 2015",
+  "fts_plan_kind": {},
+  "evidence": "GLIDE TC-2015-000163-IND and dates in planning document"
+ },
+ "116": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "ITA domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "411": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "no appeal for Meranti",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "147": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MDRMG013"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "Madagascar - Plague EA",
+  "fts_plan_kind": {},
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "502": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MDRSL007"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "Sierra Leone - Flood and Landslides EA 2017-08-15",
+  "fts_plan_kind": {},
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "324": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "USA domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "325": {
+  "confidence": "low",
+  "ifrc_codes": [
+   "MDR49009",
+   "MDRCU004"
+  ],
+  "fts_plans": [
+   630
+  ],
+  "fts_emergencies": [],
+  "note": "Irma appeals and FTS plan are for the Caribbean; the test record is USA only",
+  "fts_plan_kind": {
+   "630": "event"
+  },
+  "evidence": ""
+ },
+ "431": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MDRID012"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "Mt Agung DREF",
+  "fts_plan_kind": {},
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "583": {
+  "confidence": "medium",
+  "ifrc_codes": [
+   "MDRCR016",
+   "MDRNI007"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "Costa Rica floods EA and Nicaragua tropical storm DREF (Nate)",
+  "fts_plan_kind": {},
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "189": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MDRNG023"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "Nigeria Lassa fever DREF",
+  "fts_plan_kind": {},
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "190": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MDRCD026"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [
+   707
+  ],
+  "note": "DR Congo Ebola EA May 2018; FTS emergency",
+  "fts_plan_kind": {},
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "268": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "JPN domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "441": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "RUS, no appeal",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "30": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MDRLA005"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "Lao PDR Flash Floods EA (Attapeu dam collapse)",
+  "fts_plan_kind": {},
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "391": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MDRID013"
+  ],
+  "fts_plans": [
+   669
+  ],
+  "fts_emergencies": [
+   708
+  ],
+  "note": "appeal launched for Lombok and revised for Sulawesi; GLIDE EQ-2018-000156-IDN on IFRC event and FTS emergency",
+  "fts_plan_kind": {
+   "669": "event"
+  },
+  "evidence": "GLIDE on IFRC event and FTS emergency (EQ-2018-000156-IDN)"
+ },
+ "43": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MDRMG017"
+  ],
+  "fts_plans": [
+   727,
+   1047,
+   1067,
+   1136
+  ],
+  "fts_emergencies": [],
+  "note": "Madagascar food insecurity DREF; Grand Sud flash appeals 2019-2023",
+  "fts_plan_kind": {
+   "727": "event (flash)",
+   "1047": "event (flash)",
+   "1067": "event (flash)",
+   "1136": "event (flash)"
+  },
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "463": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "no appeal",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "446": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "no appeal",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "414": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "no appeal",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "351": {
+  "confidence": "low",
+  "ifrc_codes": [
+   "MDRCOVID19"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "global COVID-19 appeal only",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "434": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "NZL domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "355": {
+  "confidence": "low",
+  "ifrc_codes": [
+   "MDRCOVID19"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "global COVID-19 appeal only",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "364": {
+  "confidence": "low",
+  "ifrc_codes": [
+   "MDRCOVID19"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "global COVID-19 appeal only",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "368": {
+  "confidence": "low",
+  "ifrc_codes": [
+   "MDRCOVID19"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "global COVID-19 appeal only",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "562": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "no appeal",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "535": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "no appeal for Nisarga",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "276": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MDRBD025"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "Bangladesh floods EA, GLIDE FL-2020-000166-BGD",
+  "fts_plan_kind": {},
+  "evidence": "GLIDE FL-2020-000166-BGD"
+ },
+ "561": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MGRLB001"
+  ],
+  "fts_plans": [
+   1009
+  ],
+  "fts_emergencies": [
+   944
+  ],
+  "note": "Lebanon EA launched 2020-08-05 for the port explosion; Lebanon Flash Appeal 2020",
+  "fts_plan_kind": {
+   "1009": "event (flash)"
+  },
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "510": {
+  "confidence": "medium",
+  "ifrc_codes": [
+   "MDRET026",
+   "MDRET029"
+  ],
+  "fts_plans": [
+   1055
+  ],
+  "fts_emergencies": [
+   947
+  ],
+  "note": "food insecurity DREF 2021 and Tigray DREF 2022; Northern Ethiopia Response Plan 2021",
+  "fts_plan_kind": {
+   "1055": "event-driven response plan"
+  },
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "585": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MDR43007",
+   "MDRNI010"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [
+   946
+  ],
+  "note": "Central America Eta/Iota EA; FTS emergency Eta and Iota",
+  "fts_plan_kind": {},
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "372": {
+  "confidence": "low",
+  "ifrc_codes": [
+   "MDRCOVID19"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "global COVID-19 appeal only",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "375": {
+  "confidence": "low",
+  "ifrc_codes": [
+   "MDRCOVID19"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "global COVID-19 appeal only",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "376": {
+  "confidence": "low",
+  "ifrc_codes": [
+   "MDRCOVID19"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "global COVID-19 appeal only",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "536": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "no appeal for Tauktae",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "537": {
+  "confidence": "medium",
+  "ifrc_codes": [
+   "MDRBD027"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "Bangladesh DREF for Yaas; India (primary) has none",
+  "fts_plan_kind": {},
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "293": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "USA/CAN domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "548": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "CHN domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "490": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "ESP domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "459": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MDRTO002"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "Tonga Volcano and Tsunami EA",
+  "fts_plan_kind": {},
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "541": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MDRZA012"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "South Africa Floods and Landslides EA (KwaZulu-Natal)",
+  "fts_plan_kind": {},
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "203": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "no 2022 mpox appeal",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "524": {
+  "confidence": "medium",
+  "ifrc_codes": [
+   "MDRDO014"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "Dominican Republic DREF; Puerto Rico (US) has none",
+  "fts_plan_kind": {},
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "206": {
+  "confidence": "medium",
+  "ifrc_codes": [
+   "MDRKE054",
+   "MDRET028"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "Kenya and Ethiopia cholera DREFs; Nigeria (primary) and South Africa none",
+  "fts_plan_kind": {},
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "534": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MDRMW018",
+   "MDRMZ020",
+   "MDRMG020"
+  ],
+  "fts_plans": [
+   1153
+  ],
+  "fts_emergencies": [
+   955
+  ],
+  "note": "Freddy national operations; Mozambique Freddy response plan",
+  "fts_plan_kind": {
+   "1153": "event"
+  },
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "554": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MDRGQ003"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "Equatorial Guinea Marburg EA",
+  "fts_plan_kind": {},
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "518": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "USA domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "530": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "Guam (USA)",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "419": {
+  "confidence": "medium",
+  "ifrc_codes": [
+   "MDRPH052"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "Philippines DREF for Doksuri; China (primary) none",
+  "fts_plan_kind": {},
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "546": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "CHN domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "500": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MDRLY005"
+  ],
+  "fts_plans": [
+   1184
+  ],
+  "fts_emergencies": [
+   961
+  ],
+  "note": "Libya Storm Daniel EA; Libya Flood Response Flash Appeal 2023; GLIDE FL-2023-000168-LBY on both",
+  "fts_plan_kind": {
+   "1184": "event (flash)"
+  },
+  "evidence": "GLIDE FL-2023-000168-LBY on IFRC appeal and FTS"
+ },
+ "610": {
+  "confidence": "high",
+  "ifrc_codes": [
+   "MDRBR011"
+  ],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "Brazil floods EA, GLIDE FL-2024-000063-BRA",
+  "fts_plan_kind": {},
+  "evidence": "GLIDE FL-2024-000063-BRA"
+ },
+ "608": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "JPN domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "603": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "no appeal",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "615": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "no appeal",
+  "fts_plan_kind": {},
+  "evidence": ""
+ },
+ "538": {
+  "confidence": "medium",
+  "ifrc_codes": [
+   "MDRS1005",
+   "MDRMZ026"
+  ],
+  "fts_plans": [
+   1364
+  ],
+  "fts_emergencies": [],
+  "note": "Chido appeals cover Mozambique/Malawi/Comoros; Mayotte (primary) none",
+  "fts_plan_kind": {
+   "1364": "event (flash, Chido+Dikeledi)"
+  },
+  "evidence": "country + dates + hazard + event name (manual)"
+ },
+ "570": {
+  "confidence": "none",
+  "ifrc_codes": [],
+  "fts_plans": [],
+  "fts_emergencies": [],
+  "note": "CHN domestic",
+  "fts_plan_kind": {},
+  "evidence": ""
+ }
+}

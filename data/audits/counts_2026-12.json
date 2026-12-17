@@ -1,0 +1,271 @@
+{
+  "database": "data/crises_caps.db",
+  "measured_after": [
+    "scripts/correct_mislabelled_rows.py",
+    "scripts/correct_duplicate_links.py",
+    "scripts/correct_figures.py",
+    "scripts/correct_emdat_ids.py",
+    "scripts/add_check_level.py"
+  ],
+  "generated_by": "scripts/db_counts.py",
+  "counts": {
+    "rows": {
+      "what": "rows in crises",
+      "sql": "SELECT COUNT(*) FROM crises",
+      "value": 619
+    },
+    "columns_crises": {
+      "what": "columns of the crises table",
+      "sql": "SELECT COUNT(*) FROM pragma_table_info('crises')",
+      "value": 70
+    },
+    "categories": {
+      "what": "distinct crisis_category values",
+      "sql": "SELECT COUNT(DISTINCT crisis_category) FROM crises",
+      "value": 17
+    },
+    "rows_per_category": {
+      "what": "rows per crisis_category",
+      "sql": "SELECT crisis_category, COUNT(*) FROM crises GROUP BY crisis_category ORDER BY COUNT(*) DESC, crisis_category",
+      "value": {
+        "Earthquake": 110,
+        "Flood": 85,
+        "Epidemic": 82,
+        "Hurricane": 46,
+        "Wildfire": 41,
+        "Typhoon": 40,
+        "Pandemic": 38,
+        "Cyclone": 31,
+        "Industrial Accident": 31,
+        "Heatwave": 24,
+        "Volcanic Eruption": 24,
+        "Drought": 18,
+        "Dam Failure": 14,
+        "Severe Storm": 12,
+        "Mudslide": 11,
+        "Tsunami": 7,
+        "Famine": 5
+      }
+    },
+    "types": {
+      "what": "distinct type values",
+      "sql": "SELECT COUNT(DISTINCT type) FROM crises",
+      "value": 4
+    },
+    "rows_per_type": {
+      "what": "rows per type",
+      "sql": "SELECT type, COUNT(*) FROM crises GROUP BY type ORDER BY COUNT(*) DESC, type",
+      "value": {
+        "Natural Disaster": 463,
+        "Infectious Disease": 65,
+        "Epidemic": 55,
+        "Industrial Disaster": 36
+      }
+    },
+    "severity_distribution": {
+      "what": "rows per severity (1-5)",
+      "sql": "SELECT severity, COUNT(*) FROM crises GROUP BY severity ORDER BY severity",
+      "value": {
+        "2": 24,
+        "3": 181,
+        "4": 290,
+        "5": 124
+      }
+    },
+    "severity_4_or_5": {
+      "what": "rows with severity 4 or 5",
+      "sql": "SELECT COUNT(*) FROM crises WHERE severity >= 4",
+      "value": 414
+    },
+    "start_year_periods": {
+      "what": "rows by start year: before 1970, 1970-2024, 2025 or later",
+      "sql": "SELECT CASE WHEN CAST(substr(start_date, 1, 4) AS INTEGER) < 1970 THEN 'before 1970' WHEN CAST(substr(start_date, 1, 4) AS INTEGER) <= 2024 THEN '1970-2024' ELSE '2025 or later' END AS p, COUNT(*) FROM crises GROUP BY p ORDER BY p",
+      "value": {
+        "1970-2024": 570,
+        "2025 or later": 10,
+        "before 1970": 39
+      }
+    },
+    "earliest_start_date": {
+      "what": "earliest start_date",
+      "sql": "SELECT MIN(start_date) FROM crises",
+      "value": "1347-01-01"
+    },
+    "linked_rows": {
+      "what": "rows linked to another row of the same event (is_duplicate_of set)",
+      "sql": "SELECT COUNT(*) FROM crises WHERE is_duplicate_of IS NOT NULL",
+      "value": 162
+    },
+    "events": {
+      "what": "distinct events: rows with no link (each event has exactly one such row, checked by scripts/correct_duplicate_links.py)",
+      "sql": "SELECT COUNT(*) FROM crises WHERE is_duplicate_of IS NULL",
+      "value": 457
+    },
+    "events_with_several_rows": {
+      "what": "events described by two or more rows",
+      "sql": "WITH RECURSIVE r(id, root) AS (SELECT id, id FROM crises WHERE is_duplicate_of IS NULL UNION ALL SELECT c.id, r.root FROM crises c JOIN r ON c.is_duplicate_of = r.id) SELECT COUNT(*) FROM (SELECT root FROM r GROUP BY root HAVING COUNT(*) > 1)",
+      "value": 101
+    },
+    "check_level": {
+      "what": "rows per check_level",
+      "sql": "SELECT COALESCE(check_level, 'NULL'), COUNT(*) FROM crises GROUP BY 1 ORDER BY 1",
+      "value": {
+        "checked": 346,
+        "entered_with_source": 163,
+        "unchecked": 110
+      }
+    },
+    "verification_status": {
+      "what": "rows per verification_status",
+      "sql": "SELECT COALESCE(verification_status, 'NULL'), COUNT(*) FROM crises GROUP BY 1 ORDER BY 1",
+      "value": {
+        "entered_with_source": 163,
+        "unverified": 110,
+        "verified": 346
+      }
+    },
+    "rows_with_data_sources_json": {
+      "what": "rows with a non-empty data_sources_json",
+      "sql": "SELECT COUNT(*) FROM crises WHERE data_sources_json IS NOT NULL AND data_sources_json NOT IN ('', '[]')",
+      "value": 515
+    },
+    "rows_with_known_issue": {
+      "what": "rows with a known_issue note",
+      "sql": "SELECT COUNT(*) FROM crises WHERE known_issue IS NOT NULL",
+      "value": 20
+    },
+    "emdat_identifiers": {
+      "what": "rows with an EM-DAT event number",
+      "sql": "SELECT COUNT(emdat_disno) FROM crises",
+      "value": 220
+    },
+    "emdat_distinct": {
+      "what": "distinct EM-DAT event numbers",
+      "sql": "SELECT COUNT(DISTINCT emdat_disno) FROM crises",
+      "value": 181
+    },
+    "emdat_match": {
+      "what": "rows per emdat_match",
+      "sql": "SELECT COALESCE(emdat_match, 'NULL'), COUNT(*) FROM crises GROUP BY 1 ORDER BY 1",
+      "value": {
+        "NULL": 399,
+        "automatic": 2,
+        "checked": 218
+      }
+    },
+    "emdat_removed_on_review": {
+      "what": "EM-DAT identifiers removed by scripts/correct_emdat_ids.py (crosswalk_log)",
+      "sql": "SELECT COUNT(*) FROM crosswalk_log WHERE external_system = 'EM-DAT' AND action = 'rejected_on_review'",
+      "value": 44
+    },
+    "glide_numbers": {
+      "what": "rows with a GLIDE number",
+      "sql": "SELECT COUNT(glide_number) FROM crises",
+      "value": 0
+    },
+    "verification_log_rows": {
+      "what": "rows in verification_log",
+      "sql": "SELECT COUNT(*) FROM verification_log",
+      "value": 746
+    },
+    "verification_log_by_field": {
+      "what": "verification_log rows per field_name",
+      "sql": "SELECT field_name, COUNT(*) FROM verification_log GROUP BY field_name ORDER BY field_name",
+      "value": {
+        "affected_population": 56,
+        "bulk_insert": 163,
+        "displaced": 62,
+        "economic_loss_usd": 51,
+        "fatalities": 362,
+        "fatalities_issue": 1,
+        "injured": 51
+      }
+    },
+    "verification_log_tier_a": {
+      "what": "verification_log rows with source_tier 'A'",
+      "sql": "SELECT COUNT(*) FROM verification_log WHERE source_tier = 'A'",
+      "value": 650
+    },
+    "verification_log_tier_a_wikipedia": {
+      "what": "tier-A verification_log rows whose URL is a Wikipedia page (English or Simple English)",
+      "sql": "SELECT COUNT(*) FROM verification_log WHERE source_tier = 'A' AND source_url LIKE '%wikipedia.org%'",
+      "value": 364
+    },
+    "verification_log_wikipedia_unpinned": {
+      "what": "verification_log rows with url_pinning_status 'wikipedia_unpinned'",
+      "sql": "SELECT COUNT(*) FROM verification_log WHERE url_pinning_status = 'wikipedia_unpinned'",
+      "value": 435
+    },
+    "field_quarantine_cells": {
+      "what": "cells in field_quarantine",
+      "sql": "SELECT COUNT(*) FROM field_quarantine",
+      "value": 84
+    },
+    "fatalities_text_cells": {
+      "what": "fatalities cells holding text rather than a number",
+      "sql": "SELECT COUNT(*) FROM crises WHERE typeof(fatalities) = 'text'",
+      "value": 9
+    },
+    "affected_population_text_cells": {
+      "what": "affected_population cells holding text rather than a number",
+      "sql": "SELECT COUNT(*) FROM crises WHERE typeof(affected_population) = 'text'",
+      "value": 3
+    },
+    "narrative_variants": {
+      "what": "rows in crisis_narrative_variant",
+      "sql": "SELECT COUNT(*) FROM crisis_narrative_variant",
+      "value": 209
+    },
+    "narrative_variant_events": {
+      "what": "rows of crises with a narrative variant",
+      "sql": "SELECT COUNT(DISTINCT crisis_id) FROM crisis_narrative_variant",
+      "value": 37
+    },
+    "crisis_source_rows": {
+      "what": "rows in crisis_source",
+      "sql": "SELECT COUNT(*) FROM crisis_source",
+      "value": 522
+    },
+    "crisis_country_rows": {
+      "what": "rows in crisis_country",
+      "sql": "SELECT COUNT(*) FROM crisis_country",
+      "value": 1108
+    },
+    "crisis_organization_rows": {
+      "what": "rows in crisis_organization",
+      "sql": "SELECT COUNT(*) FROM crisis_organization",
+      "value": 1684
+    },
+    "crosswalk_log_actions": {
+      "what": "crosswalk_log rows per action",
+      "sql": "SELECT action, COUNT(*) FROM crosswalk_log GROUP BY action ORDER BY action",
+      "value": {
+        "ambiguous": 153,
+        "matched": 264,
+        "no_candidate": 202,
+        "rejected_on_review": 44
+      }
+    },
+    "lessons_distinct": {
+      "what": "distinct non-NULL lessons values",
+      "sql": "SELECT COUNT(DISTINCT lessons) FROM crises",
+      "value": 583
+    },
+    "complaints_distinct": {
+      "what": "distinct non-NULL complaints values",
+      "sql": "SELECT COUNT(DISTINCT complaints) FROM crises",
+      "value": 554
+    },
+    "split": {
+      "what": "evaluation split",
+      "value": {
+        "test_crises": 120,
+        "pool_rows": 499,
+        "test_events": 106,
+        "pool_rows_excluded_as_same_event_as_a_test_crisis": 74,
+        "excluded_rows_by_expand_with_duplicates": 74,
+        "how": "eval/train_test_split.json test_ids; events by following is_duplicate_of to the row with no link; core.similarity.expand_with_duplicates gives the rows held out with the test crises"
+      }
+    }
+  }
+}

@@ -1,0 +1,2 @@
+120 test crises, CPU AMD EPYC 7543 32-Core Processor, Python 3.11.5
+retrieval + pipeline, ms: mean 38.1 median 37.9 max 45.8; retrieval alone mean 35.9

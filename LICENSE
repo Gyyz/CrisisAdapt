@@ -1,0 +1,145 @@
+CrisisAdapt: Dual License
+=========================
+
+This repository contains two distinct artifacts that are governed by
+two different licenses:
+
+  (A) Source code: MIT License (below)
+  (B) Dataset CrisisDB-619: OpenRAIL-D-style license (below)
+
+If you only use the code, MIT applies.
+If you use the dataset (the files under data/release/ and
+data/crises_caps.db, or any derivative of them), the dataset license
+applies on top.
+
+If the two licenses conflict, the more restrictive applies to the
+artifact in question.
+
+---------------------------------------------------------------------
+(A) MIT License: applies to the source code
+---------------------------------------------------------------------
+
+Copyright (c) 2026 Yuze Gao
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS
+BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+---------------------------------------------------------------------
+(B) Dataset License: Responsible-Use Restrictions for CrisisDB-619
+    (Modeled on OpenRAIL-D, Big Science / Hugging Face, 2022)
+---------------------------------------------------------------------
+
+The dataset CrisisDB-619 (the "Dataset"), comprising the files in
+data/release/ and the SQLite file data/crises_caps.db, is made available
+under the terms below. The licensor grants rights only in the material
+that the licensor created (see Section 5a); no rights are granted in
+third-party data, including EM-DAT.
+
+Section 1: Grant
+Subject to the restrictions in Section 2, the licensor grants you a
+worldwide, royalty-free, non-exclusive license to use, reproduce,
+modify, and distribute the Dataset and derivative works.
+
+Section 2: Use-Based Restrictions
+You may NOT use the Dataset, any portion of it, or any model trained
+on it, for the following purposes:
+
+  2.1  INSURANCE PRICING / RED-LINING. You may not use the Dataset
+       to set, justify, or audit insurance premiums, re-insurance
+       cessions, or coverage decisions in a way that is materially
+       affected by the Dataset's per-region or per-event values. The
+       Dataset's WEIRD bias and severity truncation make such use
+       systematically discriminatory against under-represented
+       regions.
+
+  2.2  MILITARY TARGETING. You may not use the Dataset, or any
+       model derived from it, to plan or execute kinetic, cyber, or
+       informational military operations targeting any population,
+       infrastructure, or geographic area.
+
+  2.3  IMMIGRATION ENFORCEMENT. You may not use the Dataset to
+       support immigration / asylum decisions that disadvantage
+       individuals from regions classified as crisis-prone by the
+       Dataset.
+
+  2.4  INDIVIDUAL RE-IDENTIFICATION. You may not attempt to
+       identify, re-identify, or profile individuals from the
+       Dataset's narrative fields. The Dataset is event-level only;
+       any apparent personal information is incidental and must not
+       be exploited.
+
+  2.5  AUTOMATED HUMANITARIAN AID DECISIONS. You may not use the
+       Dataset, or any model derived from it, as the sole decision
+       basis for the allocation, denial, or cessation of humanitarian
+       assistance. Human review by qualified personnel is required.
+
+  2.6  POLITICAL DEFAMATION. You may not present any field of the
+       Dataset as established criticism of a named government,
+       organisation or person.
+
+  2.7  HIGH-STAKES OPERATIONAL DEPLOYMENT WITHOUT VALIDATION. You
+       may not deploy any model trained on the Dataset for live
+       crisis-response decisions without a documented validation
+       study against authoritative sources (EM-DAT, ReliefWeb,
+       IFRC GO) covering the deployment region.
+
+Section 3: Distribution
+You may redistribute the Dataset or derivative works provided you:
+
+  (a) include a copy of this LICENSE;
+  (b) include the DATASHEET.md (or a clearly-linked copy);
+  (c) preserve the source URLs (data_sources_json, crisis_source) and
+      the verification_log where present;
+  (d) include a notice of any modifications you made.
+
+Section 4: Disclaimer of Warranty
+THE DATASET IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. The
+Dataset contains LLM-generated content, single-annotator
+verification, and known biases (see DATASHEET.md). The licensor
+makes no warranty of accuracy, completeness, fitness for any
+particular purpose, or absence of error.
+
+Section 5: Termination
+This license is granted on the condition that you comply with the
+restrictions in Section 2. Any breach of Section 2 immediately
+terminates this license with respect to you.
+
+Section 5a: Third-party material
+The Dataset contains no text copied from third-party works. Facts and
+figures were taken from public sources listed per row
+(data_sources_json, crisis_source, verification_log); those source
+documents keep their own licences. EM-DAT event numbers (DisNo, column
+emdat_disno) are identifiers of records in EM-DAT, the Emergency Events
+Database (CRED / UCLouvain, Brussels, Belgium, www.emdat.be, accessed
+2026-04-27). They are references only: no EM-DAT data are included or
+redistributed, and this license grants no rights in EM-DAT. Obtain
+EM-DAT data under its own licence and cite it as EM-DAT requires.
+
+Section 6: Citation
+If you use the Dataset in published research, please cite:
+
+  Gao, Y. (2026). CrisisAdapt: A Crisis Preparedness Checklist
+  Generator that Still Works Without a Language Model.
+  https://doi.org/<DOI>  [data: CrisisDB-619]
+
+---------------------------------------------------------------------
+End of dual license
+---------------------------------------------------------------------

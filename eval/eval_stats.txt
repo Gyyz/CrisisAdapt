@@ -1,0 +1,112 @@
+======================================================================
+CrisisAdapt Evaluation Dataset Statistics (v3.0)
+======================================================================
+Created: 2026-12-13 (rewritten from eval_dataset.json by eval/write_eval_stats.py; split and entries unchanged)
+Source DB: crises_caps.db  (619 rows)
+Total crises in eval set: 120
+Train set size: 499
+
+GT CONSTRUCTION METHOD (independent from CAPS pipeline output):
+  Universal:       impact-based (fatalities, displaced, affected_population)
+  Type-shared:     category-based with severity-adjusted weights
+  Crisis-specific: structured fields (root_cause, long_term_impact)
+  Gap:             complaint theme classification (multi-word phrases)
+CAPS metadata (per-crisis traceability, NOT used for scoring):
+  caps_subtype, n_a_c_*, n_a_g_*, top_web_gap_themes
+
+DISTRIBUTION BY SEVERITY:
+----------------------------------------------------------------------
+  S2:   5 (  4.2%)
+  S3:  35 ( 29.2%)
+  S4:  56 ( 46.7%)
+  S5:  24 ( 20.0%)
+
+DISTRIBUTION BY DIFFICULTY TIER:
+----------------------------------------------------------------------
+  easy      :  80 ( 66.7%)
+  medium    :  12 ( 10.0%)
+  hard      :  28 ( 23.3%)
+
+DISTRIBUTION BY CATEGORY:
+----------------------------------------------------------------------
+  Cyclone                       :   7 (  5.8%)
+  Dam Failure                   :   4 (  3.3%)
+  Drought                       :   4 (  3.3%)
+  Earthquake                    :  21 ( 17.5%)
+  Epidemic                      :  16 ( 13.3%)
+  Famine                        :   2 (  1.7%)
+  Flood                         :  16 ( 13.3%)
+  Heatwave                      :   5 (  4.2%)
+  Hurricane                     :  10 (  8.3%)
+  Industrial Accident           :   4 (  3.3%)
+  Mudslide                      :   3 (  2.5%)
+  Pandemic                      :   7 (  5.8%)
+  Severe Storm                  :   3 (  2.5%)
+  Tsunami                       :   3 (  2.5%)
+  Typhoon                       :   7 (  5.8%)
+  Volcanic Eruption             :   4 (  3.3%)
+  Wildfire                      :   4 (  3.3%)
+
+GROUND-TRUTH ROBUSTNESS (self-perturbation stability — NOT IAA):
+----------------------------------------------------------------------
+Noisy perturbation (p=0.15 drop/add, +/-0.1 weight jitter):
+  Stability kappa:        0.847
+  Stability std dev:      0.089
+  Stability alpha:        0.782
+Conservative threshold (weight > 0.5 only):
+  Stability kappa:        0.928
+  Stability std dev:      0.103
+  Stability alpha:        0.911
+Per-layer stability (vs. noisy perturbation):
+  crisis_specific     : 0.287
+  gap                 : 0.595
+  type_shared         : 0.858
+  universal           : 0.883
+
+TOP 20 ASPECTS:
+----------------------------------------------------------------------
+  life_safety                        : 120 (100.0%)
+  medical_health                     : 120 (100.0%)
+  shelter_housing                    : 120 (100.0%)
+  food_water                         : 120 (100.0%)
+  communication_info                 : 120 (100.0%)
+  transportation_access              : 120 (100.0%)
+  vulnerable_groups                  : 120 (100.0%)
+  energy_power                       : 120 (100.0%)
+  response_timeliness                :  30 ( 25.0%)
+  wind_damage                        :  24 ( 20.0%)
+  storm_surge                        :  24 ( 20.0%)
+  coastal_erosion                    :  24 ( 20.0%)
+  power_grid_failure                 :  24 ( 20.0%)
+  infection_control                  :  23 ( 19.2%)
+  quarantine_measures                :  23 ( 19.2%)
+  vaccine_distribution               :  23 ( 19.2%)
+  healthcare_capacity                :  23 ( 19.2%)
+  contact_tracing                    :  23 ( 19.2%)
+  structural_collapse                :  21 ( 17.5%)
+  aftershock_risk                    :  21 ( 17.5%)
+
+CAPS METADATA COVERAGE (eval set):
+----------------------------------------------------------------------
+  crises with caps_subtype     : 120/120
+  crises with web evidence     : 44/120
+  avg A_C per crisis           : 2.22
+  avg A_G total per crisis     : 3.55
+    of which web-cited         : 0.78
+    of which templated (flag)  : 0.13
+  CAPS subtype distribution:
+    typhoon                 : 24
+    earthquake              : 21
+    epidemic                : 16
+    flood                   : 16
+    infectious_disease      : 7
+    heatwave                : 5
+    dam_failure             : 4
+    drought                 : 4
+    industrial_accident     : 4
+    volcanic                : 4
+    wildfire                : 4
+    landslide               : 3
+    severe_storm            : 3
+    tsunami                 : 3
+    famine                  : 2

@@ -1,0 +1,149 @@
+one crisis per event: 106 of 120 test crises
+
+system         view                      P      R     F1   NDCG   (n=106, mean over 3 file(s))
+cot_llm        as run                 56.5   66.2   60.4   77.4
+cot_llm        strict                 48.4   66.2   55.4   77.4
+crisisadapt    as run                 60.9   76.5   67.5   74.2
+crisisadapt    fixed layers           83.7   76.5   79.7   80.9
+crisisadapt    layer order            60.9   76.5   67.5   86.1
+crisisadapt    mapped only            75.0   77.6   75.9   79.0
+crisisadapt    names mapped           85.7   78.5   81.5   85.0
+crisisadapt    top 10                 71.4   58.8   64.3   74.2
+fema7          as run                100.0   58.1   73.2   72.6
+keyword        as run                 99.2   51.6   67.5   72.7
+rag_llm        as run                 45.6   23.8   30.8   35.5
+rag_llm        strict                 30.4   23.8   26.4   35.5
+tfidf          as run                100.0   34.7   51.2   56.5
+universal8     as run                100.0   66.4   79.5   78.9
+vocab_llm      as run                 62.0   37.5   46.4   44.0
+zeroshot_llm   as run                 57.0   32.9   40.9   47.0
+zeroshot_llm   strict                 44.4   32.9   37.4   47.0
+diagnostic     oracle-55             100.0   76.5   86.4   86.2
+diagnostic     reference lists       100.0   96.3   98.0   90.8
+diagnostic     universal + keyword    99.5   84.8   91.3   89.0
+
+A minus B, points: diff [95% CI over crises] [95% CI over categories]; crises ahead/level/behind; categories; TOST p (+-3)
+crisisadapt [fixed layers] - universal8 [as run]
+   f1      +0.2 [ -1.7,  +2.0] [ -6.1,  +5.7]  crises 42/0/64  cats 4/0/13  TOST p=0.002  (Wilcoxon p=7.2e-01)
+   ndcg    +2.0 [ +0.3,  +3.6] [ -3.4,  +6.8]  crises 57/0/49  cats 5/0/12  TOST p=0.109  (Wilcoxon p=2.0e-02)
+   r      +10.1 [ +8.5, +11.7] [ +4.8, +14.8]  crises 76/30/0  cats 8/9/0  TOST p=1.000  (Wilcoxon p=2.7e-14)
+   p      -16.3 [-18.2, -14.3] [-22.6, -10.3]  crises 0/18/88  cats 0/1/16  TOST p=1.000  (Wilcoxon p=1.6e-16)
+crisisadapt [fixed layers] - fema7 [as run]
+   f1      +6.5 [ +4.6,  +8.3] [ +0.2, +11.8]  crises 72/0/34  cats 7/0/10  TOST p=1.000  (Wilcoxon p=8.8e-10)
+   ndcg    +8.3 [ +6.6,  +9.9] [ +3.0, +13.1]  crises 80/0/26  cats 8/0/9  TOST p=1.000  (Wilcoxon p=1.0e-12)
+   r      +18.4 [+16.9, +19.9] [+13.2, +23.0]  crises 106/0/0  cats 17/0/0  TOST p=1.000  (Wilcoxon p=3.3e-19)
+   p      -16.3 [-18.2, -14.3] [-22.7, -10.5]  crises 0/18/88  cats 0/1/16  TOST p=1.000  (Wilcoxon p=1.6e-16)
+universal8 [as run] - fema7 [as run]
+   f1      +6.3 [ +6.3,  +6.3] [ +6.2,  +6.4]  crises 106/0/0  cats 17/0/0  TOST p=1.000  (Wilcoxon p=8.9e-20)
+   ndcg    +6.3 [ +6.1,  +6.5] [ +6.0,  +6.6]  crises 106/0/0  cats 17/0/0  TOST p=1.000  (Wilcoxon p=4.0e-19)
+   r       +8.3 [ +8.1,  +8.5] [ +8.0,  +8.9]  crises 106/0/0  cats 17/0/0  TOST p=1.000  (Wilcoxon p=8.9e-20)
+   p       +0.0 on every crisis
+crisisadapt [as run] - universal8 [as run]
+   f1     -12.0 [-13.7, -10.3] [-17.4,  -7.7]  crises 4/0/102  cats 0/0/17  TOST p=1.000  (Wilcoxon p=3.5e-18)
+   ndcg    -4.7 [ -6.2,  -3.1] [ -9.4,  -0.6]  crises 32/0/74  cats 4/0/13  TOST p=0.983  (Wilcoxon p=4.9e-07)
+   r      +10.1 [ +8.5, +11.7] [ +4.7, +14.9]  crises 76/30/0  cats 8/9/0  TOST p=1.000  (Wilcoxon p=2.7e-14)
+   p      -39.1 [-40.5, -37.7] [-43.1, -35.7]  crises 0/0/106  cats 0/0/17  TOST p=1.000  (Wilcoxon p=3.8e-19)
+crisisadapt [as run] - fema7 [as run]
+   f1      -5.7 [ -7.4,  -4.0] [-11.1,  -1.4]  crises 30/1/75  cats 4/0/13  TOST p=0.999  (Wilcoxon p=7.1e-08)
+   ndcg    +1.6 [ +0.1,  +3.1] [ -3.2,  +5.7]  crises 58/0/48  cats 4/0/13  TOST p=0.038  (Wilcoxon p=6.6e-02)
+   r      +18.4 [+16.9, +19.9] [+13.4, +23.0]  crises 106/0/0  cats 17/0/0  TOST p=1.000  (Wilcoxon p=3.3e-19)
+   p      -39.1 [-40.5, -37.7] [-43.2, -35.7]  crises 0/0/106  cats 0/0/17  TOST p=1.000  (Wilcoxon p=3.8e-19)
+crisisadapt [top 10] - universal8 [as run]
+   f1     -15.2 [-17.1, -13.3] [-21.1, -10.5]  crises 5/0/101  cats 0/0/17  TOST p=1.000  (Wilcoxon p=2.0e-18)
+   ndcg    -4.7 [ -6.3,  -3.1] [ -9.5,  -0.8]  crises 32/0/74  cats 4/0/13  TOST p=0.983  (Wilcoxon p=4.9e-07)
+   r       -7.5 [ -9.3,  -5.8] [-12.9,  -3.4]  crises 18/21/67  cats 1/0/16  TOST p=1.000  (Wilcoxon p=8.3e-12)
+   p      -28.6 [-30.5, -26.6] [-34.6, -23.6]  crises 0/1/105  cats 0/0/17  TOST p=1.000  (Wilcoxon p=4.3e-19)
+crisisadapt [layer order] - crisisadapt [as run]
+   f1      +0.0 on every crisis
+   ndcg   +11.9 [+11.1, +12.7] [+10.0, +13.5]  crises 106/0/0  cats 17/0/0  TOST p=1.000  (Wilcoxon p=4.0e-19)
+   r       +0.0 on every crisis
+   p       +0.0 on every crisis
+crisisadapt [layer order] - universal8 [as run]
+   f1     -12.0 [-13.7, -10.3] [-17.5,  -7.7]  crises 4/0/102  cats 0/0/17  TOST p=1.000  (Wilcoxon p=3.5e-18)
+   ndcg    +7.2 [ +6.2,  +8.2] [ +3.8,  +9.6]  crises 76/30/0  cats 8/9/0  TOST p=1.000  (Wilcoxon p=3.6e-14)
+   r      +10.1 [ +8.6, +11.7] [ +4.7, +14.9]  crises 76/30/0  cats 8/9/0  TOST p=1.000  (Wilcoxon p=2.7e-14)
+   p      -39.1 [-40.5, -37.7] [-43.1, -35.8]  crises 0/0/106  cats 0/0/17  TOST p=1.000  (Wilcoxon p=3.8e-19)
+crisisadapt [as run] - crisisadapt [fixed layers]
+   f1     -12.1 [-12.7, -11.6] [-13.5, -10.9]  crises 0/0/106  cats 0/0/17  TOST p=1.000  (Wilcoxon p=3.9e-19)
+   ndcg    -6.7 [ -7.3,  -6.0] [ -7.6,  -5.7]  crises 0/2/104  cats 0/0/17  TOST p=1.000  (Wilcoxon p=8.5e-19)
+   r       +0.0 on every crisis
+   p      -22.8 [-23.8, -21.8] [-25.5, -20.3]  crises 0/0/106  cats 0/0/17  TOST p=1.000  (Wilcoxon p=3.9e-19)
+crisisadapt [as run] - vocab_llm [as run]
+   f1     +21.2 [+19.2, +23.0] [+16.3, +25.1]  crises 105/0/1  cats 17/0/0  TOST p=1.000  (Wilcoxon p=4.3e-19)
+   ndcg   +30.3 [+28.1, +32.4] [+25.7, +35.0]  crises 106/0/0  cats 17/0/0  TOST p=1.000  (Wilcoxon p=4.0e-19)
+   r      +39.0 [+37.4, +40.6] [+34.6, +42.8]  crises 106/0/0  cats 17/0/0  TOST p=1.000  (Wilcoxon p=3.9e-19)
+   p       -1.1 [ -3.4,  +1.3] [ -5.8,  +2.8]  crises 45/4/57  cats 7/0/10  TOST p=0.053  (Wilcoxon p=4.0e-01)
+crisisadapt [fixed layers] - vocab_llm [as run]
+   f1     +33.3 [+31.4, +35.2] [+28.1, +37.9]  crises 106/0/0  cats 17/0/0  TOST p=1.000  (Wilcoxon p=4.0e-19)
+   ndcg   +36.9 [+34.7, +39.2] [+31.7, +42.4]  crises 106/0/0  cats 17/0/0  TOST p=1.000  (Wilcoxon p=4.0e-19)
+   r      +39.0 [+37.4, +40.6] [+34.5, +42.9]  crises 106/0/0  cats 17/0/0  TOST p=1.000  (Wilcoxon p=3.9e-19)
+   p      +21.8 [+19.3, +24.2] [+15.5, +27.1]  crises 102/0/4  cats 17/0/0  TOST p=1.000  (Wilcoxon p=2.1e-18)
+vocab_llm [as run] - universal8 [as run]
+   f1     -33.1 [-35.0, -31.3] [-38.3, -29.4]  crises 0/0/106  cats 0/0/17  TOST p=1.000  (Wilcoxon p=4.0e-19)
+   ndcg   -35.0 [-37.1, -32.8] [-39.4, -31.7]  crises 0/0/106  cats 0/0/17  TOST p=1.000  (Wilcoxon p=4.0e-19)
+   r      -28.9 [-30.7, -27.1] [-33.8, -25.4]  crises 0/0/106  cats 0/0/17  TOST p=1.000  (Wilcoxon p=3.9e-19)
+   p      -38.0 [-40.3, -35.8] [-43.3, -33.9]  crises 0/1/105  cats 0/0/17  TOST p=1.000  (Wilcoxon p=5.8e-19)
+crisisadapt [as run] - cot_llm [as run]
+   f1      +7.1 [ +5.3,  +9.0] [ +2.7, +11.0]  crises 77/0/29  cats 12/0/5  TOST p=1.000  (Wilcoxon p=2.3e-09)
+   ndcg    -3.1 [ -4.8,  -1.4] [ -7.3,  +0.4]  crises 44/0/62  cats 5/0/12  TOST p=0.557  (Wilcoxon p=1.5e-03)
+   r      +10.3 [ +8.2, +12.4] [ +5.8, +14.1]  crises 84/3/19  cats 15/0/2  TOST p=1.000  (Wilcoxon p=4.6e-13)
+   p       +4.4 [ +2.6,  +6.3] [ -0.1,  +8.6]  crises 67/0/39  cats 10/0/7  TOST p=0.925  (Wilcoxon p=7.7e-05)
+crisisadapt [as run] - cot_llm [strict]
+   f1     +12.1 [+10.3, +13.8] [ +7.9, +15.7]  crises 94/0/12  cats 15/0/2  TOST p=1.000  (Wilcoxon p=9.8e-17)
+   ndcg    -3.1 [ -4.9,  -1.4] [ -7.2,  +0.4]  crises 44/0/62  cats 5/0/12  TOST p=0.557  (Wilcoxon p=1.5e-03)
+   r      +10.3 [ +8.2, +12.3] [ +5.8, +14.1]  crises 84/3/19  cats 15/0/2  TOST p=1.000  (Wilcoxon p=4.6e-13)
+   p      +12.5 [+10.8, +14.2] [ +8.2, +16.1]  crises 95/0/11  cats 15/0/2  TOST p=1.000  (Wilcoxon p=4.1e-17)
+crisisadapt [as run] - zeroshot_llm [strict]
+   f1     +30.1 [+28.2, +31.9] [+27.1, +33.0]  crises 106/0/0  cats 17/0/0  TOST p=1.000  (Wilcoxon p=4.0e-19)
+   ndcg   +27.3 [+25.0, +29.5] [+23.0, +31.0]  crises 103/0/3  cats 17/0/0  TOST p=1.000  (Wilcoxon p=4.7e-19)
+   r      +43.6 [+41.7, +45.5] [+40.3, +47.2]  crises 106/0/0  cats 17/0/0  TOST p=1.000  (Wilcoxon p=3.9e-19)
+   p      +16.5 [+14.3, +18.7] [+12.4, +20.0]  crises 99/0/7  cats 16/0/1  TOST p=1.000  (Wilcoxon p=3.9e-17)
+crisisadapt [as run] - rag_llm [strict]
+   f1     +41.1 [+39.0, +43.1] [+36.6, +44.8]  crises 106/0/0  cats 17/0/0  TOST p=1.000  (Wilcoxon p=4.0e-19)
+   ndcg   +38.7 [+35.5, +41.8] [+31.3, +45.4]  crises 104/0/2  cats 17/0/0  TOST p=1.000  (Wilcoxon p=5.3e-19)
+   r      +52.7 [+50.4, +55.1] [+47.8, +57.5]  crises 106/0/0  cats 17/0/0  TOST p=1.000  (Wilcoxon p=3.9e-19)
+   p      +30.5 [+28.1, +32.8] [+25.6, +34.8]  crises 104/0/2  cats 17/0/0  TOST p=1.000  (Wilcoxon p=4.6e-19)
+vocab_llm [as run] - cot_llm [as run]
+   f1     -14.0 [-16.7, -11.3] [-20.5,  -7.6]  crises 16/0/90  cats 1/0/16  TOST p=1.000  (Wilcoxon p=2.8e-14)
+   ndcg   -33.4 [-36.1, -30.7] [-38.3, -28.7]  crises 0/0/106  cats 0/0/17  TOST p=1.000  (Wilcoxon p=4.0e-19)
+   r      -28.7 [-31.3, -26.0] [-34.4, -23.2]  crises 1/2/103  cats 0/0/17  TOST p=1.000  (Wilcoxon p=9.0e-19)
+   p       +5.5 [ +2.4,  +8.5] [ -1.6, +12.4]  crises 71/0/35  cats 10/0/7  TOST p=0.942  (Wilcoxon p=5.8e-04)
+cot_llm [as run] - fema7 [as run]
+   f1     -12.8 [-14.6, -11.1] [-17.4,  -9.4]  crises 6/0/100  cats 0/0/17  TOST p=1.000  (Wilcoxon p=2.0e-18)
+   ndcg    +4.7 [ +3.4,  +6.0] [ +2.3,  +6.6]  crises 82/0/24  cats 14/0/3  TOST p=0.995  (Wilcoxon p=2.3e-10)
+   r       +8.1 [ +6.3,  +9.9] [ +4.4, +11.1]  crises 86/7/13  cats 15/0/2  TOST p=1.000  (Wilcoxon p=1.9e-11)
+   p      -43.5 [-44.9, -42.1] [-47.3, -40.5]  crises 0/0/106  cats 0/0/17  TOST p=1.000  (Wilcoxon p=4.0e-19)
+cot_llm [as run] - universal8 [as run]
+   f1     -19.1 [-20.8, -17.3] [-23.8, -15.5]  crises 0/0/106  cats 0/0/17  TOST p=1.000  (Wilcoxon p=4.0e-19)
+   ndcg    -1.6 [ -2.9,  -0.4] [ -4.2,  +0.5]  crises 42/7/57  cats 4/0/13  TOST p=0.015  (Wilcoxon p=3.9e-02)
+   r       -0.2 [ -2.0,  +1.6] [ -4.2,  +2.9]  crises 53/7/46  cats 5/0/12  TOST p=0.002  (Wilcoxon p=8.6e-01)
+   p      -43.5 [-45.0, -42.1] [-47.3, -40.5]  crises 0/0/106  cats 0/0/17  TOST p=1.000  (Wilcoxon p=4.0e-19)
+rag_llm [as run] - cot_llm [as run]
+   f1     -29.6 [-31.8, -27.4] [-33.2, -26.6]  crises 0/0/106  cats 0/0/17  TOST p=1.000  (Wilcoxon p=4.0e-19)
+   ndcg   -41.8 [-45.0, -38.7] [-48.6, -36.1]  crises 1/0/105  cats 0/0/17  TOST p=1.000  (Wilcoxon p=4.3e-19)
+   r      -42.4 [-45.0, -39.9] [-46.8, -39.2]  crises 0/0/106  cats 0/0/17  TOST p=1.000  (Wilcoxon p=3.9e-19)
+   p      -10.9 [-13.6,  -8.1] [-16.5,  -6.4]  crises 21/0/85  cats 2/0/15  TOST p=1.000  (Wilcoxon p=1.5e-10)
+
+recall on the reference's type-shared items (96 crises have some)
+   cot_llm        as run                18.5
+   cot_llm        strict                18.5
+   crisisadapt    as run                34.6
+   crisisadapt    fixed layers          34.6
+   crisisadapt    layer order           34.6
+   crisisadapt    mapped only           38.1
+   crisisadapt    names mapped          40.7
+   crisisadapt    top 10                33.3
+   fema7          as run                 0.0
+   keyword        as run                61.7
+   rag_llm        as run                20.6
+   rag_llm        strict                20.6
+   tfidf          as run                 0.0
+   universal8     as run                 0.0
+   vocab_llm      as run                12.0
+   zeroshot_llm   as run                23.1
+   zeroshot_llm   strict                23.1
+   diagnostic     oracle-55             34.6
+   diagnostic     reference lists      100.0
+   diagnostic     universal + keyword   61.7
+
+written eval/results_v4/analysis/stats_7b_one_per_event.json

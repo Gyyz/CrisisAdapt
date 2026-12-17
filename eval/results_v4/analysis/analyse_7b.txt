@@ -1,0 +1,69 @@
+Qwen2.5-7B-Instruct.json: n=120 seed=1 model=Qwen/Qwen2.5-7B-Instruct wall=1465s failed=0
+Qwen2.5-7B-Instruct_seed2.json: n=120 seed=2 model=Qwen/Qwen2.5-7B-Instruct wall=1456s failed=0
+Qwen2.5-7B-Instruct_seed3.json: n=120 seed=3 model=Qwen/Qwen2.5-7B-Instruct wall=1448s failed=0
+
+system         view                     P            R           F1      NDCG@10  items
+cot_llm        as run            57.3±0.4     67.0±0.8     61.2±0.6     78.3±0.5   14.2
+cot_llm        strict            49.1±0.4     67.0±0.8     56.2±0.6     78.3±0.5   16.6
+crisisadapt    as run            60.6±0.2     76.2±0.0     67.2±0.1     74.3±0.2   15.4
+crisisadapt    fixed layers      82.9±0.0     76.2±0.0     79.1±0.0     80.6±0.1   11.2
+crisisadapt    layer order       60.6±0.2     76.2±0.0     67.2±0.1     86.3±0.0   15.4
+crisisadapt    mapped only       74.4±0.3     77.2±0.1     75.4±0.2     78.9±0.5   12.8
+crisisadapt    names mapped      85.8±0.3     78.3±0.1     81.5±0.2     85.5±0.3   11.2
+crisisadapt    top 10            70.9±0.3     58.2±0.3     63.7±0.3     74.3±0.2   10.0
+fema7          as run           100.0±0.0     57.9±0.0     73.0±0.0     72.9±0.0    7.0
+keyword        as run            99.3±0.0     51.6±0.0     67.6±0.0     73.1±0.0    6.4
+rag_llm        as run            47.0±1.4     24.6±1.0     31.8±1.2     36.7±0.9    6.4
+rag_llm        strict            31.5±0.6     24.6±1.0     27.3±0.8     36.7±0.9    9.8
+tfidf          as run           100.0±0.0     34.4±0.0     50.9±0.0     56.5±0.0    4.2
+universal8     as run           100.0±0.0     66.1±0.0     79.3±0.0     79.1±0.0    8.0
+vocab_llm      as run            61.8±0.5     37.1±0.7     46.0±0.6     44.1±0.7    7.3
+zeroshot_llm   as run            57.7±1.9     32.9±0.3     41.1±0.7     47.2±0.4    7.1
+zeroshot_llm   strict            44.8±0.8     32.9±0.3     37.5±0.5     47.2±0.4    9.0
+
+paired differences (A minus B, points; Wilcoxon signed-rank p)
+crisisadapt [as run] vs fema7 [as run]:  f1 -5.8 (p=3.9e-09)  ndcg +1.4 (p=1.2e-01)  r +18.4 (p=1.5e-21)  p -39.4 (p=1.9e-21)
+crisisadapt [top 10] vs fema7 [as run]:  f1 -9.3 (p=1.2e-13)  ndcg +1.4 (p=1.2e-01)  r +0.4 (p=6.2e-01)  p -29.1 (p=2.0e-21)
+crisisadapt [fixed layers] vs fema7 [as run]:  f1 +6.1 (p=5.5e-10)  ndcg +7.8 (p=1.4e-12)  r +18.4 (p=1.5e-21)  p -17.1 (p=2.5e-18)
+crisisadapt [as run] vs cot_llm [as run]:  f1 +6.0 (p=9.3e-08)  ndcg -4.0 (p=7.3e-05)  r +9.2 (p=6.3e-12)  p +3.3 (p=1.4e-03)
+crisisadapt [as run] vs cot_llm [strict]:  f1 +11.0 (p=1.5e-16)  ndcg -4.0 (p=7.3e-05)  r +9.2 (p=6.3e-12)  p +11.5 (p=1.9e-17)
+crisisadapt [mapped only] vs cot_llm [as run]:  f1 +14.2 (p=4.1e-18)  ndcg +0.6 (p=4.1e-01)  r +10.2 (p=1.4e-13)  p +17.1 (p=4.4e-19)
+crisisadapt [as run] vs zeroshot_llm [strict]:  f1 +29.7 (p=2.0e-21)  ndcg +27.0 (p=2.5e-21)  r +43.4 (p=1.9e-21)  p +15.7 (p=9.2e-18)
+crisisadapt [as run] vs rag_llm [strict]:  f1 +39.9 (p=2.0e-21)  ndcg +37.6 (p=2.6e-21)  r +51.6 (p=1.9e-21)  p +29.0 (p=4.2e-21)
+crisisadapt [mapped only] vs rag_llm [as run]:  f1 +43.6 (p=2.0e-21)  ndcg +42.2 (p=2.3e-21)  r +52.6 (p=2.0e-21)  p +27.4 (p=9.5e-19)
+crisisadapt [mapped only] vs zeroshot_llm [as run]:  f1 +34.3 (p=2.0e-21)  ndcg +31.6 (p=2.4e-21)  r +44.4 (p=2.0e-21)  p +16.8 (p=1.1e-14)
+cot_llm [as run] vs fema7 [as run]:  f1 -11.8 (p=7.1e-19)  ndcg +5.4 (p=4.6e-12)  r +9.2 (p=3.6e-13)  p -42.7 (p=2.0e-21)
+rag_llm [as run] vs cot_llm [as run]:  f1 -29.4 (p=2.0e-21)  ndcg -41.6 (p=2.1e-21)  r -42.4 (p=2.0e-21)  p -10.2 (p=2.1e-10)
+crisisadapt [as run] vs universal8 [as run]:  f1 -12.1 (p=6.8e-20)  ndcg -4.9 (p=4.2e-08)  r +10.1 (p=2.5e-16)  p -39.4 (p=1.9e-21)
+crisisadapt [fixed layers] vs universal8 [as run]:  f1 -0.2 (p=4.1e-01)  ndcg +1.5 (p=8.2e-02)  r +10.1 (p=2.5e-16)  p -17.1 (p=2.5e-18)
+crisisadapt [top 10] vs universal8 [as run]:  f1 -15.6 (p=2.9e-20)  ndcg -4.9 (p=4.2e-08)  r -7.9 (p=2.7e-13)  p -29.1 (p=2.0e-21)
+universal8 [as run] vs fema7 [as run]:  f1 +6.3 (p=3.6e-22)  ndcg +6.3 (p=2.0e-21)  r +8.3 (p=3.6e-22)  p +0.0
+crisisadapt [layer order] vs crisisadapt [as run]:  f1 +0.0  ndcg +12.0 (p=2.0e-21)  r +0.0  p +0.0
+crisisadapt [names mapped] vs crisisadapt [as run]:  f1 +14.3 (p=2.2e-21)  ndcg +11.2 (p=1.0e-20)  r +2.0 (p=1.7e-04)  p +25.2 (p=2.0e-21)
+crisisadapt [as run] vs vocab_llm [as run]:  f1 +21.2 (p=2.1e-21)  ndcg +30.1 (p=2.0e-21)  r +39.1 (p=1.9e-21)  p -1.2 (p=2.8e-01)
+crisisadapt [fixed layers] vs vocab_llm [as run]:  f1 +33.1 (p=2.0e-21)  ndcg +36.5 (p=2.0e-21)  r +39.1 (p=1.9e-21)  p +21.1 (p=1.8e-20)
+vocab_llm [as run] vs cot_llm [as run]:  f1 -15.2 (p=7.5e-17)  ndcg -34.1 (p=2.0e-21)  r -29.9 (p=4.4e-21)  p +4.5 (p=2.1e-03)
+vocab_llm [as run] vs universal8 [as run]:  f1 -33.3 (p=2.0e-21)  ndcg -35.0 (p=2.0e-21)  r -29.0 (p=1.9e-21)  p -38.2 (p=2.8e-21)
+
+per crisis (mean over runs)
+ Qwen2.5-7B-Instruct.json: layers universal=8.0 type_shared=3.2 crisis_specific=3.9 gap=0.3 | ranked by model 5.9 of 15.4 | stages {'discoverer': {'llm': 120}, 'gap_detector': {'llm': 27, 'none': 93}, 'differentiator': {'llm': 120}, 'prioritizer': {'llm': 120}}
+   heading-like model items dropped: 0 (in 0 crises)
+   seconds: crisisadapt=56.1 zeroshot_llm=7.0 cot_llm=23.4 rag_llm=7.6 vocab_llm=1.2 fema7=0.0 tfidf=0.0 keyword=0.0 universal8=0.0
+   zeroshot_llm: kept 7.2, unmapped 1.8, empty 0, errors 0, parse {'json': 120}
+   cot_llm: kept 14.3, unmapped 2.4, empty 0, errors 0, parse {'json': 120}
+   rag_llm: kept 6.3, unmapped 3.3, empty 0, errors 0, parse {'json': 120}
+   vocab_llm: kept 7.2, unmapped 0.0, empty 0, errors 0, parse {'json': 120}
+ Qwen2.5-7B-Instruct_seed2.json: layers universal=8.0 type_shared=3.2 crisis_specific=3.9 gap=0.3 | ranked by model 5.6 of 15.4 | stages {'discoverer': {'llm': 120}, 'gap_detector': {'llm': 33, 'none': 87}, 'differentiator': {'llm': 120}, 'prioritizer': {'llm': 120}}
+   heading-like model items dropped: 0 (in 0 crises)
+   seconds: crisisadapt=55.0 zeroshot_llm=7.0 cot_llm=23.6 rag_llm=8.1 vocab_llm=1.2 fema7=0.0 tfidf=0.0 keyword=0.0 universal8=0.0
+   zeroshot_llm: kept 7.1, unmapped 2.0, empty 0, errors 0, parse {'json': 120}
+   cot_llm: kept 14.3, unmapped 2.4, empty 0, errors 0, parse {'json': 120}
+   rag_llm: kept 6.6, unmapped 3.5, empty 0, errors 0, parse {'json': 120}
+   vocab_llm: kept 7.3, unmapped 0.0, empty 0, errors 0, parse {'json': 120}
+ Qwen2.5-7B-Instruct_seed3.json: layers universal=8.0 type_shared=3.2 crisis_specific=3.9 gap=0.2 | ranked by model 6.1 of 15.4 | stages {'discoverer': {'llm': 120}, 'gap_detector': {'llm': 24, 'none': 96}, 'differentiator': {'llm': 120}, 'prioritizer': {'llm': 120}}
+   heading-like model items dropped: 0 (in 0 crises)
+   seconds: crisisadapt=54.5 zeroshot_llm=6.8 cot_llm=22.9 rag_llm=7.5 vocab_llm=1.2 fema7=0.0 tfidf=0.0 keyword=0.0 universal8=0.0
+   zeroshot_llm: kept 7.0, unmapped 1.9, empty 0, errors 0, parse {'json': 120}
+   cot_llm: kept 14.1, unmapped 2.4, empty 0, errors 0, parse {'json': 120}
+   rag_llm: kept 6.4, unmapped 3.2, empty 0, errors 0, parse {'json': 120}
+   vocab_llm: kept 7.4, unmapped 0.0, empty 0, errors 0, parse {'json': 120}

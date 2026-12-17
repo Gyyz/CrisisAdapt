@@ -1,0 +1,21 @@
+# Web demo and pipeline
+flask>=2.2
+requests>=2.31
+python-dateutil>=2.8
+
+# Evaluation statistics (experiments/postreview/analyse_online_eval.py, stats_online_eval.py,
+# summarise_models.py) and the dataset export (scripts/export_dataset.py)
+numpy>=1.24
+scipy>=1.10
+pandas>=1.5
+pyarrow>=14.0
+
+# Tests
+pytest>=7
+
+# Optional: enables SIMILARITY_BACKEND=hybrid (BM25 + dense + RRF).
+# Without these, the hybrid backend falls back to TF-IDF for the sparse
+# channel and skips the dense channel entirely (still correct, just
+# weaker). See core/retrieval_hybrid.py. Not used for the paper's numbers.
+# rank_bm25>=0.2.2
+# sentence-transformers>=2.7.0

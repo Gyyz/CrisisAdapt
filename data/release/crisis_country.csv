@@ -1,0 +1,1109 @@
+id,crisis_id,iso3,country_name,role
+1,1,BGD,Bangladesh,primary
+2,1,PAK,Pakistan,affected
+3,2,AUS,Australia,primary
+4,3,BGD,Bangladesh,primary
+5,4,BGD,Bangladesh,primary
+6,4,IND,India,affected
+7,5,IND,India,primary
+8,6,MOZ,Mozambique,primary
+9,6,ZWE,Zimbabwe,affected
+10,6,ZAF,South Africa,affected
+11,6,MWI,Malawi,affected
+12,6,BWA,Botswana,affected
+13,7,SLB,Solomon Islands,primary
+14,7,VUT,Vanuatu,affected
+15,7,TUV,Tuvalu,affected
+16,8,IND,India,primary
+17,8,BGD,Bangladesh,affected
+18,8,THA,Thailand,affected
+19,8,MMR,Myanmar,affected
+20,8,MYS,Malaysia,affected
+21,9,BGD,Bangladesh,primary
+22,9,IND,India,affected
+23,10,BGD,Bangladesh,primary
+24,10,IND,India,affected
+25,11,,Samoa,primary
+26,11,,American Samoa,affected
+27,12,TON,Tonga,primary
+28,13,IND,India,primary
+29,14,AUS,Australia,primary
+30,15,VUT,Vanuatu,primary
+31,15,FJI,Fiji,affected
+32,15,,Kiribati,affected
+33,15,TUV,Tuvalu,affected
+34,16,VUT,Vanuatu,primary
+35,16,SLB,Solomon Islands,affected
+36,16,FJI,Fiji,affected
+37,17,FJI,Fiji,primary
+38,17,TON,Tonga,affected
+39,17,,Samoa,affected
+40,18,FJI,Fiji,primary
+41,18,TON,Tonga,affected
+42,19,AUS,Australia,primary
+43,20,AUS,Australia,primary
+44,21,MOZ,Mozambique,primary
+45,21,ZWE,Zimbabwe,affected
+46,21,MWI,Malawi,affected
+47,21,MDG,Madagascar,affected
+48,22,IND,India,primary
+49,22,BGD,Bangladesh,affected
+50,23,USA,United States,primary
+51,24,ITA,Italy,primary
+52,25,USA,United States,primary
+53,26,USA,United States,primary
+54,27,CHN,China,primary
+55,28,USA,United States,primary
+56,29,IND,India,primary
+57,30,LAO,Laos,primary
+58,31,USA,USA,primary
+59,32,SOM,Somalia,primary
+60,32,ETH,Ethiopia,affected
+61,32,KEN,Kenya,affected
+62,32,UGA,Uganda,affected
+63,33,NER,Niger,primary
+64,33,MLI,Mali,affected
+65,33,,Mauritania,affected
+66,33,SEN,Senegal,affected
+67,34,SOM,Somalia,primary
+68,34,KEN,Kenya,affected
+69,34,ETH,Ethiopia,affected
+70,34,UGA,Uganda,affected
+71,35,,Mauritania,primary
+72,35,MLI,Mali,affected
+73,35,NER,Niger,affected
+74,35,SEN,Senegal,affected
+75,35,,Chad,affected
+76,36,IND,India,primary
+77,37,ETH,Ethiopia,primary
+78,38,ETH,Ethiopia,primary
+79,38,KEN,Kenya,affected
+80,38,SOM,Somalia,affected
+81,39,AUS,Australia,primary
+82,40,MWI,Malawi,primary
+83,40,ZMB,Zambia,affected
+84,40,ZWE,Zimbabwe,affected
+85,41,ZWE,Zimbabwe,primary
+86,41,BWA,Botswana,affected
+87,41,,Namibia,affected
+88,41,ZAF,South Africa,affected
+89,41,,Lesotho,affected
+90,42,ZWE,Zimbabwe,primary
+91,42,ZAF,South Africa,affected
+92,42,BWA,Botswana,affected
+93,42,,Namibia,affected
+94,43,MDG,Madagascar,primary
+95,44,AFG,Afghanistan,primary
+96,45,PAK,Pakistan,primary
+97,46,ECU,Ecuador,primary
+98,46,COL,Colombia,affected
+99,47,USA,USA,primary
+100,48,CHL,Chile,primary
+101,49,JPN,Japan,primary
+102,50,NZL,New Zealand,primary
+103,51,ARG,Argentina,primary
+104,52,CHL,Chile,primary
+105,52,PER,Peru,affected
+106,53,TUR,Turkey,primary
+107,54,PER,Peru,primary
+108,55,CHN,China,primary
+109,56,CHN,China,primary
+110,57,IRN,Iran,primary
+111,58,MEX,Mexico,primary
+112,59,ARM,Armenia,primary
+113,60,IRN,Iran,primary
+114,61,EGY,Egypt,primary
+115,62,IND,India,primary
+116,63,JPN,Japan,primary
+117,64,JPN,Japan,primary
+118,65,RUS,Russia,primary
+119,66,IRN,Iran,primary
+120,67,ITA,Italy,primary
+121,68,AFG,Afghanistan,primary
+122,69,TUR,Turkey,primary
+123,70,GRC,Greece,primary
+124,71,SLV,El Salvador,primary
+125,72,IND,India,primary
+126,73,AFG,Afghanistan,primary
+127,74,DZA,Algeria,primary
+128,75,IRN,Iran,primary
+129,76,MAR,Morocco,primary
+130,77,IND,India,primary
+131,78,IDN,Indonesia,primary
+132,79,IDN,Indonesia,primary
+133,80,PAK,Pakistan,primary
+134,80,IND,India,affected
+135,81,IDN,Indonesia,primary
+136,82,IDN,Indonesia,primary
+137,83,JPN,Japan,primary
+138,84,JPN,Japan,primary
+139,85,JPN,Japan,primary
+140,86,PER,Peru,primary
+141,87,IDN,Indonesia,primary
+142,88,CHN,China,primary
+143,89,CHN,China,primary
+144,90,IDN,Indonesia,primary
+145,91,ITA,Italy,primary
+146,92,ITA,Italy,primary
+147,93,HTI,Haiti,primary
+148,94,CHL,Chile,primary
+149,95,MEX,Mexico,primary
+150,95,USA,United States,affected
+151,96,NZL,New Zealand,primary
+152,97,NZL,New Zealand,primary
+153,98,NZL,New Zealand,primary
+154,99,NZL,New Zealand,primary
+155,100,JPN,Japan,primary
+156,101,IDN,Indonesia,primary
+157,102,IDN,Indonesia,primary
+158,102,THA,Thailand,affected
+159,102,IND,India,affected
+160,102,BGD,Bangladesh,affected
+161,103,PHL,Philippines,primary
+162,104,PAK,Pakistan,primary
+163,105,PHL,Philippines,primary
+164,106,CHL,Chile,primary
+165,106,PER,Peru,affected
+166,107,NPL,Nepal,primary
+167,108,CHN,China,primary
+168,109,USA,USA,primary
+169,110,NPL,Nepal,primary
+170,111,NPL,Nepal,primary
+171,112,CHL,Chile,primary
+172,113,JPN,Japan,primary
+173,114,JPN,Japan,primary
+174,115,ECU,Ecuador,primary
+175,116,ITA,Italy,primary
+176,117,ITA,Italy,primary
+177,118,MEX,Mexico,primary
+178,119,MEX,Mexico,primary
+179,120,,Hawaii,primary
+180,121,IDN,Indonesia,primary
+181,122,IDN,Indonesia,primary
+182,123,IDN,Indonesia,primary
+183,124,IDN,Indonesia,primary
+184,125,IDN,Indonesia,primary
+185,126,USA,USA,primary
+186,127,USA,USA,primary
+187,128,PHL,Philippines,primary
+188,129,ALB,Albania,primary
+189,130,TUR,Turkey,primary
+190,131,HRV,Croatia,primary
+191,132,JPN,Japan,primary
+192,133,GRC,Greece,primary
+193,134,JPN,Japan,primary
+194,135,AFG,Afghanistan,primary
+195,136,TUR,Turkey,primary
+196,136,SYR,Syria,affected
+197,137,MAR,Morocco,primary
+198,138,AFG,Afghanistan,primary
+199,139,IND,India,primary
+200,139,IDN,Indonesia,affected
+201,139,,Mauritius,affected
+202,140,,Global,primary
+203,141,HTI,Haiti,primary
+204,142,TUR,Turkey,primary
+205,142,ZAF,South Africa,affected
+206,142,,United Arab Emirates,affected
+207,143,SAU,Saudi Arabia,primary
+208,143,,United Arab Emirates,affected
+209,143,,Qatar,affected
+210,143,JOR,Jordan,affected
+211,144,GIN,Guinea,primary
+212,144,SLE,Sierra Leone,affected
+213,144,LBR,Liberia,affected
+214,144,MLI,Mali,affected
+215,144,NGA,Nigeria,affected
+216,145,BRA,Brazil,primary
+217,145,COL,Colombia,affected
+218,145,HND,Honduras,affected
+219,145,SLV,El Salvador,affected
+220,146,BRA,Brazil,primary
+221,147,MDG,Madagascar,primary
+222,148,IND,India,primary
+223,149,,Democratic Republic of Congo,primary
+224,149,UGA,Uganda,affected
+225,150,IND,India,primary
+226,151,,Samoa,primary
+227,151,TON,Tonga,affected
+228,152,,Democratic Republic of Congo,primary
+229,152,SDN,Sudan,affected
+230,153,,Global,primary
+231,154,CHN,China,primary
+232,155,,Multiple countries,primary
+233,156,CHN,China,primary
+234,156,HKG,Hong Kong,affected
+235,156,VNM,Vietnam,affected
+236,156,,Singapore,affected
+237,156,CAN,Canada,affected
+238,156,THA,Thailand,affected
+239,156,USA,USA,affected
+240,157,USA,USA,primary
+241,158,,Multiple countries,primary
+242,159,,Multiple countries,primary
+243,160,HTI,Haiti,primary
+244,161,YEM,Yemen,primary
+245,162,DEU,Germany,primary
+246,163,DEU,Germany,primary
+247,164,SAU,Saudi Arabia,primary
+248,165,SAU,Saudi Arabia,primary
+249,165,IRN,Iran,affected
+250,165,,United Arab Emirates,affected
+251,166,CHN,China,primary
+252,167,,Multiple countries,primary
+253,168,,Multiple countries,primary
+254,169,SSD,South Sudan,primary
+255,169,MLI,Mali,affected
+256,169,ETH,Ethiopia,affected
+257,170,GIN,Guinea,primary
+258,170,LBR,Liberia,affected
+259,170,SLE,Sierra Leone,affected
+260,171,GIN,Guinea,primary
+261,171,LBR,Liberia,affected
+262,171,SLE,Sierra Leone,affected
+263,172,IND,India,primary
+264,173,THA,Thailand,primary
+265,173,IDN,Indonesia,affected
+266,173,MYS,Malaysia,affected
+267,173,PHL,Philippines,affected
+268,173,VNM,Vietnam,affected
+269,174,BRA,Brazil,primary
+270,174,COL,Colombia,affected
+271,174,SLV,El Salvador,affected
+272,174,PRI,Puerto Rico,affected
+273,174,USA,USA,affected
+274,175,USA,United States,primary
+275,175,CAN,Canada,affected
+276,175,BRA,Brazil,affected
+277,175,MEX,Mexico,affected
+278,176,,Multiple countries,primary
+279,177,KOR,South Korea,primary
+280,178,KOR,South Korea,primary
+281,179,BRA,Brazil,primary
+282,180,YEM,Yemen,primary
+283,181,IND,India,primary
+284,182,CHN,China,primary
+285,183,CHN,China,primary
+286,184,AFG,Afghanistan,primary
+287,184,PAK,Pakistan,affected
+288,185,YEM,Yemen,primary
+289,186,MDG,Madagascar,primary
+290,187,BRA,Brazil,primary
+291,188,NER,Niger,primary
+292,188,NGA,Nigeria,affected
+293,189,NGA,Nigeria,primary
+294,190,COD,Congo,primary
+295,191,COD,Congo,primary
+296,192,COD,Congo,primary
+297,193,COD,Congo,primary
+298,194,,Multiple countries,primary
+299,195,IND,India,primary
+300,196,UGA,Uganda,primary
+301,197,COD,Congo,primary
+302,198,RWA,Rwanda,primary
+303,198,,Democratic Republic of Congo,affected
+304,199,USA,United States,primary
+305,200,USA,United States,primary
+306,201,,Global,primary
+307,202,,Multiple countries,primary
+308,203,,Multiple countries,primary
+309,204,CHN,China,primary
+310,205,IND,India,primary
+311,205,PAK,Pakistan,affected
+312,205,BGD,Bangladesh,affected
+313,206,NGA,Nigeria,primary
+314,206,ETH,Ethiopia,affected
+315,206,ZAF,South Africa,affected
+316,206,KEN,Kenya,affected
+317,207,,Multiple countries,primary
+318,208,,Multiple countries,primary
+319,209,USA,United States,primary
+320,210,BRA,Brazil,primary
+321,210,COL,Colombia,affected
+322,210,MEX,Mexico,affected
+323,210,ARG,Argentina,affected
+324,211,SOM,Somalia,primary
+325,212,CHN,China,primary
+326,213,CHN,China,primary
+327,214,FRA,France,primary
+328,214,BEL,Belgium,affected
+329,215,USA,United States,primary
+330,216,CHN,China,primary
+331,217,CHN,China,primary
+332,218,USA,United States,primary
+333,219,USA,United States,primary
+334,220,GBR,United Kingdom,primary
+335,221,CHN,China,primary
+336,222,CHL,Chile,primary
+337,222,JPN,Japan,affected
+338,222,,Hawaii,affected
+339,223,VNM,Vietnam,primary
+340,224,ITA,Italy,primary
+341,225,BGD,Bangladesh,primary
+342,226,USA,United States,primary
+343,227,BGD,Bangladesh,primary
+344,228,ITA,Italy,primary
+345,229,ITA,Italy,primary
+346,230,ETH,Ethiopia,primary
+347,230,SDN,Sudan,affected
+348,230,SOM,Somalia,affected
+349,231,KOR,South Korea,primary
+350,232,UKR,Ukraine,primary
+351,232,,Belarus,affected
+352,232,RUS,Russia,affected
+353,233,HKG,Hong Kong,primary
+354,234,PHL,Philippines,primary
+355,235,USA,United States,primary
+356,236,IND,India,primary
+357,237,USA,United States,primary
+358,238,NOR,Norway,primary
+359,239,CHN,China,primary
+360,240,BGD,Bangladesh,primary
+361,241,DEU,Germany,primary
+362,241,CZE,Czech Republic,affected
+363,241,AUT,Austria,affected
+364,241,POL,Poland,affected
+365,242,IND,India,primary
+366,243,DEU,Germany,primary
+367,243,CZE,Czech Republic,affected
+368,243,AUT,Austria,affected
+369,243,HUN,Hungary,affected
+370,244,BGD,Bangladesh,primary
+371,245,IND,India,primary
+372,246,BGD,Bangladesh,primary
+373,247,SLE,Sierra Leone,primary
+374,248,CHN,China,primary
+375,249,USA,United States,primary
+376,250,,Samoa,primary
+377,250,TON,Tonga,affected
+378,251,PAK,Pakistan,primary
+379,252,RUS,Russia,primary
+380,253,RUS,Russia,primary
+381,254,CHN,China,primary
+382,255,THA,Thailand,primary
+383,256,IND,India,primary
+384,256,BGD,Bangladesh,affected
+385,257,NPL,Nepal,primary
+386,258,DEU,Germany,primary
+387,258,AUT,Austria,affected
+388,258,HUN,Hungary,affected
+389,258,CZE,Czech Republic,affected
+390,259,DEU,Germany,primary
+391,259,CZE,Czech Republic,affected
+392,259,AUT,Austria,affected
+393,259,POL,Poland,affected
+394,260,IND,India,primary
+395,261,CHN,China,primary
+396,262,MMR,Myanmar,primary
+397,262,THA,Thailand,affected
+398,263,IND,India,primary
+399,264,IND,India,primary
+400,265,CHN,China,primary
+401,266,BGD,Bangladesh,primary
+402,267,BGD,Bangladesh,primary
+403,267,IND,India,affected
+404,268,JPN,Japan,primary
+405,269,NER,Niger,primary
+406,269,MLI,Mali,affected
+407,269,,Burkina Faso,affected
+408,269,SEN,Senegal,affected
+409,270,IND,India,primary
+410,271,USA,United States,primary
+411,272,KEN,Kenya,primary
+412,272,SOM,Somalia,affected
+413,272,UGA,Uganda,affected
+414,272,SSD,South Sudan,affected
+415,273,IRN,Iran,primary
+416,274,SDN,Sudan,primary
+417,274,SSD,South Sudan,affected
+418,274,EGY,Egypt,affected
+419,275,THA,Thailand,primary
+420,275,LAO,Laos,affected
+421,275,MMR,Myanmar,affected
+422,276,BGD,Bangladesh,primary
+423,277,IND,India,primary
+424,277,BGD,Bangladesh,affected
+425,277,PAK,Pakistan,affected
+426,278,JPN,Japan,primary
+427,279,BGD,Bangladesh,primary
+428,280,DEU,Germany,primary
+429,280,BEL,Belgium,affected
+430,281,AUS,Australia,primary
+431,282,PAK,Pakistan,primary
+432,283,BRA,Brazil,primary
+433,284,LBY,Libya,primary
+434,285,GRC,Greece,primary
+435,286,BRA,Brazil,primary
+436,287,USA,United States,primary
+437,287,CAN,Canada,affected
+438,288,FRA,France,primary
+439,288,ITA,Italy,affected
+440,288,ESP,Spain,affected
+441,288,DEU,Germany,affected
+442,288,,UK,affected
+443,288,,Europe,affected
+444,289,FRA,France,primary
+445,289,DEU,Germany,affected
+446,289,ITA,Italy,affected
+447,289,ESP,Spain,affected
+448,290,RUS,Russia,primary
+449,291,RUS,Russia,primary
+450,292,IND,India,primary
+451,293,USA,United States,primary
+452,293,CAN,Canada,affected
+453,294,USA,USA,primary
+454,294,CAN,Canada,affected
+455,295,IND,India,primary
+456,296,USA,USA,primary
+457,297,USA,USA,primary
+458,298,USA,USA,primary
+459,299,USA,USA,primary
+460,300,USA,USA,primary
+461,301,USA,USA,primary
+462,302,,Jamaica,primary
+463,302,,Caribbean Islands,affected
+464,302,MEX,Mexico,affected
+465,302,USA,USA,affected
+466,303,USA,USA,primary
+467,303,PRI,Puerto Rico,affected
+468,303,,US Virgin Islands,affected
+469,303,,Dominica,affected
+470,303,,Guadalupe,affected
+471,303,,Montserrat,affected
+472,304,USA,USA,primary
+473,304,,Bahamas,affected
+474,304,,Turks and Caicos,affected
+475,305,USA,USA,primary
+476,305,COL,Colombia,affected
+477,305,,Jamaica,affected
+478,305,PAN,Panama,affected
+479,306,USA,USA,primary
+480,307,HND,Honduras,primary
+481,307,GTM,Guatemala,affected
+482,307,NIC,Nicaragua,affected
+483,307,SLV,El Salvador,affected
+484,307,,Belize,affected
+485,307,CRI,Costa Rica,affected
+486,307,PAN,Panama,affected
+487,308,USA,USA,primary
+488,309,USA,USA,primary
+489,310,USA,USA,primary
+490,311,USA,USA,primary
+491,312,,Caribbean islands,primary
+492,312,USA,USA,affected
+493,312,COL,Colombia,affected
+494,312,VEN,Venezuela,affected
+495,313,USA,United States,primary
+496,314,USA,United States,primary
+497,314,MEX,Mexico,affected
+498,315,USA,USA,primary
+499,315,MEX,Mexico,affected
+500,315,,Jamaica,affected
+501,315,,Bahamas,affected
+502,315,,Cayman Islands,affected
+503,316,,Caribbean islands,primary
+504,316,USA,USA,affected
+505,316,HTI,Haiti,affected
+506,316,,Jamaica,affected
+507,317,MEX,Mexico,primary
+508,317,GTM,Guatemala,affected
+509,318,USA,USA,primary
+510,318,,Belize,affected
+511,318,MEX,Mexico,affected
+512,319,USA,USA,primary
+513,320,HTI,Haiti,primary
+514,320,,Jamaica,affected
+515,320,,Dominican Republic,affected
+516,320,CUB,Cuba,affected
+517,320,USA,USA,affected
+518,321,USA,United States,primary
+519,322,HTI,Haiti,primary
+520,322,,Jamaica,affected
+521,322,CUB,Cuba,affected
+522,322,,Bahamas,affected
+523,322,USA,USA,affected
+524,322,,Turks and Caicos,affected
+525,323,HTI,Haiti,primary
+526,323,,Jamaica,affected
+527,323,,Dominican Republic,affected
+528,324,USA,United States,primary
+529,325,USA,United States,primary
+530,326,,US Virgin Islands,primary
+531,326,PRI,Puerto Rico,affected
+532,326,,British Virgin Islands,affected
+533,326,,Antigua,affected
+534,326,,Barbuda,affected
+535,327,USA,United States,primary
+536,328,PRI,Puerto Rico,primary
+537,328,,Dominican Republic,affected
+538,328,HTI,Haiti,affected
+539,329,,Bahamas,primary
+540,329,USA,United States,affected
+541,330,USA,United States,primary
+542,331,USA,United States,primary
+543,332,USA,United States,primary
+544,333,GBR,United Kingdom,primary
+545,334,IND,India,primary
+546,335,IND,India,primary
+547,336,UKR,Ukraine,primary
+548,336,RUS,Russia,affected
+549,336,,Belarus,affected
+550,336,,Europe,affected
+551,337,USA,USA,primary
+552,338,USA,United States,primary
+553,339,FRA,France,primary
+554,340,,Ivory Coast,primary
+555,340,SEN,Senegal,affected
+556,341,USA,USA,primary
+557,342,JPN,Japan,primary
+558,343,USA,USA,primary
+559,344,JPN,Japan,primary
+560,345,BGD,Bangladesh,primary
+561,346,BGD,Bangladesh,primary
+562,347,CAN,Canada,primary
+563,348,CHN,China,primary
+564,349,VEN,Venezuela,primary
+565,350,IDN,Indonesia,primary
+566,351,CHN,China,primary
+567,352,CHN,China,primary
+568,353,JPN,Japan,primary
+569,354,,Multiple countries,primary
+570,355,KOR,South Korea,primary
+571,356,,Multiple countries,primary
+572,357,USA,United States,primary
+573,358,,Singapore,primary
+574,359,FRA,France,primary
+575,360,AUS,Australia,primary
+576,361,IND,India,primary
+577,362,GBR,United Kingdom,primary
+578,363,RUS,Russia,primary
+579,364,ESP,Spain,primary
+580,365,IRN,Iran,primary
+581,366,ITA,Italy,primary
+582,367,BRA,Brazil,primary
+583,368,MEX,Mexico,primary
+584,369,NZL,New Zealand,primary
+585,370,ZAF,South Africa,primary
+586,371,IND,India,primary
+587,372,IND,India,primary
+588,373,,Multiple countries,primary
+589,374,THA,Thailand,primary
+590,375,,Multiple countries,primary
+591,376,VNM,Vietnam,primary
+592,377,MMR,Myanmar,primary
+593,378,,Multiple countries,primary
+594,379,,Multiple countries,primary
+595,380,CHN,China,primary
+596,381,CHN,China,primary
+597,382,TWN,Taiwan,primary
+598,383,,Europe,primary
+599,383,,Asia,affected
+600,383,,Africa,affected
+601,384,,Global,primary
+602,385,,Europe,primary
+603,385,,Asia,affected
+604,385,,Americas,affected
+605,386,,Global,primary
+606,387,,Global,primary
+607,388,CHN,China,primary
+608,389,USA,USA,primary
+609,390,IDN,Indonesia,primary
+610,390,THA,Thailand,affected
+611,390,LKA,Sri Lanka,affected
+612,390,IND,India,affected
+613,390,,Maldives,affected
+614,391,IDN,Indonesia,primary
+615,392,JPN,Japan,primary
+616,393,JPN,Japan,primary
+617,394,CHN,China,primary
+618,394,TWN,Taiwan,affected
+619,395,PHL,Philippines,primary
+620,395,TWN,Taiwan,affected
+621,395,CHN,China,affected
+622,396,MMR,Myanmar,primary
+623,397,CHN,China,primary
+624,397,PHL,Philippines,affected
+625,398,PHL,Philippines,primary
+626,398,VNM,Vietnam,affected
+627,398,KHM,Cambodia,affected
+628,398,LAO,Laos,affected
+629,398,THA,Thailand,affected
+630,399,CHN,China,primary
+631,400,PHL,Philippines,primary
+632,400,VNM,Vietnam,affected
+633,401,PHL,Philippines,primary
+634,401,MYS,Malaysia,affected
+635,401,IDN,Indonesia,affected
+636,402,TWN,Taiwan,primary
+637,402,CHN,China,affected
+638,403,PHL,Philippines,primary
+639,404,PHL,Philippines,primary
+640,405,PHL,Philippines,primary
+641,405,VNM,Vietnam,affected
+642,405,THA,Thailand,affected
+643,406,CHN,China,primary
+644,406,VNM,Vietnam,affected
+645,407,CHN,China,primary
+646,408,CHN,China,primary
+647,409,PHL,Philippines,primary
+648,410,TWN,Taiwan,primary
+649,410,PHL,Philippines,affected
+650,411,CHN,China,primary
+651,411,PHL,Philippines,affected
+652,412,PHL,Philippines,primary
+653,412,HKG,Hong Kong,affected
+654,412,CHN,China,affected
+655,413,CHN,China,primary
+656,413,PHL,Philippines,affected
+657,414,CHN,China,primary
+658,415,PRK,North Korea,primary
+659,416,PHL,Philippines,primary
+660,417,CHN,China,primary
+661,417,JPN,Japan,affected
+662,418,PHL,Philippines,primary
+663,419,CHN,China,primary
+664,419,PHL,Philippines,affected
+665,420,PHL,Philippines,primary
+666,421,IDN,Indonesia,primary
+667,421,,Global,affected
+668,422,IDN,Indonesia,primary
+669,423,COL,Colombia,primary
+670,424,PHL,Philippines,primary
+671,425,PHL,Philippines,primary
+672,426,,Montserrat,primary
+673,427,ISL,Iceland,primary
+674,427,,UK,affected
+675,427,,Europe,affected
+676,428,ISL,Iceland,primary
+677,428,,Multiple European countries,affected
+678,429,IDN,Indonesia,primary
+679,430,IDN,Indonesia,primary
+680,430,,Timor-Leste,affected
+681,431,IDN,Indonesia,primary
+682,432,USA,USA,primary
+683,433,NZL,New Zealand,primary
+684,433,AUS,Australia,affected
+685,434,NZL,New Zealand,primary
+686,435,ESP,Spain,primary
+687,436,TON,Tonga,primary
+688,436,FJI,Fiji,affected
+689,436,NZL,New Zealand,affected
+690,437,IDN,Indonesia,primary
+691,437,MYS,Malaysia,affected
+692,437,,Singapore,affected
+693,438,FRA,France,primary
+694,438,ESP,Spain,affected
+695,438,ITA,Italy,affected
+696,438,GRC,Greece,affected
+697,439,PRT,Portugal,primary
+698,440,PRT,Portugal,primary
+699,440,ESP,Spain,affected
+700,441,RUS,Russia,primary
+701,442,GRC,Greece,primary
+702,443,GRC,Greece,primary
+703,444,USA,USA,primary
+704,445,USA,USA,primary
+705,446,DZA,Algeria,primary
+706,447,BRA,Brazil,primary
+707,447,BOL,Bolivia,affected
+708,447,PER,Peru,affected
+709,448,AUS,Australia,primary
+710,449,AUS,Australia,primary
+711,450,USA,USA,primary
+712,451,USA,United States,primary
+713,452,RUS,Russia,primary
+714,453,TUR,Turkey,primary
+715,454,IDN,Indonesia,primary
+716,454,MYS,Malaysia,affected
+717,454,,Singapore,affected
+718,455,CAN,Canada,primary
+719,455,USA,United States,affected
+720,456,MAR,Morocco,primary
+721,457,,Sunda Strait,primary
+722,457,IDN,Indonesia,affected
+723,458,,Palu,primary
+724,458,,Central Sulawesi,affected
+725,458,IDN,Indonesia,affected
+726,459,TON,Tonga,primary
+727,459,,transpacific,affected
+728,460,,Western Europe,primary
+729,461,,Western Russia,primary
+730,462,JPN,Japan,primary
+731,462,KOR,South Korea,affected
+732,463,,Western Europe,primary
+733,464,,Western Europe,primary
+734,465,IND,India,primary
+735,465,PAK,Pakistan,affected
+736,466,MEX,Mexico,primary
+737,467,ITA,Italy,primary
+738,467,ESP,Spain,affected
+739,467,GRC,Greece,affected
+740,468,,Phoenix/Arizona,primary
+741,468,USA,USA,affected
+742,469,MEX,Mexico,primary
+743,470,,Siberia,primary
+744,470,RUS,Russia,affected
+745,471,ITA,Italy,primary
+746,471,,Balkans,affected
+747,471,ESP,Spain,affected
+748,472,IND,India,primary
+749,472,PAK,Pakistan,affected
+750,473,,Victoria,primary
+751,473,AUS,Australia,affected
+752,474,,Peloponnese,primary
+753,474,GRC,Greece,affected
+754,475,,Ventura/Santa Barbara,primary
+755,475,,CA,affected
+756,475,USA,USA,affected
+757,476,,Napa/Sonoma,primary
+758,476,,CA,affected
+759,476,USA,USA,affected
+760,477,,Mendocino/Lake,primary
+761,477,,CA,affected
+762,477,USA,USA,affected
+763,478,,Mendocino NF,primary
+764,478,,CA,affected
+765,478,USA,USA,affected
+766,479,,Oregon,primary
+767,479,USA,USA,affected
+768,480,,Butte/Plumas,primary
+769,480,,CA,affected
+770,480,USA,USA,affected
+771,481,,Quebec and widespread Canada,primary
+772,482,,Central Chile,primary
+773,483,,Central/N Portugal,primary
+774,483,,Galicia,affected
+775,484,,Sonoma,primary
+776,484,,CA,affected
+777,484,USA,USA,affected
+778,485,FRA,France,primary
+779,485,ESP,Spain,affected
+780,485,PRT,Portugal,affected
+781,485,ITA,Italy,affected
+782,486,,Texas Panhandle,primary
+783,486,USA,USA,affected
+784,487,,British Columbia,primary
+785,487,CAN,Canada,affected
+786,488,GTM,Guatemala,primary
+787,489,,Goma,primary
+788,489,,DRC,affected
+789,490,,La Palma,primary
+790,490,,Canary Islands,affected
+791,490,ESP,Spain,affected
+792,491,,West Sumatra,primary
+793,491,IDN,Indonesia,affected
+794,492,,Ontake,primary
+795,492,JPN,Japan,affected
+796,493,,Chaitén,primary
+797,493,,Patagonia,affected
+798,493,CHL,Chile,affected
+799,494,,Puna,primary
+800,494,,Hawaii,affected
+801,494,USA,USA,affected
+802,495,,Mariana,primary
+803,495,,Minas Gerais,affected
+804,495,BRA,Brazil,affected
+805,496,,Brumadinho,primary
+806,496,,Minas Gerais,affected
+807,496,BRA,Brazil,affected
+808,497,,South Tangerang,primary
+809,497,IDN,Indonesia,affected
+810,498,,Midland County,primary
+811,498,,Michigan,affected
+812,498,USA,USA,affected
+813,499,,Kingston,primary
+814,499,,Tennessee,affected
+815,499,USA,USA,affected
+816,500,,Derna,primary
+817,500,LBY,Libya,affected
+818,501,,Oso,primary
+819,501,,WA,affected
+820,501,USA,USA,affected
+821,502,,Freetown,primary
+822,502,SLE,Sierra Leone,affected
+823,503,,Idukki,primary
+824,503,,Kerala,affected
+825,503,IND,India,affected
+826,504,,Wayanad,primary
+827,504,,Kerala,affected
+828,504,IND,India,affected
+829,505,,Enga Province,primary
+830,505,,PNG,affected
+831,506,,Atami,primary
+832,506,,Shizuoka,affected
+833,506,JPN,Japan,affected
+834,507,,Brumadinho,primary
+835,507,,MG,affected
+836,507,BRA,Brazil,affected
+837,508,,Southern Somalia,primary
+838,509,YEM,Yemen,primary
+839,510,,Tigray,primary
+840,510,ETH,Ethiopia,affected
+841,511,,California,primary
+842,511,USA,USA,affected
+843,512,SOM,Somalia,primary
+844,512,ETH,Ethiopia,affected
+845,512,KEN,Kenya,affected
+846,513,SYR,Syria,primary
+847,514,,Joplin,primary
+848,514,,Missouri,affected
+849,514,USA,USA,affected
+850,515,,Southern USA,primary
+851,516,,Moore,primary
+852,516,,Oklahoma,affected
+853,516,USA,USA,affected
+854,517,,Kentucky,primary
+855,517,,TN,affected
+856,517,,AR,affected
+857,517,,MO,affected
+858,517,,IL,affected
+859,517,USA,USA,affected
+860,518,,Mississippi,primary
+861,518,,Alabama,affected
+862,518,USA,USA,affected
+863,519,,UK,primary
+864,519,IRL,Ireland,affected
+865,519,NLD,Netherlands,affected
+866,519,DEU,Germany,affected
+867,520,,Iowa,primary
+868,520,USA,USA,affected
+869,521,,Houston,primary
+870,521,,Texas,affected
+871,521,USA,USA,affected
+872,522,HTI,Haiti,primary
+873,522,CUB,Cuba,affected
+874,522,USA,USA,affected
+875,523,,Louisiana,primary
+876,523,,Mississippi,affected
+877,523,,Northeast USA,affected
+878,524,,Caribbean,primary
+879,524,PRI,Puerto Rico,affected
+880,524,,Canada Atlantic,affected
+881,525,,Florida,primary
+882,525,,Georgia,affected
+883,525,,Carolinas,affected
+884,525,,Tennessee,affected
+885,526,,Florida,primary
+886,526,USA,USA,affected
+887,527,,Caribbean,primary
+888,527,,Texas,affected
+889,528,PHL,Philippines,primary
+890,529,PHL,Philippines,primary
+891,529,VNM,Vietnam,affected
+892,530,,Guam,primary
+893,530,PHL,Philippines,affected
+894,531,PHL,Philippines,primary
+895,531,VNM,Vietnam,affected
+896,531,CHN,China,affected
+897,531,LAO,Laos,affected
+898,531,MMR,Myanmar,affected
+899,532,TWN,Taiwan,primary
+900,532,PHL,Philippines,affected
+901,533,,Kyushu,primary
+902,533,JPN,Japan,affected
+903,534,MOZ,Mozambique,primary
+904,534,MWI,Malawi,affected
+905,534,MDG,Madagascar,affected
+906,535,,Maharashtra,primary
+907,535,IND,India,affected
+908,536,,India W coast,primary
+909,537,,W Bengal,primary
+910,537,,Odisha,affected
+911,537,BGD,Bangladesh,affected
+912,538,,Mayotte (France),primary
+913,538,MOZ,Mozambique,affected
+914,538,MWI,Malawi,affected
+915,539,BGD,Bangladesh,primary
+916,539,,India W Bengal,affected
+917,540,NGA,Nigeria,primary
+918,541,,KwaZulu-Natal,primary
+919,541,ZAF,South Africa,affected
+920,542,,Valencia,primary
+921,542,ESP,Spain,affected
+922,543,KEN,Kenya,primary
+923,543,TZA,Tanzania,affected
+924,543,,Burundi,affected
+925,544,,UAE,primary
+926,544,,Oman,affected
+927,545,AFG,Afghanistan,primary
+928,545,PAK,Pakistan,affected
+929,546,,Beijing,primary
+930,546,,Hebei,affected
+931,546,CHN,China,affected
+932,547,,Baton Rouge,primary
+933,547,,Louisiana,affected
+934,547,USA,USA,affected
+935,548,,Henan,primary
+936,548,CHN,China,affected
+937,549,,Noto Peninsula,primary
+938,549,,Ishikawa,affected
+939,549,JPN,Japan,affected
+940,550,,Hualien,primary
+941,550,TWN,Taiwan,affected
+942,551,,Luding,primary
+943,551,,Sichuan,affected
+944,551,CHN,China,affected
+945,552,,Nippes,primary
+946,552,HTI,Haiti,affected
+947,553,UGA,Uganda,primary
+948,554,,Kie-Ntem,primary
+949,554,,Equatorial Guinea,affected
+950,555,,Kagera,primary
+951,555,TZA,Tanzania,affected
+952,556,RWA,Rwanda,primary
+953,557,USA,United States,primary
+954,558,,Caribbean,primary
+955,558,,Central and South America,affected
+956,559,,Soma,primary
+957,559,,Manisa,affected
+958,559,TUR,Turkey,affected
+959,560,,Genoa,primary
+960,560,ITA,Italy,affected
+961,561,,Beirut,primary
+962,561,LBN,Lebanon,affected
+963,562,,Visakhapatnam,primary
+964,562,IND,India,affected
+965,563,,West,primary
+966,563,,Texas,affected
+967,563,USA,USA,affected
+968,564,,Raleigh County,primary
+969,564,,West Virginia,affected
+970,564,USA,USA,affected
+971,565,,East Palestine,primary
+972,565,,Ohio,affected
+973,565,USA,USA,affected
+974,566,,Baltimore,primary
+975,566,,Maryland,affected
+976,566,USA,USA,affected
+977,567,,Savar,primary
+978,567,BGD,Bangladesh,affected
+979,568,,Los Angeles County,primary
+980,568,,CA,affected
+981,568,USA,USA,affected
+982,569,,Sagaing Fault,primary
+983,569,MMR,Myanmar,affected
+984,569,THA,Thailand,affected
+985,570,,Dingri County,primary
+986,570,,Tibet,affected
+987,570,CHN,China,affected
+988,571,,Santorini,primary
+989,571,,Cyclades,affected
+990,571,GRC,Greece,affected
+991,572,,Padang,primary
+992,572,,West Sumatra,affected
+993,572,IDN,Indonesia,affected
+994,573,,Van Province,primary
+995,573,TUR,Turkey,affected
+996,574,,Ridgecrest,primary
+997,574,,CA,affected
+998,574,USA,USA,affected
+999,575,,Yushu,primary
+1000,575,,Qinghai,affected
+1001,575,CHN,China,affected
+1002,576,,Meinong,primary
+1003,576,,Tainan,affected
+1004,576,TWN,Taiwan,affected
+1005,577,,South Sandwich Islands,primary
+1006,577,,Antarctica,affected
+1007,578,PHL,Philippines,primary
+1008,578,CHN,China,affected
+1009,579,TWN,Taiwan,primary
+1010,579,CHN,China,affected
+1011,579,,Mariana Islands,affected
+1012,580,JPN,Japan,primary
+1013,581,JPN,Japan,primary
+1014,582,,Caribbean,primary
+1015,582,,Gulf Coast USA,affected
+1016,583,,Central America,primary
+1017,583,,Gulf Coast USA,affected
+1018,584,HND,Honduras,primary
+1019,584,NIC,Nicaragua,affected
+1020,584,GTM,Guatemala,affected
+1021,584,USA,USA,affected
+1022,585,NIC,Nicaragua,primary
+1023,585,COL,Colombia,affected
+1024,585,,Central America,affected
+1025,586,,Queensland,primary
+1026,586,AUS,Australia,affected
+1027,587,,Tamil Nadu,primary
+1028,587,IND,India,affected
+1029,588,,Mocoa,primary
+1030,588,,Putumayo,affected
+1031,588,COL,Colombia,affected
+1032,589,MOZ,Mozambique,primary
+1033,589,ZWE,Zimbabwe,affected
+1034,589,MWI,Malawi,affected
+1035,590,,Nebraska,primary
+1036,590,,Iowa,affected
+1037,590,,Missouri,affected
+1038,590,USA,USA,affected
+1039,591,,Brazil Amazon Basin,primary
+1040,592,,Rhodes,primary
+1041,592,,Corfu,affected
+1042,592,GRC,Greece,affected
+1043,593,,Colorado,primary
+1044,593,USA,USA,affected
+1045,594,PHL,Philippines,primary
+1046,594,BGD,Bangladesh,affected
+1047,594,LKA,Sri Lanka,affected
+1048,595,BRA,Brazil,primary
+1049,596,MWI,Malawi,primary
+1050,597,,Democratic Republic of Congo,primary
+1051,598,,Minneapolis,primary
+1052,598,,Minnesota,affected
+1053,598,USA,USA,affected
+1054,599,,San Bruno,primary
+1055,599,,California,affected
+1056,599,USA,USA,affected
+1057,600,,Tianjin,primary
+1058,600,CHN,China,affected
+1059,601,,Plumpang,primary
+1060,601,,Jakarta,affected
+1061,601,IDN,Indonesia,affected
+1062,602,,Morowali,primary
+1063,602,,Central Sulawesi,affected
+1064,602,IDN,Indonesia,affected
+1065,603,GRC,Greece,primary
+1066,603,ITA,Italy,affected
+1067,603,ESP,Spain,affected
+1068,604,,Mecca,primary
+1069,604,SAU,Saudi Arabia,affected
+1070,605,,Batangas,primary
+1071,605,PHL,Philippines,affected
+1072,606,,West Bengal,primary
+1073,606,,Odisha,affected
+1074,606,BGD,Bangladesh,affected
+1075,607,,Kentucky,primary
+1076,607,,Tennessee,affected
+1077,607,USA,USA,affected
+1078,608,,Ishikawa,primary
+1079,608,JPN,Japan,affected
+1080,609,,Shigatse,primary
+1081,609,,Tibet,affected
+1082,609,CHN,China,affected
+1083,610,,Rio Grande do Sul,primary
+1084,610,BRA,Brazil,affected
+1085,611,,Chungcheong,primary
+1086,611,,Gyeongsang,affected
+1087,611,KOR,South Korea,affected
+1088,612,,Los Angeles County,primary
+1089,612,,CA,affected
+1090,612,USA,USA,affected
+1091,613,,Santorini,primary
+1092,613,GRC,Greece,affected
+1093,614,,Sagaing Fault,primary
+1094,614,MMR,Myanmar,affected
+1095,615,,Emilia-Romagna,primary
+1096,615,,Marche,affected
+1097,615,ITA,Italy,affected
+1098,616,AUT,Austria,primary
+1099,616,CZE,Czech Republic,affected
+1100,616,POL,Poland,affected
+1101,616,,Romania,affected
+1102,616,,Slovakia,affected
+1103,617,,Vietnam Northern provinces,primary
+1104,618,,Mayotte,primary
+1105,618,FRA,France,affected
+1106,619,,Kentucky,primary
+1107,619,,Tennessee,affected
+1108,619,USA,USA,affected

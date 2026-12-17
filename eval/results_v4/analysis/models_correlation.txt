@@ -1,0 +1,6 @@
+16 models (18 runs; seeds of a model averaged)
+CrisisAdapt full-list F1 vs crisis-specific items per crisis: r = -0.96
+cot_llm: universal aspects named vs CrisisAdapt minus cot_llm F1: r = -0.88 (16 models); r = -0.92 over the 13 models with no empty answer
+zeroshot_llm: universal aspects named vs CrisisAdapt minus zeroshot_llm F1: r = -0.85 (16 models); r = -0.80 over the 12 models with no empty answer
+rag_llm: universal aspects named vs CrisisAdapt minus rag_llm F1: r = -0.85 (16 models); r = -0.71 over the 11 models with no empty answer
+vocab_llm: universal aspects named vs CrisisAdapt minus vocab_llm F1: r = -0.70 (16 models); r = -0.70 over the 16 models with no empty answer

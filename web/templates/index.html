@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CrisisAdapt</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>CrisisAdapt: Crisis Preparedness Checklists</h1>
+            <nav>
+                <button class="nav-btn active" data-page="dashboard">Dashboard</button>
+                <button class="nav-btn" data-page="aspects">Checklist</button>
+                <button class="nav-btn" data-page="crises">Stored crises</button>
+            </nav>
+        </header>
+
+        <main id="dashboard" class="page active">
+            <div class="card full-width">
+                <h3>Enter a crisis</h3>
+                <p class="section-desc">Describe a crisis in a few sentences. The checklist is built from fixed templates and rules; a language model, if one is connected, adds proposals that are marked as such. <span id="stored-count"></span></p>
+                <form id="quick-crisis-form">
+                    <div class="form-grid">
+                        <label>Name
+                            <input type="text" id="crisis-name" maxlength="200" required>
+                        </label>
+                        <label>Type
+                            <select id="crisis-type">
+                                <option value="Natural Disaster">Natural Disaster</option>
+                                <option value="Infectious Disease">Infectious Disease</option>
+                                <option value="Epidemic">Epidemic</option>
+                                <option value="Industrial Disaster">Industrial Disaster</option>
+                            </select>
+                        </label>
+                        <label>Subtype
+                            <select id="crisis-category" title="Selects the type-specific template. Leave on automatic to detect it from the name and description.">
+                                <option value="">Detect automatically</option>
+                                <option>Earthquake</option><option>Flood</option><option>Hurricane</option><option>Typhoon</option>
+                                <option>Cyclone</option><option>Severe Storm</option><option>Wildfire</option><option>Volcanic Eruption</option>
+                                <option>Tsunami</option><option>Drought</option><option>Heatwave</option><option>Famine</option>
+                                <option>Mudslide</option><option>Dam Failure</option><option>Industrial Accident</option>
+                                <option>Epidemic</option><option>Pandemic</option>
+                            </select>
+                        </label>
+                        <label for="crisis-start">Onset or alert date
+                            <input type="date" id="crisis-start" required>
+                        </label>
+                        <label>Location
+                            <input type="text" id="crisis-location" maxlength="200">
+                        </label>
+                        <label>Severity
+                            <select id="crisis-severity">
+                                <option value="1">1 (minor)</option>
+                                <option value="2">2</option>
+                                <option value="3" selected>3</option>
+                                <option value="4">4</option>
+                                <option value="5">5 (catastrophic)</option>
+                            </select>
+                        </label>
+                    </div>
+                    <label class="block-label">Description
+                        <textarea id="crisis-desc" maxlength="5000" placeholder="What happened, where, who is affected, and any problem already known"></textarea>
+                    </label>
+                    <div class="form-actions">
+                        <label class="check-label"><input type="checkbox" id="crisis-rules-only"> Rules only (no language model)</label>
+                        <span class="model-note"></span>
+                        <button type="submit" class="btn-primary">Save and build checklist</button>
+                    </div>
+                </form>
+            </div>
+        </main>
+
+        <main id="crises" class="page">
+            <div class="card full-width">
+                <h3>Stored crises</h3>
+                <p class="section-desc">The compiled database (read-only) and the crises entered here.</p>
+                <div class="filters">
+                    <select id="filter-type">
+                        <option value="">All Types</option>
+                        <option value="Natural Disaster">Natural Disaster</option>
+                        <option value="Infectious Disease">Infectious Disease</option>
+                        <option value="Epidemic">Epidemic</option>
+                        <option value="Industrial Disaster">Industrial Disaster</option>
+                    </select>
+                    <select id="filter-status">
+                        <option value="">All</option>
+                        <option value="active">Entered here</option>
+                        <option value="completed">Compiled database</option>
+                    </select>
+                    <button class="btn-secondary" id="apply-filters">Filter</button>
+                </div>
+                <table id="crises-table">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Type</th>
+                            <th>Location</th>
+                            <th>Start Date</th>
+                            <th>Source</th>
+                            <th>Severity</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </main>
+
+        <main id="aspects" class="page">
+            <div class="card full-width">
+                <h3>Checklist</h3>
+                <p class="section-desc">Three layers: universal aspects, aspects shared by crises of this type (both from fixed templates), and aspects specific to this crisis; plus warnings about problems that are easy to overlook.</p>
+                <div class="aspects-controls">
+                    <select id="aspects-crisis-select">
+                        <option value="">Select a stored crisis</option>
+                    </select>
+                    <label class="check-label"><input type="checkbox" id="aspects-rules-only"> Rules only (no language model)</label>
+                    <button class="btn-primary" id="predict-aspects">Build checklist</button>
+                    <span class="model-note"></span>
+                </div>
+                <div id="pipeline-status" class="pipeline-status" style="display:none;"></div>
+            </div>
+
+            <div id="layer-display" style="display:none;">
+                <!-- Shown when the crisis matches no subtype (no template) -->
+                <div id="template-notice" class="template-notice" style="display:none;"></div>
+
+                <div class="card full-width">
+                    <h3>Overview</h3>
+                    <div id="aspect-summary" class="dashboard-grid"></div>
+                    <div id="stage-sources" class="stage-sources"></div>
+                </div>
+
+                <!-- The checklist in order; layer order is the default -->
+                <div class="card full-width">
+                    <div class="card-header">
+                        <h3>Ranked checklist</h3>
+                        <label class="order-label">Order
+                            <select id="checklist-order">
+                                <option value="layer" selected>Layer order (default)</option>
+                                <option value="priority">Ranking of the priority stage (option)</option>
+                            </select>
+                        </label>
+                    </div>
+                    <p id="checklist-order-note" class="section-desc"></p>
+                    <ol id="ranked-checklist" class="ranked-checklist"></ol>
+                </div>
+
+                <div class="card full-width">
+                    <h3>Action plan</h3>
+                    <p class="section-desc">The first action of each item, by time from the alert or onset. Each entry names its item and where its text came from.</p>
+                    <div id="action-timeline"></div>
+                </div>
+
+                <!-- Warnings (blind spots) -->
+                <div class="card full-width layer-card layer-gap">
+                    <h3><span class="layer-tag tag-gap">Warnings</span> Problems that are easy to overlook</h3>
+                    <p class="section-desc">Each warning shows its evidence: a sentence of your description, or a problem recorded for a similar past crisis (those records are model-drafted and unverified).</p>
+                    <div id="gap-aspects" class="aspects-grid"></div>
+                </div>
+
+                <div class="card full-width">
+                    <h3>Comparison with similar past crises <span id="diff-badge"></span></h3>
+                    <p class="section-desc">Comparison with the most similar past crises in the database. Problems recorded for past crises are model-drafted and unverified.</p>
+                    <p id="similar-crises" class="similar-crises"></p>
+                    <div id="differentiation-report"></div>
+                </div>
+
+                <details id="layer-details" class="card full-width layer-details">
+                    <summary>Details of every item, by layer (description and actions)</summary>
+
+                    <div class="layer-card layer-universal layer-block">
+                        <h3><span class="layer-tag tag-universal">Layer 1</span> Universal aspects</h3>
+                        <p class="section-desc">Aspects that nearly every crisis needs; fixed template, wording adapted to the kind of crisis.</p>
+                        <div id="universal-aspects" class="aspects-grid"></div>
+                    </div>
+
+                    <div class="layer-card layer-type-shared layer-block">
+                        <h3><span class="layer-tag tag-type-shared">Layer 2</span> Type-shared aspects</h3>
+                        <p class="section-desc">Aspects shared by crises of this type; fixed template.</p>
+                        <p id="type-shared-template" class="template-label"></p>
+                        <div id="type-shared-aspects" class="aspects-grid"></div>
+                    </div>
+
+                    <div class="layer-card layer-crisis-specific layer-block">
+                        <h3><span class="layer-tag tag-crisis-specific">Layer 3</span> Crisis-specific aspects</h3>
+                        <p class="section-desc">Aspects proposed for this crisis only, by the language model when one is used and by rules otherwise. The badge on each card shows which. Model proposals are not validated: review before use.</p>
+                        <div id="crisis-specific-aspects" class="aspects-grid"></div>
+                    </div>
+                </details>
+            </div>
+        </main>
+    </div>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
