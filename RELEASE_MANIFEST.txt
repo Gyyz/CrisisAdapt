@@ -1,7 +1,7 @@
 # sha256  bytes  file (every file of the release except this one)
 63bcfaa63ee41f07e0c11f966f48e72a697c4ba72832780710fab0a1215ea327      47320  DATASHEET.md
 5663b5bb43a594fdd340bf06a45548f82e54417ddc4fd8d981c25fea66b7b271       6504  LICENSE
-23205d7264711f823c07e019e568c18096eebc5113481d5636f54d52102fe86e      10873  README.md
+1d6192a814756c5238eae9db239464a55209606a7d0c451212aea803010f7abf      11318  README.md
 29173bef28bdf0958f1ab2d906d278d8e56f7108eac59c893668fe35496f5c00         39  agents/__init__.py
 6be806b30cb99f78bffd4105ca27c5c05c7445517e5172705dcac7e4da978d3d      22591  agents/aspect_adapter.py
 5d5feda33066d9308ab5208207d8ea4ad5cfd1221b2560062153b73cabe772eb      24672  agents/aspect_differentiator.py
@@ -55,6 +55,17 @@ d3f34561e3b23f29976810ca39189c68aad60409095d69ed977bf6a2f69fc5b3      53363  dat
 f06d1091d84a5d9eda5dcf845fcf3a6767f09fe162bf94b17e793c00316c3f31     306627  eval/eval_dataset.json
 fad05ba6bb9fc3c0581e6108dc7d7cbb21d0bb8d26b4b53d286582309e09e267       4691  eval/eval_stats.txt
 422ff9694beafd3b23516080e918e0eab13ac58b78ee91c24f6cc2ae7a74cfac      10388  eval/metrics.py
+d22caac0586011711f69283494180c3becac9552a5672dc8ee72ee0134f970e5       3751  eval/needs_eval/PROTOCOL.md
+a32ad077df8f798254f3b241e43952f9a1971ddc8f39901bd600a86d5afb2bcb    6219495  eval/needs_eval/judgements_a.json
+2a55ee55a2bf18dbcb52af80e4755cf1c1d267bed2549fa3bfe355c6655840b9     574139  eval/needs_eval/judgements_a_masked.json
+db30442d04cd8861f0e6f833d6be9fc2c5a42676a00547c2dd6a132d2b71db09    6258091  eval/needs_eval/judgements_b.json
+7298e1f56ca17aec8f7c30209c080f8e5dd4a09496d193a1a1a849568a145cb5    2396227  eval/needs_eval/judgements_b_masked.json
+00b0b912a3a53fe89c648441991cc2f0fd9bafd8815d5f95215c407e7d8f2019     531728  eval/needs_eval/masked_items.json
+8ce031217fc1eff7e06a2a137734b3b767f4406667c916b47ec3f58c911c74b1     251916  eval/needs_eval/needs.json
+94440861e4b547ed149d329276f666c4853a4d9c3b6c3168083cdf367709e01e      25784  eval/needs_eval/scores_a.json
+43356652300f6252cbb703272e2c1301edff4e5da6d380de793cc2bdc09a091c       1761  eval/needs_eval/scores_a_masked.json
+de334b8789872ad3c406f964f5b5398ffa9f0a8fb274a45e9fe3937fcd71c41c      25744  eval/needs_eval/scores_b.json
+4b7797f2de3c62b488fae7889e18340909d5d360316785b0156e6381eb6df12a       9284  eval/needs_eval/scores_b_masked.json
 6f822a2e219b460f0fcb567e1bb0ed3a3b29b2a0b2cc0eca5660613176fe5e87    3557899  eval/results_v4/Llama-3.1-8B-Instruct.json
 e8bb82583eacf1496e3bb46592e20ddb5ee5f774adef6a5cd759b0400242ee65        166  eval/results_v4/Llama-3.1-8B-Instruct.server.json
 d4492c063fbe3a14c617b9e5c8de4ecde7a874789ef007c2f058f2ec18fbdeca    3299886  eval/results_v4/Llama-3.2-3B-Instruct.json
@@ -145,9 +156,10 @@ f67f24b38a6f5a937f6615306b41bd99b8d2c0c45ff46e9d2e276567569a21bb       7827  scr
 398ab87fe5d1951bb03ccf7ab015d44cc9337b0bd0a6f2f6b05ed4e4c589103d       4507  scripts/laya_rank.py
 3723afa64349309788ca74ae8d694191812a84a5e93326437bc2ea24f291f6c0       4565  scripts/laya_rank_eval.py
 838966f413c597f1951910a7ebaf2de2d4c7a452546db062c0e48cf14be6673a       4252  scripts/layer_ablation.py
-6fd6c1a2767c21b41303099fa715546f73fd4aaa278b0fa9a66ccf17e2437de4      13753  scripts/make_demo_video.py
+5a47607c68028a2eff74774ec2819b3662d6a30464c83e8b8420cb84a52af85a      13728  scripts/make_demo_video.py
 acb74d31dbba2832c3e2d0163ce0c61ad9cb5aef293fce8662d0aa5881490ee5       5870  scripts/make_prompts_appendix.py
 4227d3634e3604351529be71cdb739e4ce41c09e0c75b46fc34f9374ba30219f       1711  scripts/models_correlation.py
+5a789705ff146d09a367777d4aa5c1358374433a97dc1ae28d61b1a9bd3ad595      19381  scripts/needs_eval.py
 e59c60522d47d3330592909be58e2e91ec8e5515f96a0368fbb3bdf379a54656      11613  scripts/refresh_derived_aspects.py
 60048a6c676b49167ca1e88251fd70b873ca630623b1769a9e9268562d9a2afc       1996  scripts/time_offline.py
 652c8fbdd7e0e13e3717348aac9c9ff3ee513cd1ef0a891463be2b78905ceaed      16643  web/static/css/style.css

@@ -259,10 +259,10 @@ def film(page, work, url):
     f.card([('What CrisisAdapt offers', 52, 'white', 110),
             ('A complete checklist with no model at all, in about 40 ms', 36, '#86efac', 70),
             ('Every item shows what wrote it: template, rule or model', 36, '#86efac', 70),
-            ('Same 7B model: F1 67.2, against 61.2 for the best direct prompt', 36, '#86efac', 56),
-            ('(the gain comes from the fixed layers)', 28, '#cbd5e1', 100),
-            ('Not shown yet: a benefit of the model\'s items, or usefulness to practitioners.', 30, '#cbd5e1', 50),
-            ('In F1, the fixed layers only match a constant list of eight universal aspects.', 30, '#cbd5e1', 70),
+            ('Reported problems named, by two judge models (104 crises):', 32, 'white', 56),
+            ('constant list 36% / 22%     no model 43% / 34%     7B model 46% / 40%', 36, '#86efac', 100),
+            ('A direct prompt ties with the system at 7B and names more at 27B.', 30, '#cbd5e1', 50),
+            ('Not shown yet: usefulness to practitioners.', 30, '#cbd5e1', 70),
             ('Research prototype, not an operational tool. Details are in the paper.', 30, '#fdba74', 40)], 11)
     return f, {'items_rules': n, 'items_model': len(items), 'model_items': len(llm), 'model_seconds': round(sec, 1)}
 

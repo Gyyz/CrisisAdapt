@@ -1,0 +1,105 @@
+{
+ "Qwen2.5-7B-Instruct": {
+  "own_vs_swapped": {
+   "n": 104,
+   "a": 10.0,
+   "b": 6.7,
+   "diff": 3.3,
+   "ci": [
+    1.5,
+    5.2
+   ],
+   "p": 0.0009704154206333531,
+   "better": 56,
+   "worse": 33
+  },
+  "online_vs_offline": null,
+  "online_vs_cot": null,
+  "online_vs_offline_any_level": null,
+  "gain_own_vs_swapped": {
+   "n": 104,
+   "a": 6.2,
+   "b": 3.7,
+   "diff": 2.4,
+   "ci": [
+    1.1,
+    3.8
+   ],
+   "p": 0.0017855522121215332,
+   "better": 45,
+   "worse": 23
+  },
+  "online_vs_universal8": null,
+  "own_vs_swapped_2024on": {
+   "n": 4,
+   "a": 9.9,
+   "b": 10.4,
+   "diff": -0.5,
+   "ci": [
+    -6.9,
+    5.9
+   ],
+   "p": 1.0,
+   "better": 2,
+   "worse": 2
+  },
+  "online_vs_offline_2024on": null,
+  "own_items_matching_a_need": 25.6,
+  "own_items_per_crisis": 3.3
+ },
+ "Qwen3.8-27B": {
+  "own_vs_swapped": {
+   "n": 104,
+   "a": 22.3,
+   "b": 13.0,
+   "diff": 9.3,
+   "ci": [
+    6.1,
+    12.4
+   ],
+   "p": 6.166835417050933e-07,
+   "better": 66,
+   "worse": 18
+  },
+  "online_vs_offline": null,
+  "online_vs_cot": null,
+  "online_vs_offline_any_level": null,
+  "gain_own_vs_swapped": {
+   "n": 104,
+   "a": 13.3,
+   "b": 8.1,
+   "diff": 5.2,
+   "ci": [
+    3.0,
+    7.5
+   ],
+   "p": 0.000256042001324918,
+   "better": 49,
+   "worse": 16
+  },
+  "online_vs_universal8": null,
+  "own_vs_swapped_2024on": {
+   "n": 4,
+   "a": 10.8,
+   "b": 8.3,
+   "diff": 2.5,
+   "ci": [
+    -8.3,
+    13.3
+   ],
+   "p": 0.875,
+   "better": 2,
+   "worse": 2
+  },
+  "online_vs_offline_2024on": null,
+  "own_items_matching_a_need": 28.8,
+  "own_items_per_crisis": 7.2
+ },
+ "no model": {
+  "own_items_per_crisis": null,
+  "own_items_matching_a_need": null,
+  "fixed_vs_universal8": null,
+  "offline_vs_universal8": null,
+  "fixed_vs_fixed_swapped": null
+ }
+}

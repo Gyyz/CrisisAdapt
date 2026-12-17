@@ -164,7 +164,12 @@ starts a vLLM server per model, runs the evaluation and writes
 `eval/results_models/<model>.json`; `experiments/postreview/summarise_models.py`
 makes the per-model table. `scripts/layer_ablation.py` computes the ablation
 over layers from the saved results. The results of every run in the paper are in
-`eval/results_v4/`. `eval/run_eval.py` provides functions that these scripts
+`eval/results_v4/`. `scripts/needs_eval.py` runs the evaluation on problems
+reported for each event; its protocol, the 1,116 problems, all judgements and
+the scores are in `eval/needs_eval/` (`python scripts/needs_eval.py score --tag a`
+recomputes the scores of judge A, `--tag b` those of judge B, without a model).
+The problems carry short quotes from English Wikipedia articles, which are under
+CC BY-SA 4.0; the article of each crisis is named in `needs.json`. `eval/run_eval.py` provides functions that these scripts
 import; run on its own it is an older evaluation that is not used for the
 paper's numbers.
 
