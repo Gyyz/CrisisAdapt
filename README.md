@@ -9,7 +9,7 @@ operational use.
 
 This repository accompanies the paper *CrisisAdapt: A Crisis Preparedness
 Checklist Generator that Still Works Without a Language Model* (Yuze Gao,
-Yuchen Zhang, Bin Chen, Farah Benamara). Video: https://youtu.be/gXSov_OMsdg
+Yuchen Zhang, Bin Chen, Farah Benamara). Video: https://youtu.be/W-0d1YMk4fg
 
 ## What it does
 

@@ -1,7 +1,7 @@
 # sha256  bytes  file (every file of the release except this one)
 63bcfaa63ee41f07e0c11f966f48e72a697c4ba72832780710fab0a1215ea327      47320  DATASHEET.md
 5663b5bb43a594fdd340bf06a45548f82e54417ddc4fd8d981c25fea66b7b271       6504  LICENSE
-1d6192a814756c5238eae9db239464a55209606a7d0c451212aea803010f7abf      11318  README.md
+9ee0697fbe0cca19c57b9a337d63abaa0e5a5fb5aae406b6926697b875ba0f93      11318  README.md
 29173bef28bdf0958f1ab2d906d278d8e56f7108eac59c893668fe35496f5c00         39  agents/__init__.py
 6be806b30cb99f78bffd4105ca27c5c05c7445517e5172705dcac7e4da978d3d      22591  agents/aspect_adapter.py
 5d5feda33066d9308ab5208207d8ea4ad5cfd1221b2560062153b73cabe772eb      24672  agents/aspect_differentiator.py
