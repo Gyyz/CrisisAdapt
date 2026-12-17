@@ -59,3 +59,7 @@ match can be recall and not foresight.
 * Exploratory, not in the plan: the eight universal aspects alone and the fixed layers (Layers 1 and 2) alone
   are judged by both judges, to see what Layer 2 adds on this reference. Control for list length: the universal
   aspects with the Layer 2 template of the next test crisis of another category that shares no item.
+* Exploratory, not in the plan: the range of `online` and `cot` over models. The `cot` lists of Qwen2.5-0.5B and
+  Qwen2.5-1.5B consist only of section headings ("Universal Needs") for 61 and 92 of the 104 crises. Judge A
+  calls 18% and 42% of the needs of those crises specifically covered, judge B 5% and 8%, so judge A is too generous
+  on such lists. Both models are left out of the range given for `cot`.
