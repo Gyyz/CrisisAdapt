@@ -1,7 +1,7 @@
 # sha256  bytes  file (every file of the release except this one)
 63bcfaa63ee41f07e0c11f966f48e72a697c4ba72832780710fab0a1215ea327      47320  DATASHEET.md
 5663b5bb43a594fdd340bf06a45548f82e54417ddc4fd8d981c25fea66b7b271       6504  LICENSE
-9ee0697fbe0cca19c57b9a337d63abaa0e5a5fb5aae406b6926697b875ba0f93      11318  README.md
+9f346863cd734609afb224df7e5e771439d3fd927ad6ba299209c56be4a88a19      11331  README.md
 29173bef28bdf0958f1ab2d906d278d8e56f7108eac59c893668fe35496f5c00         39  agents/__init__.py
 6be806b30cb99f78bffd4105ca27c5c05c7445517e5172705dcac7e4da978d3d      22591  agents/aspect_adapter.py
 5d5feda33066d9308ab5208207d8ea4ad5cfd1221b2560062153b73cabe772eb      24672  agents/aspect_differentiator.py
@@ -156,12 +156,12 @@ f67f24b38a6f5a937f6615306b41bd99b8d2c0c45ff46e9d2e276567569a21bb       7827  scr
 398ab87fe5d1951bb03ccf7ab015d44cc9337b0bd0a6f2f6b05ed4e4c589103d       4507  scripts/laya_rank.py
 3723afa64349309788ca74ae8d694191812a84a5e93326437bc2ea24f291f6c0       4565  scripts/laya_rank_eval.py
 838966f413c597f1951910a7ebaf2de2d4c7a452546db062c0e48cf14be6673a       4252  scripts/layer_ablation.py
-5a47607c68028a2eff74774ec2819b3662d6a30464c83e8b8420cb84a52af85a      13728  scripts/make_demo_video.py
+b9e8da2249491496d4855060566414313c3cea6b6fb3d0d38160ebd20cf9ffd9      14213  scripts/make_demo_video.py
 acb74d31dbba2832c3e2d0163ce0c61ad9cb5aef293fce8662d0aa5881490ee5       5870  scripts/make_prompts_appendix.py
 4227d3634e3604351529be71cdb739e4ce41c09e0c75b46fc34f9374ba30219f       1711  scripts/models_correlation.py
 5a789705ff146d09a367777d4aa5c1358374433a97dc1ae28d61b1a9bd3ad595      19381  scripts/needs_eval.py
 e59c60522d47d3330592909be58e2e91ec8e5515f96a0368fbb3bdf379a54656      11613  scripts/refresh_derived_aspects.py
 60048a6c676b49167ca1e88251fd70b873ca630623b1769a9e9268562d9a2afc       1996  scripts/time_offline.py
 652c8fbdd7e0e13e3717348aac9c9ff3ee513cd1ef0a891463be2b78905ceaed      16643  web/static/css/style.css
-342d40af484d6a59dbea5c2235777f127619194d3230d32e5e269f88444ec183      30598  web/static/js/app.js
-080705f560c3ca9332a53fd6e93cbf4d3eeda5258d4f31549fd31172843887b1      11585  web/templates/index.html
+95ed754a5a58737d1a79e927747502f21653793c7a56386a96c2b5ab6f0174b1      30604  web/static/js/app.js
+dcc2a55b4660bedac22ba990d413ddd71fbb5380e2f3aeb135b930152632fa8a      11658  web/templates/index.html

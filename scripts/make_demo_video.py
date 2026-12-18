@@ -237,7 +237,8 @@ def film(page, work, url):
     f.scroll(f'#ranked-checklist li:nth-child({max(1, llm[0] - 5)})')
     f.box(f'#ranked-checklist li:nth-child({llm[0]})')
     f.hold(4.5)
-    f.caption('Model items are proposals. They are not validated, so a planner must review them before use.')
+    f.caption('Model items are proposals and change from run to run. '
+              'Some repeat or misread the text, so a planner must review them.')
     f.hold(4.5)
     f.box()
 
@@ -250,11 +251,19 @@ def film(page, work, url):
     f.scroll('header', 0.7)
     f.move('[data-page=crises]', 0.4)
     page.click('[data-page=crises]')
+    page.select_option('#filter-status', 'active')
+    page.click('#apply-filters')
+    page.wait_for_timeout(800)
+    f.caption('The new crisis and its checklist are saved, so the database grows with use. '
+              'Unchecked entries are not used as past cases.')
+    f.box('#crises-table')
+    f.hold(5.5)
+    f.box()
     page.select_option('#filter-status', 'completed')
     page.click('#apply-filters')
     page.wait_for_timeout(800)
-    f.caption('The stored crises can be browsed and reused. They were compiled from the web and are only partly checked.')
-    f.hold(5)
+    f.caption('The 619 compiled records can be browsed and reused. They come from the web and are only partly checked.')
+    f.hold(4.5)
 
     f.card([('What CrisisAdapt offers', 52, 'white', 110),
             ('A complete checklist with no model at all, in about 40 ms', 36, '#86efac', 70),
@@ -262,7 +271,8 @@ def film(page, work, url):
             ('Reported problems named, by two judge models (104 crises):', 32, 'white', 56),
             ('constant list 36% / 22%     no model 43% / 34%     7B model 46% / 40%', 36, '#86efac', 100),
             ('A direct prompt ties with the system at 7B and names more at 27B.', 30, '#cbd5e1', 50),
-            ('Not shown yet: usefulness to practitioners.', 30, '#cbd5e1', 70),
+            ('Not shown yet: usefulness to practitioners.', 30, '#cbd5e1', 50),
+            ('Next: an agent that monitors reports and drafts updates for a person to confirm.', 30, '#cbd5e1', 70),
             ('Research prototype, not an operational tool. Details are in the paper.', 30, '#fdba74', 40)], 11)
     return f, {'items_rules': n, 'items_model': len(items), 'model_items': len(llm), 'model_seconds': round(sec, 1)}
 

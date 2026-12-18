@@ -476,7 +476,7 @@ function renderDifferentiation(diff) {
     }
 
     // Reinforced aspects: a problem is recorded for a similar past crisis (only
-    // when the server reads those records). The records are model-drafted and
+    // when the server reads those records). The records are template-written and
     // unverified; an entry names the theme of the record, not the record.
     // Entries whose record matches no theme (UNMATCHED_RECORD in
     // agents/aspect_differentiator.py) are folded into one summary line.
@@ -495,7 +495,7 @@ function renderDifferentiation(diff) {
             return true;
         });
     if (reinforced.length || unmatched.length) {
-        html += `<div class="diff-section"><h4>Problems recorded for similar past crises (model-drafted, unverified)</h4>`;
+        html += `<div class="diff-section"><h4>Problems recorded for similar past crises (template-written, unverified)</h4>`;
         reinforced.forEach(r => {
             html += `<div class="diff-item">
                 <strong>${esc(r.aspect_name)}</strong> <span class="badge badge-reinforced">Needs Reinforcement</span>

@@ -9,7 +9,7 @@ operational use.
 
 This repository accompanies the paper *CrisisAdapt: A Crisis Preparedness
 Checklist Generator that Still Works Without a Language Model* (Yuze Gao,
-Yuchen Zhang, Bin Chen, Farah Benamara). Video: https://youtu.be/W-0d1YMk4fg
+Yuchen Zhang, Bin Chen, Farah Benamara). Video: https://youtu.be/w4k786Ktk8A
 
 ## What it does
 
@@ -55,8 +55,8 @@ The checklist is shown in layer order by default (universal, type-shared,
 crisis-specific, warnings). The ranking of the priority stage can be selected
 instead; each of its rows says whether the model or the rules ranked it.
 
-Records of past crises in the database (lessons and complaints) were drafted
-with a language model and are unverified. They are off by default: the
+Records of past crises in the database (lessons and complaints) were filled by
+a script from template sentences and are unverified. They are off by default: the
 pipeline does not read them and the API never returns them. Set
 `CRISISADAPT_USE_HISTORY=true` to let the pipeline read them.
 
