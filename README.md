@@ -113,6 +113,13 @@ the server is checked before each run, so a model server that is down or hung
 cannot hold the page for long: the run continues on rules. These demo
 settings do not apply to the evaluation scripts.
 
+Crises entered in the demo are saved beside the compiled rows and are retrieved
+as past cases for later crises; the page marks them as entered and unchecked.
+Each can be deleted on the *Stored crises* page, and *Remove all entered
+crises* there returns the database to its compiled rows.
+`CRISISADAPT_RETRIEVE_ENTERED=false` retrieves compiled rows only. The
+evaluation scripts use the compiled rows only.
+
 Other settings (environment variables): `CRISISADAPT_DB` (database file; by
 default `data/crises_caps.db`; point it to a copy so that nothing entered in
 the demo reaches the file the evaluation reads), `LLM_TIMEOUT` and
@@ -127,6 +134,7 @@ the demonstration: free-text analysis, media monitoring, knowledge base).
 | `GET /api/crises` | Stored crises (the compiled database and those entered in the demo) |
 | `POST /api/crises` | Store a crisis: `name`, `type`, `start_date` (YYYY-MM-DD), optional `crisis_category`, `location`, `severity` (1-5), `description` (at most 5,000 characters) |
 | `GET`, `PUT`, `DELETE /api/crises/<id>` | One crisis; rows of the compiled database are read-only |
+| `POST /api/crises/reset` | Delete every crisis entered in the demo; the compiled database stays as it is |
 | `POST /api/aspects/intelligent` | The checklist for `{"crisis_id": <id>}` or `{"crisis": {...}}` (not stored); optional `"use_model": false` |
 | `GET /api/health` | Server status and whether a model server answers |
 

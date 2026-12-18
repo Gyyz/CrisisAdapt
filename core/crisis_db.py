@@ -193,6 +193,20 @@ class CrisisDB:
 
         return affected
 
+    def delete_entered_crises(self) -> int:
+        """Delete every crisis that was entered through the interface (rows
+        without a verification status) and its alerts; the compiled rows stay.
+        Returns the number of crises deleted."""
+        conn = self._get_connection()
+        cursor = conn.cursor()
+        entered = "SELECT id FROM crises WHERE verification_status IS NULL OR verification_status = ''"
+        cursor.execute(f'DELETE FROM alerts WHERE crisis_id IN ({entered})')
+        cursor.execute("DELETE FROM crises WHERE verification_status IS NULL OR verification_status = ''")
+        deleted = cursor.rowcount
+        conn.commit()
+        conn.close()
+        return deleted
+
     def search_crises_by_date_range(self, start_date: str, end_date: str = None) -> List[Dict[str, Any]]:
         """Search crises by date range"""
         conn = self._get_connection()

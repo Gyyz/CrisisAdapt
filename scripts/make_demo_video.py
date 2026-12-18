@@ -9,6 +9,7 @@ The wait for the model is cut, and the caption gives the measured time.
 
 Needs ffmpeg, pillow and playwright with its chromium, and a server that has a
 model connected. It stores two crises, so run it on a copy of the database.
+The model's items differ between runs; the caption says so.
 """
 import argparse
 import json
@@ -30,6 +31,11 @@ CRISIS = {
              'informal settlements, where residents rely on unregistered private clinics. There are '
              'inter-agency reporting gaps between the municipal corporations, the state health department '
              'and the national vector-borne disease programme. Fogging coverage is uneven.'),
+}
+LATER = {
+    'name': 'Dengue outbreak in Mumbai', 'start': '2026-10-05', 'location': 'Mumbai, India',
+    'desc': ('Dengue cases are rising fast in Mumbai after late monsoon rain. '
+             'Hospitals in the eastern suburbs report bed shortages.'),
 }
 OVERLAY = """() => {
   const c = document.createElement('div'); c.id = 'vcur';
@@ -162,7 +168,7 @@ def film(page, work, url):
     f.card([('CrisisAdapt', 84, 'white', 130),
             ('A crisis preparedness checklist generator', 44, '#cbd5e1', 62),
             ('that still works without a language model', 44, '#cbd5e1', 110),
-            ('System demonstration', 30, '#94a3b8', 40)], 4)
+            ('System demonstration', 30, '#94a3b8', 40)], 3)
 
     f.caption('The user describes a crisis in a few sentences. Example: an invented dengue outbreak in Delhi.')
     f.hold(1.8)
@@ -254,16 +260,30 @@ def film(page, work, url):
     page.select_option('#filter-status', 'active')
     page.click('#apply-filters')
     page.wait_for_timeout(800)
-    f.caption('The new crisis and its checklist are saved, so the database grows with use. '
-              'Unchecked entries are not used as past cases.')
+    f.caption('The new crisis and its checklist are saved, so the collection of cases grows with use. '
+              'Entries can be deleted one by one, or all at once.')
     f.box('#crises-table')
+    f.hold(3.6)
+    f.box()
+
+    page.click('[data-page=dashboard]')
+    page.fill('#crisis-name', LATER['name'])
+    page.select_option('#crisis-type', 'Infectious Disease')
+    page.fill('#crisis-start', LATER['start'])
+    page.fill('#crisis-location', LATER['location'])
+    page.select_option('#crisis-severity', '3')
+    page.fill('#crisis-desc', LATER['desc'])
+    page.check('#crisis-rules-only')
+    f.caption('A later crisis: a dengue outbreak in Mumbai, entered in the same way.')
+    f.hold(2.6)
+    later, _ = f.build('#quick-crisis-form button[type=submit]')
+    assert any(c.get('entered_here') and c['name'] == CRISIS['name'] for c in later['similar_crises']), later['similar_crises']
+    f.scroll('#similar-crises', offset=110)
+    f.box('#similar-crises')
+    f.caption('The saved Delhi case is now retrieved as a similar past crisis. '
+              'It is marked as entered here and unchecked.')
     f.hold(5.5)
     f.box()
-    page.select_option('#filter-status', 'completed')
-    page.click('#apply-filters')
-    page.wait_for_timeout(800)
-    f.caption('The 619 compiled records can be browsed and reused. They come from the web and are only partly checked.')
-    f.hold(4.5)
 
     f.card([('What CrisisAdapt offers', 52, 'white', 110),
             ('A complete checklist with no model at all, in about 40 ms', 36, '#86efac', 70),
@@ -273,7 +293,7 @@ def film(page, work, url):
             ('A direct prompt ties with the system at 7B and names more at 27B.', 30, '#cbd5e1', 50),
             ('Not shown yet: usefulness to practitioners.', 30, '#cbd5e1', 50),
             ('Next: an agent that monitors reports and drafts updates for a person to confirm.', 30, '#cbd5e1', 70),
-            ('Research prototype, not an operational tool. Details are in the paper.', 30, '#fdba74', 40)], 11)
+            ('Research prototype, not an operational tool. Details are in the paper.', 30, '#fdba74', 40)], 10)
     return f, {'items_rules': n, 'items_model': len(items), 'model_items': len(llm), 'model_seconds': round(sec, 1)}
 
 

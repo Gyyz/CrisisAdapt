@@ -117,9 +117,30 @@ def event_of(crisis_id: int) -> int:
 
 def is_curated(row: Dict[str, Any]) -> bool:
     """True for rows of the compiled database; False for scenarios that users
-    entered through the interface (they have no verification status). Only
-    curated rows are retrieved as past crises."""
+    entered through the interface (they have no verification status). Entered
+    rows are retrieved too (config.RETRIEVE_ENTERED) and stay marked as such."""
     return bool(row.get("verification_status"))
+
+
+def scenario_key(row: Dict[str, Any]) -> tuple:
+    """What makes two entered rows the same scenario: name, place and date."""
+    norm = lambda v: " ".join(str(v or "").lower().split())
+    return norm(row.get("name")), norm(row.get("location")), norm(row.get("start_date"))[:10]
+
+
+def entered_candidates(rows: List[Dict[str, Any]], query: Dict[str, Any]) -> List[Dict[str, Any]]:
+    """Entered rows that may be retrieved for ``query``: not the query itself,
+    not an earlier submission of the same scenario (it would retrieve itself),
+    and one row per scenario, the latest."""
+    own = scenario_key(query)
+    latest: Dict[tuple, Dict[str, Any]] = {}
+    for row in rows:
+        key = scenario_key(row)
+        if key == own or row.get("id") == query.get("id"):
+            continue
+        if key not in latest or (row.get("id") or 0) > (latest[key].get("id") or 0):
+            latest[key] = row
+    return list(latest.values())
 
 
 class SimilarityFinder:
@@ -163,9 +184,9 @@ class SimilarityFinder:
         if not historical_crises:
             return []
 
-        # Only rows of the compiled database are past crises: scenarios that
-        # users entered are never returned (a resubmitted scenario would
-        # otherwise retrieve itself).
+        # Rows of the compiled database, and (below) the scenarios that users
+        # entered earlier. The IDF index is built from the compiled rows only.
+        entered = [c for c in historical_crises if not is_curated(c)] if config.RETRIEVE_ENTERED else []
         historical_crises = [c for c in historical_crises if is_curated(c)]
 
         # Rows of the same event (is_duplicate_of) are treated as one event:
@@ -186,6 +207,10 @@ class SimilarityFinder:
         query_root = roots.get(new_crisis.get("id")) if isinstance(new_crisis.get("id"), int) else None
         if query_root is not None:
             historical_crises = [c for c in historical_crises if roots.get(c.get("id")) != query_root]
+
+        for row in entered_candidates(entered, new_crisis):
+            row["entered_here"] = True
+            historical_crises.append(row)
 
         # The query's subtype is detected once, not once per candidate.
         query_subtype = detect_crisis_subtype(new_crisis)

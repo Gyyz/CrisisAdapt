@@ -75,7 +75,7 @@
         <main id="crises" class="page">
             <div class="card full-width">
                 <h3>Stored crises</h3>
-                <p class="section-desc">The compiled database (read-only) and the crises entered here.</p>
+                <p class="section-desc">The compiled database (read-only) and the crises entered here. Entered crises are retrieved as past cases for later ones; delete one with its button, or remove them all to return to the compiled database.</p>
                 <div class="filters">
                     <select id="filter-type">
                         <option value="">All Types</option>
@@ -90,6 +90,7 @@
                         <option value="completed">Compiled database</option>
                     </select>
                     <button class="btn-secondary" id="apply-filters">Filter</button>
+                    <button class="btn-danger" id="reset-entered" title="Deletes every crisis entered here. The compiled database is not changed.">Remove all entered crises</button>
                 </div>
                 <table id="crises-table">
                     <thead>
@@ -163,7 +164,7 @@
 
                 <div class="card full-width">
                     <h3>Comparison with similar past crises <span id="diff-badge"></span></h3>
-                    <p class="section-desc">Comparison with the most similar past crises in the database. Problems recorded for past crises are template-written and unverified; they are not read by default.</p>
+                    <p class="section-desc">Comparison with the most similar past crises in the database, including crises entered here earlier (marked; nobody has checked them). Problems recorded for past crises are template-written and unverified; they are not read by default.</p>
                     <p id="similar-crises" class="similar-crises"></p>
                     <div id="differentiation-report"></div>
                 </div>

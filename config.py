@@ -87,6 +87,11 @@ KNOWLEDGE_DIR = os.path.join(BASE_DIR, "data", "knowledge")
 # ── Similar Crisis Search Configuration ───────────────────────
 DEFAULT_YEARS_BACK = 0    # 0 = no date limit: retrieve from every stored crisis
 MAX_SIMILAR_CRISES = 5    # Return at most 5 similar crises
+# Crises entered through the interface are stored beside the compiled rows and
+# are retrieved as past cases for later crises (marked as entered and unchecked
+# wherever they are shown). CRISISADAPT_RETRIEVE_ENTERED=false retrieves
+# compiled rows only.
+RETRIEVE_ENTERED = os.environ.get("CRISISADAPT_RETRIEVE_ENTERED", "true").strip().lower() in ("1", "true", "yes")
 
 # ── Media Monitoring Configuration ────────────────────────────
 MONITOR_INTERVAL = 300    # Monitoring interval (seconds), default 5 minutes

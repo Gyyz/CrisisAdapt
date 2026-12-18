@@ -212,6 +212,14 @@ def create_crisis():
     return jsonify({'id': crisis_id, 'message': 'Crisis created successfully'}), 201
 
 
+@api_bp.route('/crises/reset', methods=['POST'])
+def reset_crises():
+    """Delete every crisis entered through the demo, so that only the
+    compiled database remains. Compiled rows are never touched."""
+    deleted = db.delete_entered_crises()
+    return jsonify({'deleted': deleted, 'remaining': len(db.get_all_crises())})
+
+
 @api_bp.route('/crises/<int:crisis_id>', methods=['GET'])
 def get_crisis(crisis_id):
     """Get crisis details"""

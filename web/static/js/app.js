@@ -143,6 +143,7 @@ async function deleteCrisis(id) {
         alert(result.error);
     } else {
         loadCrises();
+        loadDashboard();
     }
 }
 
@@ -318,7 +319,8 @@ function renderSimilarCrises(similar) {
     el.innerHTML = rows.length
         ? '<strong>Similar past crises:</strong> ' + rows.map(c => {
             const score = Number(c.similarity_score);
-            return `${esc(c.name)}${Number.isFinite(score) ? ` (${score.toFixed(2)})` : ''}`;
+            const entered = c.entered_here ? ' <span class="badge badge-entered" title="A crisis entered in this tool earlier; nobody has checked it.">entered here, unchecked</span>' : '';
+            return `${esc(c.name)}${Number.isFinite(score) ? ` (${score.toFixed(2)})` : ''}${entered}`;
         }).join('; ')
         : 'No similar past crisis was found.';
 }
@@ -606,12 +608,21 @@ document.addEventListener('DOMContentLoaded', () => {
             document.getElementById('crisis-rules-only').checked = rulesOnly;
             // The checklist page runs with the form's choice of model or rules.
             document.getElementById('aspects-rules-only').checked = rulesOnly;
+            loadDashboard();
             await runIntelligentAspects(result.id);
         }
     });
 
     // Stored crises
     document.getElementById('apply-filters').addEventListener('click', loadCrises);
+    document.getElementById('reset-entered').addEventListener('click', async () => {
+        if (!confirm('Delete every crisis entered here? The compiled database is not changed.')) return;
+        const r = await api.post('/crises/reset', {});
+        if (r.error) { alert(r.error); return; }
+        alert(`${r.deleted} entered crisis record(s) deleted; ${r.remaining} compiled records remain.`);
+        loadCrises();
+        loadDashboard();
+    });
 
     // Checklist
     document.getElementById('predict-aspects').addEventListener('click', predictAspects);

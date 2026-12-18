@@ -723,6 +723,7 @@ tr:hover {
 .badge-unique { background: #ede9fe; color: #5b21b6; }
 .badge-reinforced { background: #fef3c7; color: #92400e; }
 .badge-emerging { background: #fee2e2; color: #991b1b; }
+.badge-entered { display: inline-block; padding: 1px 6px; border-radius: 4px; font-size: 10px; font-weight: 600; background: #e0f2fe; color: #075985; }
 
 /* Action Timeline */
 .timeline-section {
